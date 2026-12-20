@@ -21,17 +21,17 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **33** have a write-up so far.
+All **75** General Skills challenges were reviewed. **35** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Undo | Yahaya Meddy | Easy | picoCTF 2026 | solved | pending |
+| 1 | Undo | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Undo](Undo/README.md) |
 | 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | open | pending |
 | 3 | bytemancy 1 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-1](bytemancy-1/README.md) |
 | 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | open | pending |
 | 5 | ping-cmd | Yahaya Meddy | Easy | picoCTF 2026 | open | [ping-cmd](ping-cmd/README.md) |
 | 6 | bytemancy 0 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-0](bytemancy-0/README.md) |
-| 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
+| 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | [Piece-by-Piece](Piece-by-Piece/README.md) |
 | 8 | SUDO MAKE ME A SANDWICH | Darkraicg492 | Easy | picoCTF 2026 | open | [SUDO-MAKE-ME-A-SANDWICH](SUDO-MAKE-ME-A-SANDWICH/README.md) |
 | 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
 | 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
