@@ -17,7 +17,7 @@ The handout is `57o19N_47o54E.7z`, protected with the password `drweb`. It conta
 
 The task is a logic-reconstruction problem: the rule describes a file through string definitions, offset constraints, XOR-modified strings, regular expressions, and match-count conditions. Reconstructing the only string that can satisfy those constraints yields the flag, whose announced format is `DrWeb2024{...}`.
 
-The source report notes that the rule is uncompiled and that no YARA engine or matching carrier file was used to validate it. The solution below is therefore a reconstruction of the rule's intended logic.
+The rule was never compiled by its author (`comment = "new yara rule, this time uncompiled"`), and it turns out to be both syntactically and semantically broken. The flag below is reconstructed from the rule's evident intent, and the reconstruction is then validated against an executable repair of the rule and a concrete 505-byte carrier.
 
 ## Technical Background
 
@@ -32,23 +32,29 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 
 ## Analysis Overview
 
-1. **Extract the rule.** Decrypt `57o19N_47o54E.7z` with the password `drweb` and read the plain-text file `rule`. The extracted rule is preserved as [attachments/rule](attachments/rule).
+1. **Extract the rule.** Decrypt `57o19N_47o54E.7z` with the password `drweb` and read the plain-text file `rule`. The extracted rule is preserved as [attachments/rule](attachments/rule). It is 4,858 bytes and 211 lines, with Russian comments encoded in CP1251 rather than UTF-8.
 
-2. **Separate the decoy branch from the real condition.** The top-level condition is an `or` of two branches. The first branch checks only `pe.is_pe` and carries a misleading comment. The second branch rejects PE, ELF, and Mach-O magic values and then checks `uint32(0) == 0x64727765` together with `$hex01 at 4` (`0x62`, the letter `b`). Read as a little-endian integer, `0x64727765` corresponds to the bytes `65 77 72 64` = `ewrd`; the intended `drwe` prefix would be `0x65777264`. The rule as written therefore does not literally spell `drweb`; the reconstruction below assumes the author wrote the constant in display order and intended a `drweb`-prefixed carrier.
+2. **Compile the rule.** `yara-python 4.5.4` rejects it. The first error is `rule(115): undefined identifier "hash"`, because the rule calls `hash.sha1` without `import "hash"`; after adding that import in memory, the next error is `line 116: syntax error, unexpected ')'` for `@drweb[i)+]`. The transcript is [attachments/validation.log](attachments/validation.log). Further inspection shows that even with the syntax fixed, several conjuncts can never hold:
+   - `hash.sha1(...) == ""` compares a SHA-1 hex digest with the empty string;
+   - `i == 0` is required inside `for any i in (1..#drweb)`, whose loop variable starts at 1;
+   - the equation `uint32(@) ^ 0x77186597 == 0x0E7917F6` is required for all six XOR strings, but each string has different plaintext, so only the `yara` fragment can satisfy it;
+   - the per-string counts `# == 3/5/6/6` contradict the global counts `# == 1/7/6`.
 
-3. **Fix the wrapper layout.** The rule requires `$drweb = "DrWeb"` and `$date = "2024"` to appear together. The regex `$bracket = /\{.{25}\}/` must begin at `@drweb[i] + 9` and must have length 27, namely `{` + 25 characters + `}`. The target string therefore has the exact shape:
+3. **Separate the decoy branch from the real condition.** The top-level condition is an `or` of two branches. The first branch checks only `pe.is_pe` and carries a misleading comment. The second branch rejects PE, ELF, and Mach-O magic values and then checks `uint32(0) == 0x64727765` together with `$hex01 at 4` (`0x62`, the letter `b`). Read as a little-endian integer, `0x64727765` corresponds to the bytes `65 77 72 64` = `ewrd`; the intended `drwe` prefix would be `0x65777264`. The rule as written therefore does not literally spell `drweb`; the reconstruction assumes the author wrote the constant in display order and intended a `drweb`-prefixed carrier.
+
+4. **Fix the wrapper layout.** The rule requires `$drweb = "DrWeb"` and `$date = "2024"` to appear together. The regex `$bracket = /\{.{25}\}/` must begin at `@drweb[i] + 9` and must have length 27, namely `{` + 25 characters + `}`. The target string therefore has the exact shape:
 
    ```text
    DrWeb2024{<25 characters>}
    ```
 
-4. **Decode the XOR strings.** The condition relates `uint32(@)` to the constants `0x77186597` and `0x0E7917F6`:
+5. **Decode the XOR strings.** The condition relates `uint32(@)` to the constants `0x77186597` and `0x0E7917F6`:
 
    ```text
    0x77186597 XOR 0x0E7917F6 = 0x79617261
    ```
 
-   The original analysis maps this value to the string `yara`. Comparing the plaintext `yara` with the rule's first XOR string `"9!2!"` gives the key `0x40`. The remaining XOR strings decode as follows:
+   `0x79617261` is the ASCII string `yara` read as a big-endian word (`uint32be`); as a little-endian `uint32` the same bytes are `0x61726179`. Comparing `yara` with the rule's first XOR string `"9!2!"` gives the key `0x40`. The remaining XOR strings decode as follows:
 
    | Rule string | XOR key | Decoded text |
    | --- | ---: | --- |
@@ -59,7 +65,7 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
    | `"!72 "` | `0x45` | `drwe` |
    | `"&!m "` | `0x43` | `eb.c` |
 
-5. **Reconstruct the inner 25 characters, part 1.** The rule requires the substring `ara` (`$rara`) to occur exactly six times inside the first 15 characters after `{`. Combining the overlapping fragments `yara`, `rara`, `arar`, and `arat` under that constraint gives:
+6. **Reconstruct the inner 25 characters, part 1.** The rule requires the substring `ara` (`$rara`) to occur exactly six times inside the first 15 characters after `{`. Combining the overlapping fragments `yara`, `rara`, `arar`, and `arat` under that constraint gives:
 
    ```text
    yararararararat
@@ -67,13 +73,15 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 
    The six overlapping `ara` occurrences are the only way to satisfy the stated count with those fragments.
 
-6. **Reconstruct the inner 25 characters, part 2.** The email regex `$mail = /[\w\-\.]{3}@[\w-]{3,14}\.[comruflnet]{2,3}\W/` must match between `@drweb[i] + 21` and `@drweb[i] + 35`. The first three email characters are the trailing `rat` of the 15-character block above. The remaining decoded fragments `drwe` and `eb.c` overlap on `e` to produce `drweb.c`, and the trailing `}` satisfies the `\W` byte after the three-letter top-level domain. The explicit exclusion list rules out `drweb.com`; the only three-letter suffix beginning with `c` and composed of allowed letters that fits is `ctf`.
+7. **Reconstruct the inner 25 characters, part 2.** The email regex `$mail = /[\w\-\.]{3}@[\w-]{3,14}\.[comruflnet]{2,3}\W/` must match between `@drweb[i] + 21` and `@drweb[i] + 35`. The first three email characters are the trailing `rat` of the 15-character block above. The remaining decoded fragments `drwe` and `eb.c` overlap on `e` to produce `drweb.c`, and the trailing `}` satisfies the `\W` byte after the three-letter top-level domain. The explicit exclusion list rules out `drweb.com`; the only three-letter suffix beginning with `c` and composed of allowed letters that fits is `ctf`.
 
-7. **Assemble the flag.** The 15-character first part and the 10-character email form the 25 characters inside the braces:
+8. **Assemble the flag.** The 15-character first part and the 10-character email form the 25 characters inside the braces:
 
    ```text
    DrWeb2024{yararararararat@drweb.ctf}
    ```
+
+9. **Validate with an executable repair.** [attachments/validate.py](attachments/validate.py) applies a documented, line-by-line repair list to the original rule and writes [attachments/rule.repaired](attachments/rule.repaired). The repairs restore the evident intent: remove the impossible `hash.sha1` conjuncts, correct `$date` to follow `DrWeb`, replace the unreachable `i == 0`, make the bracket loop index real bracket matches, parenthesize the bitwise comparisons, use `uint32be` for the big-endian constant pair, and drop the contradictory count clauses. The script then builds a 505-byte [carrier](attachments/carrier.bin) around the reconstructed flag and compiles the repaired rule with `yara-python 4.5.4`. The carrier matches, the recovered flag is read back from the carrier, and three negative carriers (`drweb.com` instead of `drweb.ctf`, one `ara` fewer, a missing dictionary word) do not match. The full result is in [attachments/validation_repaired.log](attachments/validation_repaired.log).
 
 ## Key Findings
 
@@ -82,8 +90,8 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 - **Carrier archive:** `57o19N_47o54E.7z` (password `drweb`)
 - **Decoded XOR strings:** `yara`, `rara`, `arar`, `arat`, `drwe`, `eb.c`
 - **Rule metadata:** includes `autor = "drweb"` and a `writeup` link to `https://drw.sh/hmwuxm`; the rule itself was not published as a compiled indicator.
-- **Validation caveat:** the rule is uncompiled and no 505-byte carrier file is preserved in the package. The rule also contains a `filesize == 505` requirement, so a complete matching object would need enough dictionary/decoy content to reach that size. The flag above is the reconstructed 34-byte string dictated by the string, offset, count, and regex constraints; full YARA runtime matching was not reproduced.
-- **Engine check:** `yara-python 4.5.4` rejects the published rule. It reports `rule(115): undefined identifier "hash"` (the rule uses `hash.sha1` without `import "hash"`); after adding that import in memory it reports `line 116: syntax error, unexpected ')'` for `@drweb[i)+]`. The file is 4,858 bytes, 211 lines, with CP1251-encoded Russian comments (not UTF-8). The transcript is [attachments/validation.log](attachments/validation.log); the rule itself is preserved unchanged.
+- **Original rule defects:** missing `import "hash"`, a syntax error on `@drweb[i)+]`, an unreachable `i == 0` loop guard, a SHA-1 digest compared with `""`, a big-endian constant used with `uint32`, unparenthesized bitwise comparisons, and mutually contradictory `#` counts.
+- **Validation:** the repaired rule matches the 505-byte carrier under `yara-python 4.5.4`; the three negative carriers are rejected.
 
 ## Lessons Learned
 
@@ -91,7 +99,8 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 - Decoy branches such as a trivial `pe.is_pe` alternative should be separated from the branch that contains the real constraints before drawing conclusions.
 - Short overlapping fragments become unambiguous once occurrence counts and offset windows are enforced.
 - Exclusion regexes (`$ex_mail*`) are part of the constraint system; ignoring them can lead to plausible but wrong domains such as `drweb.com`.
-- An uncompiled rule should be parsed as a specification, not assumed to run. Syntax irregularities and missing imports are material limitations to record, and a YARA engine should be run before any claim of a matching carrier.
+- A rule that was never compiled can be broken in several independent ways. Finalizing a reconstruction means making every repair explicit, then testing both a positive carrier and negative variants, rather than trusting a text-only reading.
+- Endianness matters twice here: `uint32(0)` is little-endian, while the constant pair in the XOR equation was written as a big-endian ASCII word.
 
 ## Defensive Insights
 
@@ -104,8 +113,12 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 
 | Path | Description |
 | --- | --- |
-| [attachments/rule](attachments/rule) | Uncompiled YARA rule extracted from `57o19N_47o54E.7z` |
-| [attachments/validation.log](attachments/validation.log) | `yara-python 4.5.4` compile errors and file-encoding notes |
+| [attachments/rule](attachments/rule) | Original uncompiled YARA rule extracted from `57o19N_47o54E.7z` (preserved unchanged) |
+| [attachments/rule.repaired](attachments/rule.repaired) | Executable repair of the rule, generated by `validate.py` |
+| [attachments/carrier.bin](attachments/carrier.bin) | 505-byte carrier matching the repaired rule |
+| [attachments/validate.py](attachments/validate.py) | Applies the documented repairs, builds the carrier, and runs positive/negative YARA checks |
+| [attachments/validation.log](attachments/validation.log) | `yara-python 4.5.4` compile errors for the original rule and file-encoding notes |
+| [attachments/validation_repaired.log](attachments/validation_repaired.log) | Match offsets, counts, repairs, and negative-carrier results for the repaired rule |
 | [source/](source/) | Original package, full extracted source tree, and recursively unpacked nested archives; file inventory in [source-manifest.tsv](../source-manifest.tsv) |
 | [assets/.gitkeep](assets/.gitkeep) | Placeholder; the challenge supplied no image assets |
 
@@ -115,11 +128,13 @@ The original password-protected archive `57o19N_47o54E.7z`, the complete extract
 
 - [YARA documentation — Writing YARA rules](https://yara.readthedocs.io/en/stable/writingrules.html)
 - [YARA documentation — String modifiers (`xor`, `fullword`, `nocase`)](https://yara.readthedocs.io/en/stable/writingrules.html#string-modifiers)
+- [YARA documentation — Operator precedence](https://yara.readthedocs.io/en/stable/writingrules.html#operators)
 - [YARA documentation — `pe` module](https://yara.readthedocs.io/en/stable/modules/pe.html)
+- [YARA documentation — `hash` module](https://yara.readthedocs.io/en/stable/modules/hash.html)
 
 ## Original Source
 
 - **Original package:** `Writeup_57o19N_47o54E/` (archive `Writeup_57o19N_47o54E.zip`).
 - **Original language:** Persian.
 - **Materials used:** `Writeup_57o19N_47o54E_another_yara_task.md` and the extracted `rule` from `57o19N_47o54E.7z`.
-- **Editorial note:** This is a standardized English rewrite of the source write-up. The original files remain unchanged in the source package and are published under `source/`, including the encrypted handout archive and its unpacked `rule`.
+- **Editorial note:** This is a standardized English rewrite of the source write-up, which reconstructed the flag by hand and also mis-read `uint32(0) == 0x64727765` as `drwe`. This version corrects that reading, documents the rule's compile and logic defects, and adds an executable validation. The original files remain unchanged in the source package and are published under `source/`, including the encrypted handout archive and its unpacked `rule`.

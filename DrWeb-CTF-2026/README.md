@@ -40,7 +40,7 @@ Use the [Write-Up Index](#write-up-index) to open any challenge's `README.md`, a
 - The source location contained **16 packages**: 15 top-level archives plus the `ReallyBadChe/` folder (14 files). Extracting them produced **528 files** (527 package files plus `Note.txt`). Content hashing of that extraction identified **503 unique files**; **24 duplicate groups** accounted for **25 redundant copies**.
 - **Everything from the source packages is published in this event directory:**
   - **16 English write-ups**, each at `DrWeb-CTF-2026/<Challenge>/README.md`, indexed in the [Write-Up Index](#write-up-index).
-  - **213 attachments** and **4 image assets** (plus 13 `.gitkeep` placeholders) under `attachments/` and `assets/`.
+  - **217 attachments** and **4 image assets** (plus 13 `.gitkeep` placeholders) under `attachments/` and `assets/`.
   - **29 original source files** under `source/original/`: 15 untouched outer archives (the raw delivered `.zip`/`.rar` packages) plus all 14 files of the original `ReallyBadChe/` folder.
   - **527 extracted files** under `source/extracted/`: the complete extraction of every outer package, including nested archives, executables, APKs, DEX/native libraries, bytecode, PDFs, databases, and raw binary dumps.
   - **296 unpacked files** under `source/unpacked/`: contents of **28 unique nested archives** (23 unique archives found across the extracted trees, plus 5 archives inside `ReallyBadChe/`), recursively unpacked with the password `drweb`. Some archives occur multiple times in the extracted trees; identical archive content is identified by SHA-256 and unpacked once. PGP-encrypted `.tar.gz` handouts were decrypted and extracted, and their decrypted plaintext `.tar.gz` is retained in the same directory. `.apk`, `.pyz`, and `.enc`/`.encrypted` payloads are preserved as files and not unpacked further.
@@ -77,14 +77,14 @@ All 16 challenges are classified as **Reverse Engineering** (analytical category
 | Metric | Value |
 | --- | ---: |
 | Challenge `README.md` write-ups | 16 |
-| Published attachments | 213 |
+| Published attachments | 217 |
 | Published image assets | 4 (+ 13 `.gitkeep` placeholders) |
 | Original source files under `source/original/` | 29 |
 | Extracted source files under `source/extracted/` | 527 |
 | Unpacked nested-archive files under `source/unpacked/` | 296 (from 28 unique archives) |
 | Rows in `source-manifest.tsv` | 853 |
-| Files in the 16 challenge directories | 1,098 (1,097 on disk + `part2.bin` stored as a git blob) |
-| Total files in this event directory | 1,101 (challenge directories + this README + manifest + `Note.txt`) |
+| Files in the 16 challenge directories | 1,102 (1,101 on disk + `part2.bin` stored as a git blob) |
+| Total files in this event directory | 1,105 (challenge directories + this README + manifest + `Note.txt`) |
 
 ## Challenge Status
 
@@ -92,8 +92,8 @@ Status reflects the evidence documented in each challenge write-up. It is not a 
 
 | Status | Count | Challenges |
 | --- | ---: | --- |
-| **Solved** | 14 | [ABitConfused](ABitConfused/README.md), [BadWebble](BadWebble/README.md), [eBEEF3.14f](eBEEF3.14f/README.md), [EMUtreshka (Matryoshka)](EMUtreshka/README.md), [EverlastingReverse](EverlastingReverse/README.md), [LeClassique](LeClassique/README.md), [MePoem](MePoem/README.md), [Pytuition](Pytuition/README.md), [Readme.txt](ReadmeTxt/README.md), [RUSTirizeMe](RUSTirizeMe/README.md), [SmallMac](SmallMac/README.md), [Unbeatable](Unbeatable/README.md), [WeNeedYOU](WeNeedYOU/README.md), [WhoFramedMontyPython (Unstoppable)](WhoFramedMontyPython/README.md) |
-| **Solved with caveat** | 1 | [Another YARA Task](AnotherYARATask/README.md) |
+| **Solved** | 15 | [ABitConfused](ABitConfused/README.md), [Another YARA Task](AnotherYARATask/README.md), [BadWebble](BadWebble/README.md), [eBEEF3.14f](eBEEF3.14f/README.md), [EMUtreshka (Matryoshka)](EMUtreshka/README.md), [EverlastingReverse](EverlastingReverse/README.md), [LeClassique](LeClassique/README.md), [MePoem](MePoem/README.md), [Pytuition](Pytuition/README.md), [Readme.txt](ReadmeTxt/README.md), [RUSTirizeMe](RUSTirizeMe/README.md), [SmallMac](SmallMac/README.md), [Unbeatable](Unbeatable/README.md), [WeNeedYOU](WeNeedYOU/README.md), [WhoFramedMontyPython (Unstoppable)](WhoFramedMontyPython/README.md) |
+| **Solved with caveat** | 0 | — |
 | **Unresolved** | 1 | [ReallyBadChess](ReallyBadChess/README.md) |
 
 **Status definitions:**
@@ -105,7 +105,7 @@ Status reflects the evidence documented in each challenge write-up. It is not a 
 ### Limitations and Unresolved Findings
 
 - **ReallyBadChess (Unresolved):** the move sequence and a 28-byte decoded text (`DrwEb{R3e3@1lY_b-D_<[-]e5S!}`) are reproducible, but an accepted competition flag has not been confirmed in the available evidence. A case-normalized candidate from the earlier English write-up (`DrWeb{r3E3@1ly_B-d_<[-]E5s!}`) is unconfirmed. Unresolved points include the exact accepted flag string, the original intended Unicode character at `F4`, the meaning of the `"It was in every soviet ...!"` clue, whether a second step follows the map reading, and whether the checker is static or regex-based.
-- **Another YARA Task (Solved with caveat):** the rule is uncompiled and no 505-byte matching carrier file was preserved. `yara-python 4.5.4` rejects it with `undefined identifier "hash"` at line 115 and, after adding that import in memory, a syntax error at line 116. The flag is reconstructed from the rule's intended string, offset, count, and regex constraints; a full YARA runtime match was not reproduced.
+- **Another YARA Task:** the original rule is preserved unchanged and does not compile; the write-up documents every repair needed to execute it, and the repaired rule matches a 505-byte carrier under YARA 4.5.4.
 - **Tooling notes:** some helper scripts for Pytuition, Readme.txt, and Unbeatable expect locally extracted binaries or an external `7z`/`libarchive` dependency. All original archives and extracted binaries are published under `source/`; if a helper script expects its original working layout, extract the corresponding archive with password `drweb`.
 
 ## Write-Up Index
@@ -115,7 +115,7 @@ Challenges are listed alphabetically. `Category` is analytical (see [Challenge C
 | Challenge | Category | Status | Write-Up |
 | --- | --- | --- | --- |
 | ABitConfused | Reverse Engineering | Solved | [README.md](ABitConfused/README.md) |
-| Another YARA Task | Reverse Engineering | Solved with caveat | [README.md](AnotherYARATask/README.md) |
+| Another YARA Task | Reverse Engineering | Solved | [README.md](AnotherYARATask/README.md) |
 | BadWebble | Reverse Engineering | Solved | [README.md](BadWebble/README.md) |
 | eBEEF3.14f | Reverse Engineering | Solved | [README.md](eBEEF3.14f/README.md) |
 | EMUtreshka (Matryoshka) | Reverse Engineering | Solved | [README.md](EMUtreshka/README.md) |
