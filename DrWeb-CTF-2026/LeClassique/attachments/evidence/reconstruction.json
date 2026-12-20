@@ -1,0 +1,85 @@
+{
+  "asset_sha256": "b4221b58b38527422bcfdedbad9340e49380e9f3428b61a2ce76340a55c2e0ef",
+  "bytecode_sha256": "86a60cb5f78427e157644162eeadce4b917b9faf227d4f333b716af4ac979be6",
+  "bytecode_bytes": 3279,
+  "protos": 15,
+  "instructions": 403,
+  "expected_password": "O5OIFCBX63BE3VUI4T89PTNN6PFV8MRM",
+  "flag": "DrWeb2024{5CQ7V4}",
+  "wrong_password_message": "Wrong password",
+  "sentinel_strings": [
+    {
+      "raw": "G3GS@",
+      "decoded": "O5OI"
+    },
+    {
+      "raw": "LETB@",
+      "decoded": "FCBX"
+    },
+    {
+      "raw": "41TA@",
+      "decoded": "63BE"
+    },
+    {
+      "raw": "1FUS@",
+      "decoded": "3VUI"
+    },
+    {
+      "raw": "2J67@",
+      "decoded": "4T89"
+    },
+    {
+      "raw": "RJVV@",
+      "decoded": "PTNN"
+    },
+    {
+      "raw": "4RLF@",
+      "decoded": "6PFV"
+    },
+    {
+      "raw": "6KNK@",
+      "decoded": "8MRM"
+    },
+    {
+      "raw": "PnQa@",
+      "decoded": "DrWe"
+    },
+    {
+      "raw": "t080@",
+      "decoded": "b202"
+    },
+    {
+      "raw": "2{3EC@",
+      "decoded": "4{5CQ"
+    },
+    {
+      "raw": "5F2}@",
+      "decoded": "7V4}"
+    },
+    {
+      "raw": "Qngv@",
+      "decoded": "Wron"
+    },
+    {
+      "raw": "w`ri@",
+      "decoded": "g pa"
+    },
+    {
+      "raw": "yyqg@",
+      "decoded": "sswo"
+    },
+    {
+      "raw": "np@",
+      "decoded": "rd"
+    },
+    {
+      "raw": "yjnsvw@",
+      "decoded": "string"
+    },
+    {
+      "raw": "Svfizsp`svruj:`abraejap`i`yjnsvw.@",
+      "decoded": "Invalid input: expected a string."
+    }
+  ],
+  "opcode_names_source": "libluajava_x86.so luaP_opnames @ vaddr 0x4a600 (stock Lua 5.3.3 order)"
+}

@@ -1,0 +1,19 @@
+{
+  "payload": "pQo1eyYCrZfv0ndQhPPDSBqLStF39GKaO2RzHPVa-QWkW0==.encrypted",
+  "payload_bytes": 719270,
+  "ciphertext_bytes": 719238,
+  "trailer_public_key": "d2a472655bb1728f1cc24012d4ab72e876c2d7c4e2bb2faa9bfc444fd2e65016",
+  "seed": 1728544210,
+  "seed_label": "payload-mtime-UTC+3",
+  "decoded_filename": "DrWeb2024{VeRy_1mp0rtAnT_f1le}.pdf",
+  "md5_tail": "128e9b138591456b3c4284918a1ee8e7",
+  "msvc_rand_low_bytes": "f140dc63ec656fe010656652f352",
+  "private_scalar": "6018f140dc63ec656fe010656652f352128e9b138591456b3c4284918a1ee8e7",
+  "ephemeral_public_key": "d2a472655bb1728f1cc24012d4ab72e876c2d7c4e2bb2faa9bfc444fd2e65016",
+  "static_public_key": "28b8e9fa1789a67e48bf471940da1a65de0a7cac582de8948c6e99d3ddd97248",
+  "shared_secret": "142b1c4d8a02e4da01d9ffb44ed766eb8a22580225453f0afec4888bddb32b24",
+  "sha512_shared_secret": "fbb5f654406588acc7eef4d98df0d7aa9a5ad458e8d4d6211bf0c32c62e31d895f40d44d0b45065c5f92a42281af1ee6d94e958c92b13d1b1e88c80e65db2441",
+  "pdf_bytes": 719238,
+  "pdf_sha256": "999588d0cc9e56a78028716b4ada7455ebe9d2a82fe40a7ed5c987ea5581237a",
+  "flag": "DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}"
+}

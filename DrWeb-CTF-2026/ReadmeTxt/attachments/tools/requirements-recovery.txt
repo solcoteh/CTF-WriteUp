@@ -1,0 +1,4 @@
+# Dependencies of tools/recover_payload.py.
+# PyMuPDF is optional and only used to extract the flag text from the PDF.
+cryptography>=41.0.0
+PyMuPDF>=1.23

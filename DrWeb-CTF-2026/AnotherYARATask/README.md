@@ -34,7 +34,7 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 
 1. **Extract the rule.** Decrypt `57o19N_47o54E.7z` with the password `drweb` and read the plain-text file `rule`. The extracted rule is preserved as [attachments/rule](attachments/rule).
 
-2. **Separate the decoy branch from the real condition.** The top-level condition is an `or` of two branches. The first branch checks only `pe.is_pe` and carries a misleading comment. The second branch rejects PE, ELF, and Mach-O magic values and then checks `uint32(0) == 0x64727765` (the ASCII bytes `drwe`) together with `$hex01 at 4` (`0x62`, the letter `b`). This fixes the start of the flag prefix to `drweb`.
+2. **Separate the decoy branch from the real condition.** The top-level condition is an `or` of two branches. The first branch checks only `pe.is_pe` and carries a misleading comment. The second branch rejects PE, ELF, and Mach-O magic values and then checks `uint32(0) == 0x64727765` together with `$hex01 at 4` (`0x62`, the letter `b`). Read as a little-endian integer, `0x64727765` corresponds to the bytes `65 77 72 64` = `ewrd`; the intended `drwe` prefix would be `0x65777264`. The rule as written therefore does not literally spell `drweb`; the reconstruction below assumes the author wrote the constant in display order and intended a `drweb`-prefixed carrier.
 
 3. **Fix the wrapper layout.** The rule requires `$drweb = "DrWeb"` and `$date = "2024"` to appear together. The regex `$bracket = /\{.{25}\}/` must begin at `@drweb[i] + 9` and must have length 27, namely `{` + 25 characters + `}`. The target string therefore has the exact shape:
 
@@ -83,6 +83,7 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 - **Decoded XOR strings:** `yara`, `rara`, `arar`, `arat`, `drwe`, `eb.c`
 - **Rule metadata:** includes `autor = "drweb"` and a `writeup` link to `https://drw.sh/hmwuxm`; the rule itself was not published as a compiled indicator.
 - **Validation caveat:** the rule is uncompiled and no 505-byte carrier file is preserved in the package. The rule also contains a `filesize == 505` requirement, so a complete matching object would need enough dictionary/decoy content to reach that size. The flag above is the reconstructed 34-byte string dictated by the string, offset, count, and regex constraints; full YARA runtime matching was not reproduced.
+- **Engine check:** `yara-python 4.5.4` rejects the published rule. It reports `rule(115): undefined identifier "hash"` (the rule uses `hash.sha1` without `import "hash"`); after adding that import in memory it reports `line 116: syntax error, unexpected ')'` for `@drweb[i)+]`. The file is 4,858 bytes, 211 lines, with CP1251-encoded Russian comments (not UTF-8). The transcript is [attachments/validation.log](attachments/validation.log); the rule itself is preserved unchanged.
 
 ## Lessons Learned
 
@@ -90,7 +91,7 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 - Decoy branches such as a trivial `pe.is_pe` alternative should be separated from the branch that contains the real constraints before drawing conclusions.
 - Short overlapping fragments become unambiguous once occurrence counts and offset windows are enforced.
 - Exclusion regexes (`$ex_mail*`) are part of the constraint system; ignoring them can lead to plausible but wrong domains such as `drweb.com`.
-- An uncompiled rule should be parsed as a specification, not assumed to run. Syntax irregularities and missing carrier files are material limitations to record.
+- An uncompiled rule should be parsed as a specification, not assumed to run. Syntax irregularities and missing imports are material limitations to record, and a YARA engine should be run before any claim of a matching carrier.
 
 ## Defensive Insights
 
@@ -104,6 +105,7 @@ The rule also imports the `pe` module, but the `pe.is_pe` branch is a decoy: the
 | Path | Description |
 | --- | --- |
 | [attachments/rule](attachments/rule) | Uncompiled YARA rule extracted from `57o19N_47o54E.7z` |
+| [attachments/validation.log](attachments/validation.log) | `yara-python 4.5.4` compile errors and file-encoding notes |
 | [source/](source/) | Original package, full extracted source tree, and recursively unpacked nested archives; file inventory in [source-manifest.tsv](../source-manifest.tsv) |
 | [assets/.gitkeep](assets/.gitkeep) | Placeholder; the challenge supplied no image assets |
 

@@ -1,0 +1,3 @@
+# Pure-Python Shakespeare Programming Language interpreter used by
+# tools/run_shakespearelang.py (no spl2c/libspl toolchain needed).
+shakespearelang==1.0.0

@@ -45,16 +45,24 @@ The handout is named `eBEEF3.14f.tar.gz`, but its content is not gzip. The file 
    user[i] = c1[i] XOR c2[perm[i]]      for i = 0..23
    ```
 
-   Here `c2` (`bnhnf` in the source analysis) and `perm` are static in `.rodata`, while `c1` (`xgfgsfg`) occupies map offset 0 and is patched at runtime. Using the static bytes for `c1` produces the decoy message `I tricked you,but where?`, confirming that the live patched array is required.
+   Here `c2` (`bnhnf` in the source analysis) and `perm` are static in `.rodata`, while `c1` (`xgfgsfg`) occupies map offset 0 and is patched at runtime. Using the static `.rodata` bytes for `c1` produces the decoy message `I tricked you,but where?`, confirming that the patched array is required.
 
-4. **Dump the live map.** Run the guard as root on a BPF-capable kernel and inspect the map while it is active:
+   The patch values are nevertheless recoverable statically: in `flag_guard`'s `.text`, the code at VA `0x1b302`–`0x1b334` loads three 8-byte immediates and stores them at `[rdi+0x12c8]`, `[rdi+0x12d0]` and `[rdi+0x12d8]`:
+
+   ```text
+   0xda968b97f0fe43b3  0x5b042b05500953a3  0xa48a778e67bb655a
+   ```
+
+   Written little-endian these are the 24 runtime `c1` bytes `b343fef0978b96daa3530950052b045b5a65bb678e778aa4`.
+
+4. **Cross-check against the live map (optional).** On a BPF-capable kernel, running the guard as root and dumping the map confirms the static extraction:
 
    ```bash
    sudo ./flag_guard &
    bpftool map dump id 51
    ```
 
-   The guard prints `Successfully started!`. Map id 51, named `flag_gua.rodata`, contains the patched `c1` values. The source analysis records the live arrays as:
+   The guard prints `Successfully started!`. Map id 51, named `flag_gua.rodata`, matches the three immediates above byte-for-byte. The source analysis recorded the live arrays as:
 
    ```python
    c1 = [-77, 67, -2, -16, -105, -117, -106, -38,
@@ -74,7 +82,7 @@ The handout is named `eBEEF3.14f.tar.gz`, but its content is not gzip. The file 
    DrWeb{3bPf_1s_y0ur_fr3n}
    ```
 
-   The compact solver is preserved in [attachments/solve.py](attachments/solve.py).
+   The compact solver for the source-recorded values is preserved in [attachments/solve.py](attachments/solve.py). [attachments/solve_static.py](attachments/solve_static.py) performs the complete derivation without running anything: it extracts `c1` from the loader immediates and `c2`/`perm` from the embedded BPF object, inverts the check, validates the decoy, and asserts the flag. A summary is recorded in [attachments/evidence/static_derivation.json](attachments/evidence/static_derivation.json).
 
 6. **Confirm against the guard.** The source write-up reports that writing the recovered 24-byte value to `flag.txt` while the guard is running causes `cat flag.txt` to print `NOOOOOOOOO!YOU FOUND IT!`, whereas an incorrect value is passed through unchanged. This confirms that the recovered bytes are exactly the 24 bytes the BPF comparison expects.
 
@@ -84,7 +92,8 @@ The handout is named `eBEEF3.14f.tar.gz`, but its content is not gzip. The file 
 - **Handout disguise:** `eBEEF3.14f.tar.gz` is OpenPGP symmetric-encrypted data, not a gzip stream
 - **Embedded BPF object:** second ELF at file offset `0x51010`, `e_machine = 247` (`EM_BPF`)
 - **Runtime map:** `flag_gua.rodata`, array map id 51
-- **Decoy plaintext:** static `c1` bytes decode to `I tricked you,but where?`
+- **Static `c1` patch:** three immediates at VA `0x1b302`–`0x1b334` of `flag_guard` → `b343fef0978b96daa3530950052b045b5a65bb678e778aa4`
+- **Decoy plaintext:** static `.rodata` `c1` bytes decode to `I tricked you,but where?`
 - **Check formula:** `user[i] = c1[i] XOR c2[perm[i]]` for 24 bytes
 - **Verification behaviour:** correct `flag.txt` content is replaced with `NOOOOOOOOO!YOU FOUND IT!`; wrong content is returned unchanged
 
@@ -92,7 +101,7 @@ The handout is named `eBEEF3.14f.tar.gz`, but its content is not gzip. The file 
 
 - Always check file signatures rather than trusting extensions; OpenPGP, gzip, and tar layers can be nested or disguised.
 - User-space binaries can carry embedded kernel objects. Scanning for nested ELF headers is a quick way to find BPF objects in libbpf skeletons.
-- Runtime-patched data often defeats static extraction. Identifying which map is updated at load time tells the analyst exactly what must be captured from a live instance.
+- Runtime-patched data is not automatically opaque: the loader must contain the values (or the recipe for them), so locating the patch code often recovers them statically. A live map dump remains a useful cross-check.
 - A decoy that decodes to an intelligible message is a strong signal that the static data is intentionally misleading, not that the analysis is wrong.
 - Cross-checking a recovered secret against the target's own verification path provides better evidence than relying on formatting alone.
 
@@ -108,6 +117,8 @@ The handout is named `eBEEF3.14f.tar.gz`, but its content is not gzip. The file 
 | Path | Description |
 | --- | --- |
 | [attachments/solve.py](attachments/solve.py) | Inverts `user[i] = c1[i] XOR c2[perm[i]]` using live map values and prints the decoy comparison |
+| [attachments/solve_static.py](attachments/solve_static.py) | Full static derivation from `flag_guard` and the embedded BPF object |
+| [attachments/evidence/static_derivation.json](attachments/evidence/static_derivation.json) | Extracted tables, decoy plaintext and flag |
 | [source/](source/) | Original package, full extracted source tree, and recursively unpacked nested archives; file inventory in [source-manifest.tsv](../source-manifest.tsv) |
 | [assets/.gitkeep](assets/.gitkeep) | Placeholder; the challenge supplied no image assets |
 
@@ -125,4 +136,4 @@ The original PGP-encrypted archive `eBEEF3.14f.tar.gz`, the complete extracted p
 - **Original package:** `eBEEF3.14f_Writeup/` (source archive `eBEEF3.14f_Writeup.zip`).
 - **Original language:** English.
 - **Materials used:** the source package's `writeup.md` and `solve.py`.
-- **Editorial note:** This is a standardized English rewrite using the repository's common template. The runtime values, map id, offsets, and verification message are taken from the source write-up. The original files are unchanged in the source archive and are published under `source/`, including the encrypted archive and ELF binary.
+- **Editorial note:** This is a standardized English rewrite using the repository's common template. Map id, offsets, and the verification message are taken from the source write-up; the runtime `c1` table is additionally derived statically from the loader's patch immediates and checked against the source-recorded live dump. The original files are unchanged in the source archive and are published under `source/`, including the encrypted archive and ELF binary.

@@ -1,0 +1,15 @@
+YARA compile validation of attachments/rule
+yara-python 4.5.4
+rule: 4858 bytes, 211 lines
+non-ASCII bytes: 19 distinct, first at offset 2711 (CP1251 Russian comments; not UTF-8)
+
+$ yara.compile(filepath="rule")
+SyntaxError: rule(115): undefined identifier "hash"
+
+$ yara.compile(source="import \"hash\"" + rule)   # patched in memory only
+SyntaxError: line 116: syntax error, unexpected ')'
+
+line 115: hash.sha1(@drweb[i], @drweb[i)+] == ""
+
+Conclusion: the published rule is not accepted by YARA 4.5.4 as written.
+The file is preserved unchanged; the flag remains a logic reconstruction.

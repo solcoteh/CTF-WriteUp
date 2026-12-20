@@ -31,7 +31,7 @@ The intended path is to reverse the filename obfuscation and the file-encryption
 DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}
 ```
 
-**Important evidentiary limitation:** the readable PDF used to extract the flag is a derived artifact supplied later in the investigation, not a file found inside the original RAR. The source report explicitly states that byte-exact decryption from the 719,270-byte payload to the 733,191-byte PDF was **not proven**: after subtracting the 32-byte trailer, the payload ciphertext is 719,238 bytes, while the readable PDF is 13,953 bytes longer, and Salsa20/8 is a length-preserving stream cipher. The seed/private scalar was also not recovered. These limitations are retained here rather than obscured.
+**Recovery note:** the payload is now decrypted byte-exactly. The `time()` seed and private scalar were recovered from the weak key generator, and the 719,238-byte ciphertext decrypts to a 719,238-byte PDF (Salsa20/8 is length-preserving). The 733,191-byte `DrWeb_recovered.pdf` supplied during the investigation is a different, re-serialized artifact and is not the payload plaintext. The decrypted payload is published as [attachments/artifacts/decrypted_payload.pdf](attachments/artifacts/decrypted_payload.pdf).
 
 ## Technical Background
 
@@ -39,7 +39,7 @@ DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}
 - **PE32 static analysis.** `Crypt.exe` is a 32-bit Windows console PE with five sections, a PDB path, KERNEL32 imports, and a dynamically resolved `Advapi32.dll`/`SystemFunction036` (`RtlGenRandom`).
 - **Filename obfuscation.** `Crypt.exe` builds encrypted filenames with a custom Base64 alphabet and an RC4-like S-box/PRGA stream. The alphabet is stored at file offset `0x2fee8` (VA `0x4318e8`) and the initial 256-byte S-box at `0x2ff50` (VA `0x431950`).
 - **X25519-based file encryption.** The key generator combines `RtlGenRandom`, `time()`, `srand()`/`rand()`, MD5, and X25519 scalar clamping, then derives a stream key through SHA-512 and Salsa20/8.
-- **PDF artifact validation.** The recovered PDF is inspected with PyMuPDF (`fitz`), rendered to PNG, and checked with `pdfinfo`.
+- **PDF validation.** The decrypted payload is checked as a PDF 1.6 document by length and SHA-256, then opened with PyMuPDF (`pymupdf`) to extract the flag text.
 
 ## Analysis Overview
 
@@ -88,40 +88,37 @@ Only two bytes of the original `RtlGenRandom` output survive. After X25519 clamp
 
 The source analysis records the static public key `28b8e9fa1789a67e48bf471940da1a65de0a7cac582de8948c6e99d3ddd97248` and the trailer public key `d2a472655bb1728f1cc24012d4ab72e876c2d7c4e2bb2faa9bfc444fd2e65016`. SHA-512 (`0x40c520`) of the shared secret feeds a Salsa20/8 keystream (`0x40c250`, rotations 7, 9, 13, 18; 8 rounds; 64-byte blocks). The payload timestamp is `2024-10-10 10:10:10`.
 
-The experimental [attachments/tools/probe_seed.py](attachments/tools/probe_seed.py) was tested with seed `1728555010` and returned `[NO MATCH]`. **The real `time()` seed and private scalar were not recovered in the source package.**
+The experimental [attachments/tools/probe_seed.py](attachments/tools/probe_seed.py) was tested with seed `1728555010` and returned `[NO MATCH]`. The seed was later recovered: `time()` = `1728544210` (2024-10-10 10:10:10 at UTC+03:00) generates the 14 `rand()` low bytes `f140dc63ec656fe010656652f352`; the MD5 tail is `MD5("DrWeb2024{VeRy_1mp0rtAnT_f1le}.pdf") = 128e9b138591456b3c4284918a1ee8e7`; and of the 8,192 effective scalars, the one whose public key equals the payload trailer is `6018f140dc63ec656fe010656652f352128e9b138591456b3c4284918a1ee8e7`. The static public key is assembled in `Crypt.exe` at VA `0x4054a2`–`0x4054ea` from eight `mov dword ptr [esp+...], imm32` immediates rather than stored contiguously.
 
-### 4. Extract the flag from the recovered PDF artifact
+### 4. Decrypt the payload and extract the flag
 
-The derived readable PDF is `DrWeb_recovered.pdf` (733,191 bytes, SHA-256 `32c8b41bb5a9623152d31967847679425833f5524fe9d7f5c8e017c9003156a5`). It is a one-page PDF 1.6 document whose producer metadata is `macOS Версия 10.15.7 (Выпуск 19H2026) Quartz PDFContext, AppendMode 1.1` with ModDate `D:20241007131236Z00'00'`. It contains the flag text and an illustration of a green spider holding a key; the rendered page is [assets/recovered_page.png](assets/recovered_page.png).
+`X25519(scalar, static_public_key)` gives the shared secret `142b1c4d8a02e4da01d9ffb44ed766eb8a22580225453f0afec4888bddb32b24`; its SHA-512 digest is `fbb5f654406588acc7eef4d98df0d7aa9a5ad458e8d4d6211bf0c32c62e31d89...`. The digest supplies the 16-word Salsa20/8 state, with the 64-bit little-endian block counter in words 8–9; XORing the keystream over the 719,238-byte body produces a one-page PDF 1.6 of exactly the same length (SHA-256 `999588d0cc9e56a78028716b4ada7455ebe9d2a82fe40a7ed5c987ea5581237a`). PyMuPDF extracts the flag text.
 
-Running [attachments/tools/extract_pdf_flag.py](attachments/tools/extract_pdf_flag.py) with PyMuPDF extracts:
+The recovered PDF's producer metadata is `macOS Версия 10.15.7 (Выпуск 19H2026) Quartz PDFContext, AppendMode 1.1` with ModDate `D:20241007131236Z00'00'`. The 733,191-byte `DrWeb_recovered.pdf` supplied during the investigation is a different, re-serialized PDF (SHA-256 `32c8b41bb5a9623152d31967847679425833f5524fe9d7f5c8e017c9003156a5`); its rendered page is [assets/recovered_page.png](assets/recovered_page.png). The byte-exact payload plaintext is published as [attachments/artifacts/decrypted_payload.pdf](attachments/artifacts/decrypted_payload.pdf).
 
-```text
-DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}
-```
+### 5. Verify the chain
 
-`pdfinfo` reports `Syntax Error: Invalid XRef entry 0`. PyMuPDF still opens the document, detects one page, and extracts the text. A re-serialized copy was produced to repair the structure, but this is **not** decryption of the payload. The source report says the flag was confirmed by the user against the readable PDF.
-
-### 5. Record the unresolved evidence gap
-
-The payload inside the RAR is 719,270 bytes; treating the last 32 bytes as the ephemeral public key leaves 719,238 bytes of ciphertext. The readable PDF is 733,191 bytes, a difference of 13,953 bytes. Because Salsa20/8 preserves length, the readable PDF cannot be claimed as the byte-exact plaintext of this payload without an additional explanation that the source package does not contain. The flag is therefore reported from the recovered PDF artifact with that limitation explicitly attached.
+[attachments/tools/recover_payload.py](attachments/tools/recover_payload.py) asserts every step: the trailer public key, the recovered scalar, the shared secret, the SHA-512 digest, the PDF length and hash, and the flag text. Its summary is recorded in [attachments/evidence/payload_recovery.json](attachments/evidence/payload_recovery.json). The legacy `run_confirmed.sh`/`verify_artifacts.py` pipeline is preserved unchanged; it predates the full decryption and only checks the older derived artifacts.
 
 ## Key Findings
 
-- **Flag (from the recovered PDF, confirmed by the user according to the source report):** `DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}`
+- **Flag (extracted from the byte-exact decrypted payload):** `DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}`
 - **Decoded PDF filename (not the final flag):** `DrWeb2024{VeRy_1mp0rtAnT_f1le}.pdf`
 - **RAR3 AES-128 key:** `2541c385dd7c6a8403bb77c68b59bb3e`
 - **RAR3 IV:** `ad38a27b4a043a4532e4c4dd114215b9`
 - **RAR KDF:** 16 × 0x4000 SHA-1 iterations with salt `e01e355d3709d4c8`
 - **Weakness:** 14 time-seeded `rand()` low bytes plus 16 MD5 bytes overwrite all but 2 bytes of a 32-byte `RtlGenRandom` buffer; X25519 clamping leaves 13 effective bits (8,192 states per seed)
-- **Unresolved:** exact `time()` seed/private scalar, and byte-exact decryption from the 719,270-byte payload to the 733,191-byte PDF
+- **Recovered `time()` seed:** `1728544210` (2024-10-10 10:10:10 at UTC+03:00)
+- **Recovered private scalar:** `6018f140dc63ec656fe010656652f352128e9b138591456b3c4284918a1ee8e7`
+- **Shared secret / SHA-512:** `142b1c4d8a02e4da01d9ffb44ed766eb8a22580225453f0afec4888bddb32b24` → `fbb5f654406588acc7eef4d98df0d7aa...`
+- **Decrypted payload:** 719,238-byte PDF 1.6, SHA-256 `999588d0cc9e56a78028716b4ada7455ebe9d2a82fe40a7ed5c987ea5581237a`
 
 ## Lessons Learned
 
 - Layered challenge scenarios benefit from strict evidence separation: confirmed archive facts, static disassembly inferences, and derived artifacts must be labelled separately.
 - Replacing most of a CSPRNG buffer with time-seeded `rand()` output reduces key entropy dramatically. Entropy estimates must consider the final effective key after clamping and overwrites.
 - RAR3 encryption is not "decrypt and done": compression sits underneath AES, so a full extractor must decrypt the stream and then decompress it with a compatible library.
-- Stream ciphers do not change plaintext length. Any recovered artifact whose size differs from the ciphertext length requires an explanation before it can be called the original plaintext.
+- Stream ciphers do not change plaintext length. A recovered artifact whose size differs from the ciphertext length is not the original plaintext, even when its text looks right; here the true plaintext is exactly 719,238 bytes, while the 733,191-byte PDF was a separate re-serialized artifact.
 - A flag-shaped decoded filename can be a puzzle intermediate rather than the final answer.
 
 ## Defensive Insights
@@ -136,6 +133,10 @@ The payload inside the RAR is 719,270 bytes; treating the last 32 bytes as the e
 | Path | Description |
 | --- | --- |
 | [assets/recovered_page.png](assets/recovered_page.png) | Rendered page of the recovered PDF showing the flag and spider illustration |
+| [attachments/tools/recover_payload.py](attachments/tools/recover_payload.py) | Full recovery: seed search, X25519, SHA-512, Salsa20/8, PDF validation |
+| [attachments/tools/requirements-recovery.txt](attachments/tools/requirements-recovery.txt) | Dependencies for `recover_payload.py` |
+| [attachments/artifacts/decrypted_payload.pdf](attachments/artifacts/decrypted_payload.pdf) | Byte-exact payload plaintext (719,238 bytes, SHA-256 `999588d0...`) |
+| [attachments/evidence/payload_recovery.json](attachments/evidence/payload_recovery.json) | Seed, scalar, shared secret, hashes and flag from the recovery run |
 | [attachments/tools/extract_rar3.py](attachments/tools/extract_rar3.py) | RAR3 AES decryptor and libarchive decompression wrapper (`rarfile`, `cryptography`, `libarchive`) |
 | [attachments/tools/decode_filename.py](attachments/tools/decode_filename.py) | Custom Base64 + PRGA filename decoder with round-trip check |
 | [attachments/tools/extract_pdf_flag.py](attachments/tools/extract_pdf_flag.py) | PyMuPDF text extractor and page renderer |
@@ -171,4 +172,4 @@ The original `Readme.txt.rar`, the complete extracted package (including `Crypt.
 - **Original package:** `DrWeb_Writeup_Readme.txt/DrWeb_CTF_Complete_Writeup/` (source archive `DrWeb_Writeup_Readme.txt.zip`).
 - **Original language:** Persian.
 - **Materials used:** the source package's `writeup.md` and `README.md`, all seven tools, selected evidence files, and `artifacts/readme.txt`.
-- **Editorial note:** This is a standardized English rewrite. The source report's explicit limitations (unrecovered seed/private scalar and unproven byte-exact payload-to-PDF decryption) are preserved verbatim in meaning. Originals remain unchanged in the source archive; archives, executables, payloads, and PDFs are published under `source/` for archival study.
+- **Editorial note:** This is a standardized English rewrite. The source report left the seed/private scalar unrecovered and the payload-to-PDF decryption unproven; this write-up completes both steps and publishes the byte-exact plaintext. Originals remain unchanged in the source archive; archives, executables, payloads, and PDFs are published under `source/` for archival study.
