@@ -26,23 +26,32 @@ There are three levels of documentation. They are independent:
 
 The current events are in the [CTF Events Index](#ctf-events-index). Details about an event live in that event's README. I do not copy them here.
 
+The `cylabacademy/` folder holds write-ups for CyLab Academy General Skills challenges. Its index is [cylabacademy/GeneralSkills/README.md](cylabacademy/GeneralSkills/README.md).
+
 ## Repository Structure
 
 ```text
 CTF-WriteUp/
 ├── README.md                           # Repository-level README (this file)
-└── DrWeb-CTF-2026/
-    ├── README.md                       # Event-level README
-    ├── source-manifest.tsv             # Event source inventory (size + SHA-256)
-    ├── Note.txt                        # Preserved event-level helper note
-    └── ChallengeName/                  # One directory per challenge
-        ├── README.md                   # Challenge-level write-up
-        ├── assets/                     # Images/media (or .gitkeep if none)
-        ├── attachments/                # Selected scripts, evidence, and notes
-        └── source/
-            ├── original/               # Delivered package, untouched
-            ├── extracted/              # Complete outer extraction
-            └── unpacked/               # Recursively unpacked nested archives
+├── DrWeb-CTF-2026/
+│   ├── README.md                       # Event-level README
+│   ├── source-manifest.tsv             # Event source inventory (size + SHA-256)
+│   ├── Note.txt                        # Preserved event-level helper note
+│   └── ChallengeName/                  # One directory per challenge
+│       ├── README.md                   # Challenge-level write-up
+│       ├── assets/                     # Images/media (or .gitkeep if none)
+│       ├── attachments/                # Selected scripts, evidence, and notes
+│       └── source/
+│           ├── original/               # Delivered package, untouched
+│           ├── extracted/              # Complete outer extraction
+│           └── unpacked/               # Recursively unpacked nested archives
+└── cylabacademy/
+    └── GeneralSkills/                  # CyLab Academy General Skills write-ups
+        ├── README.md                   # Challenge inventory and index
+        └── Challenge-Name/
+            ├── README.md               # Challenge-level write-up
+            ├── attachments/            # Original challenge files (when any)
+            └── images/                 # Real screenshots
 ```
 
 | Level | Location | Responsibility |
