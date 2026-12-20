@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **19** have a write-up so far.
+All **75** General Skills challenges were reviewed. **29** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -34,19 +34,19 @@ All **75** General Skills challenges were reviewed. **19** have a write-up so fa
 | 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
 | 8 | SUDO MAKE ME A SANDWICH | Darkraicg492 | Easy | picoCTF 2026 | open | pending |
 | 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
-| 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
-| 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | pending |
+| 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
+| 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | [Log-Hunt](Log-Hunt/README.md) |
 | 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | pending |
 | 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | pending |
-| 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | pending |
+| 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | [Time-Machine](Time-Machine/README.md) |
 | 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | pending |
 | 19 | endianness | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | pending |
-| 20 | Commitment Issues | Jeffery John | Easy | picoCTF 2024 | solved | pending |
-| 21 | Collaborative Development | Jeffery John | Easy | picoCTF 2024 | solved | pending |
-| 22 | Blame Game | Jeffery John | Easy | picoCTF 2024 | solved | pending |
+| 20 | Commitment Issues | Jeffery John | Easy | picoCTF 2024 | solved | [Commitment-Issues](Commitment-Issues/README.md) |
+| 21 | Collaborative Development | Jeffery John | Easy | picoCTF 2024 | solved | [Collaborative-Development](Collaborative-Development/README.md) |
+| 22 | Blame Game | Jeffery John | Easy | picoCTF 2024 | solved | [Blame-Game](Blame-Game/README.md) |
 | 23 | binhexa | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | pending |
 | 24 | ASCII Numbers | LT 'syreal' Jones | Easy | - | solved | [ASCII-Numbers](ASCII-Numbers/README.md) |
 | 25 | repetitions | Theoneste Byagutangaza | Easy | picoCTF 2023 | solved | [repetitions](repetitions/README.md) |
@@ -88,10 +88,10 @@ All **75** General Skills challenges were reviewed. **19** have a write-up so fa
 | 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | pending |
 | 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | pending |
 | 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
-| 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | pending |
-| 65 | PW Crack 4 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | pending |
-| 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | pending |
-| 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | pending |
+| 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-5](PW-Crack-5/README.md) |
+| 65 | PW Crack 4 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-4](PW-Crack-4/README.md) |
+| 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-3](PW-Crack-3/README.md) |
+| 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | [Python-Wrangling](Python-Wrangling/README.md) |
 | 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | open | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
 | 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | pending |
 | 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | pending |
