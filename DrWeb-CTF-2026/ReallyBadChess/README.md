@@ -9,13 +9,13 @@
 | Category | Reverse Engineering — chess steganography (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The official announcements preserved in the investigation list two wrappers, `DrWeb{FLAG}` and `DrWeb2024{FLAG}`; neither wrapper determines the event year. Category and difficulty are analytical. See the [event README](../README.md).
+> **Provenance note.** The source package puts this challenge in the Dr.Web CTF 2026 (1405) event window. The official announcements kept in the investigation list two wrappers, `DrWeb{FLAG}` and `DrWeb2024{FLAG}`. Neither wrapper tells us the event year. The category and difficulty come from analysis. See the [event README](../README.md).
 
-> **Status warning.** The move sequence and a 28-byte decoded string are strongly reproducible from the supplied files. **An accepted competition flag has not been confirmed.** The detailed investigation in [attachments/ReallyBadChess_Master_EN.md](attachments/ReallyBadChess_Master_EN.md) reports that the literal result and tested wrapped versions were rejected, while an earlier write-up proposed a different case-normalized candidate without a saved judge acceptance. Both are documented below.
+> **Status warning.** The move sequence and a 28-byte decoded string can be reproduced well from the supplied files. **We have not confirmed an accepted competition flag.** The detailed investigation in [attachments/ReallyBadChess_Master_EN.md](attachments/ReallyBadChess_Master_EN.md) says that the literal result and the tested wrapped versions were rejected. An earlier write-up proposed a different candidate with normalized letter case, but there is no saved judge acceptance. Both are described below.
 
 ## Challenge Description
 
-The handout `ReallyBadChess.tar.gz` is a Linux challenge package. Its outer layer is GPG-symmetrically encrypted (AES-256) with the password `drweb`; decrypting it produces a normal gzip-compressed tar archive containing three files:
+The handout `ReallyBadChess.tar.gz` is a Linux challenge package. The outside layer is encrypted with GPG (symmetric, AES-256) using the password `drweb`. After decryption we get a normal gzip-compressed tar archive with three files:
 
 | File | Size | SHA-256 |
 | --- | ---: | --- |
@@ -23,68 +23,68 @@ The handout `ReallyBadChess.tar.gz` is a Linux challenge package. Its outer laye
 | `hint.png` | 44,750 bytes | `8d61bad47cd19ef4ba8b5255ad6d234b535e2deb1412a8cb47cfd61e4eb7cea6` |
 | `map.png` | 70,104 bytes | `9cefbc8d50e66906beacc4a17cd68cbd689df495d05cd81d6ce7f5a7c1773c4a` |
 
-The binary is an x86-64 Linux PIE chess program. It stores a fixed 40-turn sequence of moves; `hint.png` gives case rules for king and pawn moves, and `map.png` maps the 8×8 chessboard squares to characters on a keyboard-like layout. The solver must reverse the binary's hidden move tables, replay the game, decode the white-player destinations through the board map, and apply backspace events.
+The binary is a chess program for x86-64 Linux. It is a PIE (a program that can load at different memory addresses). It stores a fixed sequence of 40 moves. `hint.png` gives rules for the letter case of king and pawn moves. `map.png` maps each square of the 8×8 board to a character in a keyboard-like layout. To solve it, we must reverse the hidden move tables in the binary, replay the game, decode the white player's destination squares through the board map, and apply the Backspace events.
 
-No full prose challenge-card text was preserved in the package. The investigation records that the live challenge card listed the archive under `Unix` and showed zero solves at the time it was checked; that is a time-specific observation, not a current status claim.
+The package does not keep the full challenge text. The investigation notes that the live challenge card listed the archive under `Unix` and showed zero solves when it was checked. That was true only at that time; it is not a claim about now.
 
 ## Technical Background
 
-- **GPG-wrapped tar archive.** The `.tar.gz` extension is misleading at the outermost layer: the bytes are OpenPGP symmetric-encrypted data. Decryption with `drweb` yields `clear.tar.gz`, then a three-member tar archive.
-- **Hidden tables in the ELF.** At least five routines matter:
-  - `sub_3b42` builds the board and three ordered 40-record move tables: bot starting squares, encoded white-player records (piece, file, rank), and bot destinations.
-  - `sub_913c` creates the initial board.
-  - `sub_e25e` checks a player move.
-  - `sub_f302` performs the bot move.
-  - `sub_8398` compares the expected move sequence.
-- **Encoded ranks.** White-player records store a piece letter, a file letter, and a shifted rank character. The source documents give the transform as `encoded_row = ((real_row + 4) % 8) + 1` and the inverse as `real_row = ((encoded_row + 2) % 8) + 1`. Equivalently, from the stored ASCII character `c`, `board_rank = ((ord(c) - 0x2e) % 8) + 1`.
-- **Board map and case rules.** `map.png` assigns a character to each square. `hint.png` states that the king produces uppercase letters and the pawn produces lowercase letters. The `H1` square is `BACKSPACE`. An earlier write-up also applies a capture-dependent rule: keep the case when the destination square held a piece before the move, and toggle the case when it did not.
-- **Fixed bot, not a chess engine.** The bot plays scripted moves rather than evaluating chess positions, making the whole sequence deterministic and replayable.
+- **A tar archive inside GPG.** The `.tar.gz` extension is misleading for the outside layer. The bytes are OpenPGP symmetric-encrypted data. Decryption with `drweb` gives `clear.tar.gz`, and then a tar archive with three members.
+- **Hidden tables in the ELF.** At least five functions matter:
+  - `sub_3b42` builds the board and three move tables, each with 40 records in order: the bot's starting squares, encoded white-player records (piece, file, rank), and the bot's destination squares.
+  - `sub_913c` creates the first board.
+  - `sub_e25e` checks a player's move.
+  - `sub_f302` makes the bot's move.
+  - `sub_8398` compares the move sequence with the expected one.
+- **Encoded ranks.** A white-player record stores a piece letter, a file letter, and a shifted rank character. The source documents give the transform as `encoded_row = ((real_row + 4) % 8) + 1`. The inverse is `real_row = ((encoded_row + 2) % 8) + 1`. In the same way, from the stored ASCII character `c`, `board_rank = ((ord(c) - 0x2e) % 8) + 1`.
+- **Board map and case rules.** `map.png` gives a character for each square. `hint.png` says that the king gives uppercase letters and the pawn gives lowercase letters. The `H1` square is `BACKSPACE`. An earlier write-up also uses a rule that depends on captures: if the destination square had a piece before the move, keep the case. If not, flip the case.
+- **A fixed bot, not a chess engine.** The bot plays moves from a script. It does not evaluate chess positions. So the whole sequence is deterministic (the same every time) and can be replayed.
 
 ## Analysis Overview
 
 ### 1. Decrypt and verify the archive
 
-The encrypted input is 141,090 bytes (SHA-256 `8e51714f...`); the decrypted `clear.tar.gz` is 140,995 bytes (SHA-256 `18a37b78...`). After GPG decryption with `drweb`, the tar listing contains exactly three ordinary files and no links. Extracted hashes were checked against the copies in the source package and match.
+The encrypted input is 141,090 bytes (SHA-256 `8e51714f...`). The decrypted `clear.tar.gz` is 140,995 bytes (SHA-256 `18a37b78...`). After GPG decryption with `drweb`, the tar listing has exactly three normal files and no links. We checked the hashes of the extracted files against the copies in the source package. They match.
 
 ### 2. Read the visual hints
 
-[assets/hint.png](assets/hint.png) shows a king silhouette with the instruction "THE KING DOES FLAG LIKE THIS" and a pawn silhouette with a lowercase-case instruction, establishing king → uppercase and pawn → lowercase. [assets/map.png](assets/map.png) is an 8×8 board of keyboard characters; the bottom-right square `H1` is marked `BACKSPACE`.
+[assets/hint.png](assets/hint.png) shows a king shape with the instruction "THE KING DOES FLAG LIKE THIS". It also shows a pawn shape with an instruction about lowercase. So the king gives uppercase and the pawn gives lowercase. [assets/map.png](assets/map.png) is an 8×8 board of keyboard characters. The bottom-right square `H1` is marked `BACKSPACE`.
 
-The source investigation warns that PNG pixels cannot prove which Unicode dash character the designer originally intended at square `F4`. The English write-up treats it as the ASCII hyphen `-`. That glyph ambiguity is one of the unresolved points.
+The source investigation warns that the PNG pixels cannot prove which Unicode dash character the designer wanted at square `F4`. The English write-up treats it as the ASCII hyphen `-`. This unclear glyph is one of the open points.
 
 ### 3. Recover the three move tables
 
-Disassembly of the constructor and move-check routines identifies three aligned groups of 40 records. For each white turn:
+Disassembly of the constructor and the move-check functions shows three groups of 40 records, lined up. For each white turn:
 
 1. Read the piece type from the encoded white-player record.
 2. Convert the stored rank to the real board rank.
 3. Map the destination square through `map.png`.
 4. Apply the case rule for the moving piece.
-5. If the destination is `H1`, emit a Backspace event.
+5. If the destination is `H1`, send a Backspace event.
 
-The rank transform and its inverse were checked against all 40 stored records. The complete 40-row player-move table and bot tables are reproduced in the appendices of [attachments/ReallyBadChess_Master_EN.md](attachments/ReallyBadChess_Master_EN.md) and [attachments/ReallyBadChess_Writeup_EN.md](attachments/ReallyBadChess_Writeup_EN.md).
+We checked the rank transform and its inverse against all 40 stored records. The full 40-row player-move table and the bot tables are copied in the appendices of [attachments/ReallyBadChess_Master_EN.md](attachments/ReallyBadChess_Master_EN.md) and [attachments/ReallyBadChess_Writeup_EN.md](attachments/ReallyBadChess_Writeup_EN.md).
 
 ### 4. Replay the game in a sandbox
 
-The reconstructed initial board has White with a king on `A1` and a pawn on `H1`, while Black fills ranks 3–8 in a non-standard dense pattern. The menu accepts `n` (new game), `m` (move), source and destination squares on separate lines, and `q` (quit). An input file for all 40 white moves was generated and replayed against the original unmodified binary using a Linux launcher restricted with `libseccomp` after Bubblewrap and Landlock attempts failed in the environment.
+In the rebuilt first board, White has a king on `A1` and a pawn on `H1`. Black fills ranks 3–8 in a dense, non-standard pattern. The menu accepts `n` (new game), `m` (move), the source and destination squares on separate lines, and `q` (quit). We made an input file for all 40 white moves and replayed it against the original, unmodified binary. We used a Linux launcher restricted with `libseccomp`, because Bubblewrap and Landlock did not work in this environment.
 
-The recorded run exited with status 0 after about two minutes (the bot pauses three seconds per turn) and produced 371,071 bytes of stdout. Static extraction and replay agreed on all 40 turns for both sides. The game ends with a white-win message containing the unresolved clue:
+The recorded run ended with status 0 after about two minutes (the bot waits three seconds per turn). It produced 371,071 bytes of stdout. Static extraction and replay agreed on all 40 turns for both sides. The game ends with a white-win message that contains this open clue:
 
 ```text
 It was in every soviet ...!
 ```
 
-The binary has a shortcut branch that reaches the end-of-game message once the move count and side match, so the win message alone does not prove that a candidate flag is accepted. The English write-up reports that changing only the last white destination from `C3` to `D8` still produced the same white-win message.
+The binary has a shortcut branch. It reaches the end-of-game message as soon as the move count and the side match. So the win message alone does not prove that a candidate flag is accepted. The English write-up says that changing only the last white destination from `C3` to `D8` still gave the same white-win message.
 
 ### 5. Extract the text and apply Backspace
 
-Reading the 40 white destinations and applying the hint case rule produces this raw event stream (`\x08` is one Backspace event):
+We read the 40 white destination squares and applied the case rule from the hint. This gives the raw event stream below (`\x08` is one Backspace event):
 
 ```text
 Dr.\x08wEb{R<\x083e3w\x08@1lY_b+\x08-8\x08D_<[-]'\x08e5S!}
 ```
 
-The six Backspaces occur at turns 4, 11, 16, 24, 27, and 35, removing the characters `.`, `<`, `w`, `+`, `8`, and `'` respectively. The resulting direct 28-byte text is:
+The six Backspaces are at turns 4, 11, 16, 24, 27, and 35. They remove the characters `.`, `<`, `w`, `+`, `8`, and `'`. The direct 28-byte text is:
 
 ```text
 DrwEb{R3e3@1lY_b-D_<[-]e5S!}
@@ -92,17 +92,17 @@ DrwEb{R3e3@1lY_b-D_<[-]e5S!}
 
 Its SHA-256 is `3fb3168414a95f993cffc00350fd2e368d0604093c6c2a20225cc7c1d7ca3524`.
 
-The earlier English write-up applies an additional capture-dependent case toggle at this point (keep case on captures, reverse case on non-captures) and obtains:
+The earlier English write-up adds a case flip that depends on captures at this point (keep the case on captures, reverse it on non-captures). It gets:
 
 ```text
 DrWeb{r3E3@1ly_B-d_<[-]E5s!}
 ```
 
-The merged master investigation keeps the direct map/hint result as the reproducible output and records that acceptance of the case-normalized variant is not established by saved submission logs. It also records that the earlier English write-up listed `DrWeb{R3e3@1lY_b-D_<[-]e5S!}` as another tried candidate.
+The merged master investigation keeps the direct map/hint result as the reproducible output. It records that saved submission logs do not show that the case-normalized variant was accepted. It also records that the earlier English write-up listed `DrWeb{R3e3@1lY_b-D_<[-]e5S!}` as another candidate that was tried.
 
 ### 6. Submission history and open questions
 
-The official announcement preserved in the package listed the two wrappers `DrWeb{FLAG}` and `DrWeb2024{FLAG}`. The recorded participant history includes:
+The official announcement kept in the package listed the two wrappers `DrWeb{FLAG}` and `DrWeb2024{FLAG}`. The recorded history from participants includes:
 
 | Candidate | Basis | Reported outcome |
 | --- | --- | --- |
@@ -112,33 +112,33 @@ The official announcement preserved in the package listed the two wrappers `DrWe
 | `DrWeb{R3e3@1lY_b-D_<-e5S!}` | Removing brackets in `[-]` | Rejection reported after the bracket-removal suggestion |
 | `DrWeb{r3E3@1ly_B-d_<[-]E5s!}` | Earlier write-up's capture-based case toggle | No saved judge acceptance in the package |
 
-Actual submission request bodies were not captured, so this rejection history is participant-reported rather than a preserved server request/response log.
+We did not capture the actual submission requests. So this rejection history comes from the participants, not from a saved server request/response log.
 
 ## Key Findings
 
 - **Reproducible 28-byte decoded text:** `DrwEb{R3e3@1lY_b-D_<[-]e5S!}` (28 ASCII bytes, no newline; SHA-256 `3fb3168414a95f993cffc00350fd2e368d0604093c6c2a20225cc7c1d7ca3524`)
-- **Case-normalized candidate from the earlier English write-up:** `DrWeb{r3E3@1ly_B-d_<[-]E5s!}` — **unconfirmed**
+- **Candidate with normalized case from the earlier English write-up:** `DrWeb{r3E3@1ly_B-d_<[-]E5s!}` — **unconfirmed**
 - **Accepted competition flag:** **Unknown / not confirmed** in the available evidence
 - **Archive facts:** `ReallyBadChess` 88,376 bytes; `hint.png` 44,750 bytes; `map.png` 70,104 bytes; three-member GPG-protected tar archive
 - **Move sequence:** 40 white turns, fixed bot responses, six Backspace events at turns 4, 11, 16, 24, 27, and 35
-- **Unresolved questions:** exact accepted flag string; whether a second step follows the map reading; meaning of the `"It was in every soviet ...!"` clue; original intended Unicode character at `F4`; whether the checker is static or regex; whether a different archive/card version exists
+- **Open questions:** what is the exact accepted flag; is there a second step after the map reading; what does the `"It was in every soviet ...!"` clue mean; which Unicode character was intended at `F4`; is the checker static or a regex; does another archive or card version exist
 
 ## Lessons Learned
 
-- A reproducible decoding is not the same as an accepted flag. Keeping those claims separate is essential when submission logs are missing.
-- A game's "win" message may be triggered by a shortcut branch and is weak evidence of correctness. Validation requires the actual judge or a verified local comparator.
-- Sandboxed replay with syscall filtering can confirm move tables without trusting or exposing the host, but failed isolation attempts (Bubblewrap, Landlock) must be documented rather than hidden.
-- Image glyphs can carry ambiguity. A single pixel-rendered dash may represent ASCII hyphen, Unicode hyphen, minus, or another dash; manual character swaps are not a reproducible decoding rule.
-- Preserving raw intermediate streams (all 40 events, not just the final 28 characters) is necessary to test any new hypothesis about case, brackets, or punctuation.
-- The year wrapper cannot be inferred from archive dates or habit; official announcements must be checked, and here both wrappers were announced.
+- A decoding you can reproduce is not the same as an accepted flag. Keep these two claims separate, especially when submission logs are missing.
+- A game's "win" message may come from a shortcut branch, so it is weak proof. Real validation needs the actual judge or a local checker you have verified.
+- A sandboxed replay with system-call filtering can confirm the move tables without trusting or exposing the host machine. But failed isolation attempts (Bubblewrap, Landlock) must be written down, not hidden.
+- A glyph in an image can be unclear. A dash drawn in pixels may be an ASCII hyphen, a Unicode hyphen, a minus sign, or another dash. Changing characters by hand is not a decoding rule you can reproduce.
+- Keep the raw intermediate streams (all 40 events, not only the final 28 characters). You need them to test any new idea about case, brackets, or punctuation.
+- Do not guess the year wrapper from archive dates or habit. Check the official announcements. Here, both wrappers were announced.
 
 ## Defensive Insights
 
-- Do not rely on terminal rendering or a local win banner as proof of a successful check; verification logic must compare against an authoritative validator.
-- For CTF organizers and software authors, flag validators should return consistent, auditable outcomes and should not contain bypass branches that skip the final comparison. If regex flags are used, document the exact expected pattern rather than leaving participants to guess character classes such as `[-]`.
-- When embedding data in fixed game tables, hash-pinning and reproducible test vectors help analysts distinguish intended content from interpretation errors.
-- ASCII/Unicode normalization matters in detection and validation. Ambiguous glyphs should be specified unambiguously in challenge files or validated against multiple equivalent forms.
-- Malware analysts can borrow the same discipline: separate extracted data, derived interpretations, and unverified hypotheses, and record the exact tooling and limits of each replay environment.
+- Do not trust terminal output or a local win banner as proof. The check must compare against an authoritative validator.
+- For CTF organizers and software authors: a flag validator should give consistent results that can be checked. It should not have bypass branches that skip the final comparison. If you use regex flags, write down the exact expected pattern. Do not leave players to guess character classes such as `[-]`.
+- When you put data in fixed game tables, hash-pinning and test vectors you can reproduce help analysts tell intended content from mistakes in interpretation.
+- ASCII/Unicode normalization matters for detection and validation. Challenge files should state unclear glyphs clearly, or the checker should accept several equivalent forms.
+- Malware analysts can use the same habit: keep extracted data, your interpretations, and unverified ideas separate. Write down the exact tools and the limits of each replay environment.
 
 ## Related Files and Assets
 
@@ -150,7 +150,7 @@ Actual submission request bodies were not captured, so this rejection history is
 | [attachments/ReallyBadChess_Writeup_EN.md](attachments/ReallyBadChess_Writeup_EN.md) | Earlier English write-up proposing the capture-based case variant |
 | [source/](source/) | Original package, full extracted source tree, and recursively unpacked nested archives; file inventory in [source-manifest.tsv](../source-manifest.tsv) |
 
-The original source folder `ReallyBadChe/` (14 files, including the PGP-encrypted `ReallyBadChess.tar.gz` and the other archives), the complete extracted investigation material, and the recursively unpacked archives are published under [source/](source/). This includes the decrypted tar.gz (140,995 bytes; called `clear.tar.gz` in the analysis), the `ReallyBadChess` ELF binary, decompiler output, thread notes, the reference chess project, and the checklists. The two PNGs and English analysis documents are also included in `assets/` and `attachments/`.
+The original source folder `ReallyBadChe/` (14 files, including the PGP-encrypted `ReallyBadChess.tar.gz` and the other archives), all the extracted investigation material, and the unpacked archives are in [source/](source/). This includes the decrypted tar.gz (140,995 bytes, called `clear.tar.gz` in the analysis), the `ReallyBadChess` ELF binary, decompiler output, thread notes, the reference chess project, and the checklists. The two PNGs and the English analysis documents are also in `assets/` and `attachments/`.
 
 ## References
 
@@ -168,6 +168,6 @@ The original source folder `ReallyBadChe/` (14 files, including the PGP-encrypte
 ## Original Source
 
 - **Original package:** the `ReallyBadChe/` source folder (`ReallyBadChess_Master_EN.md`, `ReallyBadChess_Writeup.md`, `hint.png`, `map.png`, and the archives that expand to the investigation folders).
-- **Original language:** `ReallyBadChess_Master_EN.md` is English but consolidates Persian and English source documents (including `ReallyBadChess_Handoff_FA.md`, `ReallyBadChess_Writeup_EN.md`, and `ReallyBadChess_FA.md`); `ReallyBadChess_Writeup.md` is English.
-- **Materials used:** both English analysis documents, the two PNG assets, and referenced hash/table values from the master investigation.
-- **Editorial note:** This English rewrite preserves the unresolved validation status rather than promoting an unconfirmed candidate to a final flag. Both original English analyses are included unchanged in `attachments/`; binaries, archives, and auxiliary tool/investigation bundles are also published under `source/`.
+- **Original language:** `ReallyBadChess_Master_EN.md` is English, but it brings together Persian and English source documents (including `ReallyBadChess_Handoff_FA.md`, `ReallyBadChess_Writeup_EN.md`, and `ReallyBadChess_FA.md`). `ReallyBadChess_Writeup.md` is English.
+- **Materials used:** both English analysis documents, the two PNG files, and hash/table values referenced from the master investigation.
+- **Editorial note:** This English rewrite keeps the unresolved validation status. It does not promote an unconfirmed candidate to a final flag. Both original English analyses are in `attachments/` unchanged. Binaries, archives, and auxiliary tool/investigation bundles are also in `source/`.

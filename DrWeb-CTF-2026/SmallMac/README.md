@@ -9,35 +9,35 @@
 | Category | Reverse Engineering — macOS Mach-O and authenticated encryption (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The `DrWeb2024{...}` wrapper is the challenge flag format and is not evidence of the event year. Category and difficulty are analytical. See the [event README](../README.md).
+> **Provenance note.** The source package puts this challenge in the Dr.Web CTF 2026 (1405) event window. The `DrWeb2024{...}` wrapper is only the flag format. It is not proof of the event year. The category and difficulty come from analysis. See the [event README](../README.md).
 
 ## Challenge Description
 
-The handout `SmallMac.zip` is a WinZip AES-256 archive protected with the password `drweb`. It contains a macOS application bundle named `CTF.app`. The main executable is the x86-64 Mach-O binary:
+The handout `SmallMac.zip` is a WinZip AES-256 archive. It is protected with the password `drweb`. It holds a macOS application bundle named `CTF.app`. The main executable is the x86-64 Mach-O binary:
 
 ```text
 CTF.app/Contents/MacOS/CTF
 ```
 
-The app contains two independent authenticated-encryption paths:
+The app has two separate authenticated-encryption paths:
 
-- an **AES-GCM** path that decrypts to a decoy flag, and
-- a **ChaCha20-Poly1305** path that decrypts to the real challenge flag.
+- an **AES-GCM** path that decrypts to a decoy flag
+- a **ChaCha20-Poly1305** path that decrypts to the real challenge flag
 
-The binary was analysed statically; it was not executed on macOS. The accepted flag format is `DrWeb2024{...}`.
+We analysed the binary statically (we read it and did not run it). We did not run it on macOS. The accepted flag format is `DrWeb2024{...}`.
 
 ## Technical Background
 
-- **WinZip AES.** The outer archive uses WinZip AES-256 with AE-2 authentication, so the correct password must be verified against the 2-byte password verifier and 10-byte HMAC before decompression.
-- **macOS app bundle.** `CTF.app` has a standard `Contents/` layout: `MacOS/CTF`, `Info.plist`, `Resources/` (including `AppIcon.icns`, `Assets.car`, `CTF.momd`,`CTF.omo`, `VersionInfo.plist`), and `_CodeSignature/CodeResources`.
-- **Mach-O and CryptoKit.** The executable links Apple's CryptoKit framework, where the SHA-256, AES-GCM, and ChaCha20-Poly1305 symbols are visible in the import table and disassembly.
-- **Single key, two nonces.** Both decryption paths use the same 32-byte key, the SHA-256 digest of an ASCII seed. Each path has its own nonce, ciphertext, and authentication tag.
+- **WinZip AES.** The outside archive uses WinZip AES-256 with AE-2 authentication. So the correct password must pass two checks before decompression: the 2-byte password verifier and the 10-byte HMAC.
+- **macOS app bundle.** `CTF.app` has the usual `Contents/` layout: `MacOS/CTF`, `Info.plist`, `Resources/` (including `AppIcon.icns`, `Assets.car`, `CTF.momd`,`CTF.omo`, `VersionInfo.plist`), and `_CodeSignature/CodeResources`.
+- **Mach-O and CryptoKit.** The executable links Apple's CryptoKit framework. The SHA-256, AES-GCM, and ChaCha20-Poly1305 symbols are visible in the import table and the disassembly.
+- **One key, two nonces.** Both decryption paths use the same 32-byte key. The key is the SHA-256 hash of an ASCII seed. Each path has its own nonce, ciphertext, and authentication tag.
 
 ## Analysis Overview
 
-1. **Extract the WinZip AES archive.** Using the password `drweb`, the archive yields `CTF.app`. [attachments/extract_winzip_aes.py](attachments/extract_winzip_aes.py) implements the WinZip AES extraction directly. Archive contents and sizes are recorded in [attachments/evidence/archive_inventory.txt](attachments/evidence/archive_inventory.txt).
+1. **Extract the WinZip AES archive.** With the password `drweb`, the archive gives us `CTF.app`. [attachments/extract_winzip_aes.py](attachments/extract_winzip_aes.py) does the WinZip AES extraction directly. The archive contents and sizes are in [attachments/evidence/archive_inventory.txt](attachments/evidence/archive_inventory.txt).
 
-2. **Fingerprint the bundle and executable.** Key metadata:
+2. **Describe the bundle and the executable.** Key metadata:
 
    | Field | Value |
    | --- | --- |
@@ -49,23 +49,23 @@ The binary was analysed statically; it was not executed on macOS. The accepted f
    | Xcode version | 1540 |
    | Resources | `AppIcon.icns`, `Assets.car`, `CTF.momd/CTF.mom`, `CTF.omo`, `VersionInfo.plist`, `_CodeSignature/CodeResources` |
 
-   Full metadata and hashes are in [attachments/evidence/metadata.txt](attachments/evidence/metadata.txt), [attachments/evidence/archive_inventory.txt](attachments/evidence/archive_inventory.txt), and [attachments/evidence/hashes.sha256](attachments/evidence/hashes.sha256).
+   The full metadata and hashes are in [attachments/evidence/metadata.txt](attachments/evidence/metadata.txt), [attachments/evidence/archive_inventory.txt](attachments/evidence/archive_inventory.txt), and [attachments/evidence/hashes.sha256](attachments/evidence/hashes.sha256).
 
-3. **Locate the cryptographic routines.** Static disassembly and import inspection identify CryptoKit calls for SHA-256, AES-GCM, and ChaCha20-Poly1305. Relevant disassembly is in [attachments/evidence/crypto_disassembly.txt](attachments/evidence/crypto_disassembly.txt) and relevant strings in [attachments/evidence/relevant_strings.txt](attachments/evidence/relevant_strings.txt).
+3. **Find the crypto routines.** Static disassembly and import inspection show CryptoKit calls for SHA-256, AES-GCM, and ChaCha20-Poly1305. The relevant disassembly is in [attachments/evidence/crypto_disassembly.txt](attachments/evidence/crypto_disassembly.txt), and the relevant strings are in [attachments/evidence/relevant_strings.txt](attachments/evidence/relevant_strings.txt).
 
-4. **Derive the symmetric key.** The binary computes SHA-256 over the ASCII seed:
+4. **Derive the key.** The binary computes SHA-256 over the ASCII seed:
 
    ```text
    NotFlag{from_DrWeb_with_love}
    ```
 
-   The resulting 32-byte key is:
+   The result is a 32-byte key:
 
    ```text
    c6d6c074e8dbf58a77f40a5180eabbaefdb5cb2c531aa5fe6bdc856304db4dee
    ```
 
-5. **Decrypt the AES-GCM path (decoy).** Using the constant labelled `uint64_const` as the nonce, the AES-GCM ciphertext
+5. **Decrypt the AES-GCM path (decoy).** Here the nonce is the constant labelled `uint64_const`. The AES-GCM ciphertext
 
    ```text
    311a70d1f2ec7e83c6b56b1418500409f74581657ae6399fcb0afa100a46259b484723c2d7eedd43
@@ -77,15 +77,15 @@ The binary was analysed statically; it was not executed on macOS. The accepted f
    6a73fca12d69e8852c89e95b6d35db0b
    ```
 
-   authenticates and decrypts to:
+   passes authentication and decrypts to:
 
    ```text
    NotFlag{who_the_hell_put_this_one_here?}
    ```
 
-   This is a deliberate decoy: it is valid ciphertext under the same key, but its prefix is `NotFlag`, not the challenge wrapper.
+   This is a deliberate decoy. It is valid ciphertext under the same key, but it starts with `NotFlag`, not the challenge wrapper.
 
-6. **Decrypt the ChaCha20-Poly1305 path (real flag).** Using the constant labelled `int128_const` as the nonce, the ChaCha20-Poly1305 ciphertext
+6. **Decrypt the ChaCha20-Poly1305 path (real flag).** Here the nonce is the constant labelled `int128_const`. The ChaCha20-Poly1305 ciphertext
 
    ```text
    7dfef6cb99642e5e26447dd64a448224ea759af3aaf0c70e0d84387d13
@@ -97,13 +97,13 @@ The binary was analysed statically; it was not executed on macOS. The accepted f
    311699c71778094e5e33a6b00c3ff0b7
    ```
 
-   authenticates and decrypts to:
+   passes authentication and decrypts to:
 
    ```text
    DrWeb2024{T1m3_7o_G3t_5w1F7y}
    ```
 
-7. **Verify with the standalone solver.** [attachments/solve.py](attachments/solve.py) reproduces both paths offline. It derives the SHA-256 key, verifies/decrypts both AEAD ciphertexts, reports the decoy, and prints the real flag. The source package reports this expected output:
+7. **Check with the standalone solver.** [attachments/solve.py](attachments/solve.py) reproduces both paths offline. It derives the SHA-256 key, verifies and decrypts both AEAD ciphertexts, reports the decoy, and prints the real flag. The source package gives this expected output:
 
    ```text
    [+] Seed       : NotFlag{from_DrWeb_with_love}
@@ -128,18 +128,18 @@ The binary was analysed statically; it was not executed on macOS. The accepted f
 
 ## Lessons Learned
 
-- Two correctly authenticated ciphertexts can exist under the same key. The valid flag must match the mandated wrapper and be selected from the intended code path, not merely be decryptable.
-- AEAD tags make it easy to verify that extracted nonce/ciphertext/tag constants are complete and correctly transcribed; both paths authenticate before plaintext is trusted.
-- Apple's CryptoKit calls are visible in static Mach-O analysis, allowing offline verification without macOS.
-- The seed itself looks like a flag (`NotFlag{...}`) and is used only for key derivation; treating every flag-shaped string as an answer would be a mistake.
-- Preserving the exact constant names (`uint64_const`, `int128_const`) helps map disassembly operands to the solver inputs.
+- Two ciphertexts can both authenticate correctly under the same key. The valid flag must match the required wrapper and come from the intended code path. Being decryptable is not enough.
+- AEAD tags make it easy to check that the nonce, ciphertext, and tag constants are complete and copied correctly. Both paths authenticate before we trust the plaintext.
+- Apple's CryptoKit calls are visible in static Mach-O analysis. So we can verify offline, without macOS.
+- The seed itself looks like a flag (`NotFlag{...}`), but it is only used to derive the key. It is a mistake to treat every flag-shaped string as the answer.
+- Keep the exact constant names (`uint64_const`, `int128_const`). They help you match disassembly operands to the solver inputs.
 
 ## Defensive Insights
 
-- Hiding a secret in a macOS app by deriving a key from a constant seed is not secure. Static analysis reveals both the seed and the ciphertext/tag constants.
-- A decoy path can mislead automated scanners that search for `Flag{`-like patterns. Validation should check the official wrapper and the surrounding control flow.
-- Client-side binaries should not contain licence keys or confidential data. If local encryption is required, use Keychain-protected keys or hardware-backed storage rather than hard-coded derivation material.
-- For defenders, unusual CryptoKit imports in an unsigned or ad-hoc app bundle, especially two parallel AEAD paths, are worth reviewing statically before execution. Always verify bundle signatures and notarization on real systems.
+- Do not hide a secret in a macOS app by deriving a key from a constant seed. Static analysis reveals the seed and the ciphertext/tag constants.
+- A decoy path can fool automatic scanners that look for `Flag{`-like patterns. Validation should check the official wrapper and the control flow around it.
+- Programs on the user's computer should not contain licence keys or secret data. If you need local encryption, use keys protected by Keychain or storage backed by hardware. Do not hard-code the key material.
+- For defenders: an unsigned or ad-hoc app bundle with unusual CryptoKit imports is worth a static review before you run it. This is even more true with two AEAD paths side by side. On real systems, always check bundle signatures and notarization.
 
 ## Related Files and Assets
 
@@ -158,7 +158,7 @@ The binary was analysed statically; it was not executed on macOS. The accepted f
 | [source/](source/) | Original package, full extracted source tree, and recursively unpacked nested archives; file inventory in [source-manifest.tsv](../source-manifest.tsv) |
 | [assets/.gitkeep](assets/.gitkeep) | Placeholder; the challenge supplied no standalone image assets |
 
-The original `SmallMac.zip`, the complete extracted package (including the `CTF.app` bundle, Mach-O executable, resources, and the 393 KB `disassembly_full.txt`), and the unpacked app bundle are published under [source/](source/) (password `drweb`).
+The original `SmallMac.zip`, the full extracted package (including the `CTF.app` bundle, the Mach-O executable, resources, and the 393 KB `disassembly_full.txt`), and the unpacked app bundle are in [source/](source/) (password `drweb`).
 
 ## References
 
@@ -172,4 +172,4 @@ The original `SmallMac.zip`, the complete extracted package (including the `CTF.
 - **Original package:** `SmallMac_CTF_Writeup/SmallMac_CTF_Writeup/` (source archive `SmallMac_CTF_Writeup.zip`).
 - **Original language:** Persian.
 - **Materials used:** the source package's `writeup.md`, `solve.py`, `extract_winzip_aes.py`, `analyze.sh`, `requirements.txt`, and selected evidence text files.
-- **Editorial note:** This is a standardized English rewrite. Scripts and evidence were copied unchanged; binaries, app resources, and original archives are also published under `source/` for archival study.
+- **Editorial note:** This is a standard English rewrite. Scripts and evidence were copied unchanged. Binaries, app resources, and the original archives are also in `source/` for archival study.
