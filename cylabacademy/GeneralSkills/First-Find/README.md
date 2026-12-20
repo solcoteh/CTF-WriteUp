@@ -25,6 +25,10 @@ Practice moving through a folder tree and locating one file by name.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The First Find challenge page](images/challenge-overview.png)
+
 ### Step 1: Download and extract
 
 ```bash

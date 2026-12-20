@@ -25,6 +25,10 @@ Decode the layers until readable text appears.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The repetitions challenge page](images/challenge-overview.png)
+
 ### Step 1: Look at the file
 
 ```text

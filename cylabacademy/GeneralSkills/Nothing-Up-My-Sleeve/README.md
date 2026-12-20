@@ -26,6 +26,10 @@ Read the flag directly from the file.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Nothing Up My Sleeve challenge page](images/challenge-overview.png)
+
 ### Step 1: Download
 
 Click `flag.txt` on the challenge page.

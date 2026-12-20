@@ -42,6 +42,10 @@ if user_input == "\\x65\\x65\\x65":
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The bytemancy 0 challenge page](images/challenge-overview.png)
+
 ### Step 1: Launch the instance
 
 Open the challenge page and click **Launch Instance**. Wait a moment. The page then shows a connection line like:

@@ -25,6 +25,10 @@ Unzip the archive and locate the flag efficiently.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Big Zip challenge page](images/challenge-overview.png)
+
 ### Step 1: Download and extract
 
 ```bash

@@ -26,6 +26,10 @@ Combine the work from all branches.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Collaborative Development challenge page](images/challenge-overview.png)
+
 ### Step 1: Extract and look at the branches
 
 ```bash

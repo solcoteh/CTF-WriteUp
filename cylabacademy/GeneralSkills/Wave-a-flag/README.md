@@ -25,6 +25,10 @@ Find the flag in the program's help output.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Wave a flag challenge page](images/challenge-overview.png)
+
 ### Step 1: Download the file
 
 Click the link on the challenge page. You get a file named `warm`.

@@ -25,6 +25,10 @@ Read the checker, find the password, and decrypt the flag.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The PW Crack 1 challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the checker
 
 ```python

@@ -26,6 +26,10 @@ Practice navigating a deep directory tree and reading a file safely.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Tab, Tab, Attack challenge page](images/challenge-overview.png)
+
 ### Step 1: Extract
 
 ```bash

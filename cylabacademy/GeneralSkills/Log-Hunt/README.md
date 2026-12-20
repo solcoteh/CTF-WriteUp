@@ -25,6 +25,10 @@ Collect the flag pieces in the right order and remove duplicates.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Log Hunt challenge page](images/challenge-overview.png)
+
 ### Step 1: Find the interesting lines
 
 ```bash

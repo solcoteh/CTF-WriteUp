@@ -25,6 +25,10 @@ Convert the numbers into readable text.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The ASCII Numbers challenge page](images/challenge-overview.png)
+
 ### Step 1: Copy the numbers
 
 ```text

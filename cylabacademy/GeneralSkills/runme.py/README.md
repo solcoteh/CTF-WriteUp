@@ -24,6 +24,10 @@ Understand what the script does and find the flag.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The runme.py challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the file
 
 ```python

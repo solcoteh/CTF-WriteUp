@@ -28,6 +28,10 @@ Find a deleted file inside the Git history.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Commitment Issues challenge page](images/challenge-overview.png)
+
 ### Step 1: Extract and enter the repo
 
 ```bash

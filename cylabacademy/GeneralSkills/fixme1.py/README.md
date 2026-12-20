@@ -25,6 +25,10 @@ Find and fix the syntax error, then recover the flag.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The fixme1.py challenge page](images/challenge-overview.png)
+
 ### Step 1: Download and read the script
 
 Click the link on the challenge page. The script is named `fixme1.py`.

@@ -24,6 +24,10 @@ Automate the hash comparison over a bigger candidate list.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The PW Crack 4 challenge page](images/challenge-overview.png)
+
 ### Step 1: Get the list
 
 The script contains:

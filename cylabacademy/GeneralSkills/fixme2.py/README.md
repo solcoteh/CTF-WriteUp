@@ -25,6 +25,10 @@ Fix the error and recover the flag.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The fixme2.py challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the script
 
 The broken part is:

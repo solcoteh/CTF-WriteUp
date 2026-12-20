@@ -28,6 +28,10 @@ Understand why user input in a shell command is dangerous, and read the flag fro
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The ping-cmd challenge page](images/challenge-overview.png)
+
 ### Step 1: Launch the instance
 
 Click **Launch Instance** on the challenge page. The page shows something like:

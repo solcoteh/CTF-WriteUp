@@ -31,6 +31,10 @@ Find the flag in the source code.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Serpentine challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the script
 
 Near the top:

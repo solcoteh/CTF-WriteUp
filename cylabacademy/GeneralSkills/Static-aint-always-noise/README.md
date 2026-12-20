@@ -26,6 +26,10 @@ Look inside a binary and find the flag without executing it.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Static ain't always noise challenge page](images/challenge-overview.png)
+
 ### Step 1: Download both files
 
 `static` is the binary and `ltdis.sh` is a helper script.

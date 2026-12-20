@@ -28,6 +28,10 @@ Use `git blame` to find the person responsible for a line.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Blame Game challenge page](images/challenge-overview.png)
+
 ### Step 1: Extract
 
 ```bash

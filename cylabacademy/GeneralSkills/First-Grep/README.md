@@ -25,6 +25,10 @@ Find the flag inside the provided file without reading the whole file by hand.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The First Grep challenge page](images/challenge-overview.png)
+
 ### Step 1: Download the file
 
 Open the challenge page and click the file link. The file is named `file`. It is about 14 KB of text.

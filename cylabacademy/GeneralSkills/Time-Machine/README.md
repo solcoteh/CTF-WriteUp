@@ -25,6 +25,10 @@ Use Git history to find the note.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Time Machine challenge page](images/challenge-overview.png)
+
 ### Step 1: Extract
 
 ```bash

@@ -37,6 +37,10 @@ Read the remainders from bottom to top: `10101`.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The convertme.py challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the script
 
 The script asks:

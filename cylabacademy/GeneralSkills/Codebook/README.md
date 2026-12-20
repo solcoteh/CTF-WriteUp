@@ -25,6 +25,10 @@ Understand the index expression, rebuild the password, and recover the flag.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The Codebook challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the codebook
 
 ```text

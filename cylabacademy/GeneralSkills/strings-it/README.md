@@ -25,6 +25,10 @@ Learn to read readable text from a binary file, without executing it.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The strings it challenge page](images/challenge-overview.png)
+
 ### Step 1: Download the file
 
 Click the file link on the challenge page. The file is named `strings` and is about 765 KB.

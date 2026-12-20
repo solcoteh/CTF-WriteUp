@@ -24,6 +24,10 @@ Use a dictionary attack with a loop that stops at the first match.
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The PW Crack 5 challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the checker
 
 ```python

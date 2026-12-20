@@ -25,6 +25,10 @@ Learn how a password hash works, and why a small candidate list makes cracking e
 
 ## Step-by-Step Explanation
 
+First, open the challenge page on CyLab Academy:
+
+![The PW Crack 3 challenge page](images/challenge-overview.png)
+
 ### Step 1: Read the checker
 
 ```python
