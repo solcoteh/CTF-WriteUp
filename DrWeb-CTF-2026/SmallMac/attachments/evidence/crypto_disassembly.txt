@@ -1,0 +1,421 @@
+# Seed literal xref in UI (not itself proof of key flow)
+100002294:	48 8d 35 15 86 00 00	leaq	0x8615(%rip), %rsi ## literal pool for: "NotFlag{from_DrWeb_with_love}"
+10000229b:	48 0f ba ee 3f	btsq	$0x3f, %rsi
+1000022a0:	48 bf 12 00 00 00 00 00 00 d0	movabsq	$-0x2fffffffffffffee, %rdi
+1000022aa:	e8 ba 82 00 00	callq	0x10000a569 ## symbol stub for: _$s7SwiftUI5ImageV10systemNameACSS_tcfC
+1000022af:	48 89 85 50 ff ff ff	movq	%rax, -0xb0(%rbp)
+
+# AES-GCM: SHA-256 digest and SymmetricKey construction
+100005bea:	48 8b 35 af 78 00 00	movq	0x78af(%rip), %rsi ## literal pool symbol address: _$s9CryptoKit6SHA256VMa
+100005bf1:	48 8b 15 a0 78 00 00	movq	0x78a0(%rip), %rdx ## literal pool symbol address: _$s9CryptoKit6SHA256VAA12HashFunctionAAMc
+100005bf8:	e8 a6 38 00 00	callq	0x1000094a3
+100005bfd:	48 89 c6	movq	%rax, %rsi
+100005c00:	4c 8b 7d b8	movq	-0x48(%rbp), %r15
+100005c04:	4c 89 f8	movq	%r15, %rax
+100005c07:	4d 89 e5	movq	%r12, %r13
+100005c0a:	4c 89 e7	movq	%r12, %rdi
+100005c0d:	48 89 75 c8	movq	%rsi, -0x38(%rbp)
+100005c11:	e8 bf 49 00 00	callq	0x10000a5d5 ## symbol stub for: _$s9CryptoKit12HashFunctionPxycfCTj
+100005c16:	48 89 d8	movq	%rbx, %rax
+100005c19:	48 c1 e8 3e	shrq	$0x3e, %rax
+100005c1d:	48 8d 0d 58 06 00 00	leaq	0x658(%rip), %rcx
+100005c24:	48 63 04 81	movslq	(%rcx,%rax,4), %rax
+100005c28:	48 01 c8	addq	%rcx, %rax
+100005c2b:	4c 89 a5 00 ff ff ff	movq	%r12, -0x100(%rbp)
+100005c32:	ff e0	jmpq	*%rax
+100005c34:	49 89 e5	movq	%rsp, %r13
+100005c37:	48 89 d8	movq	%rbx, %rax
+100005c3a:	48 c1 e8 30	shrq	$0x30, %rax
+100005c3e:	0f b6 d0	movzbl	%al, %edx
+100005c41:	48 be ff ff ff ff ff ff 00 00	movabsq	$0xffffffffffff, %rsi
+100005c4b:	48 21 de	andq	%rbx, %rsi
+100005c4e:	4c 8b 75 d0	movq	-0x30(%rbp), %r14
+100005c52:	4c 89 f7	movq	%r14, %rdi
+100005c55:	4c 89 f9	movq	%r15, %rcx
+100005c58:	45 31 e4	xorl	%r12d, %r12d
+100005c5b:	e8 d3 39 00 00	callq	0x100009633
+100005c60:	4c 89 65 c0	movq	%r12, -0x40(%rbp)
+100005c64:	e9 ac 00 00 00	jmp	0x100005d15
+100005c69:	4c 8b 75 d0	movq	-0x30(%rbp), %r14
+100005c6d:	49 63 ce	movslq	%r14d, %rcx
+100005c70:	4d 89 f5	movq	%r14, %r13
+100005c73:	49 c1 fd 20	sarq	$0x20, %r13
+100005c77:	49 39 cd	cmpq	%rcx, %r13
+100005c7a:	0f 8c f2 05 00 00	jl	0x100006272
+100005c80:	48 b8 ff ff ff ff ff ff ff 3f	movabsq	$0x3fffffffffffffff, %rax
+100005c8a:	49 89 dc	movq	%rbx, %r12
+100005c8d:	49 21 c4	andq	%rax, %r12
+100005c90:	48 89 4d c0	movq	%rcx, -0x40(%rbp)
+100005c94:	4c 89 f7	movq	%r14, %rdi
+100005c97:	48 89 de	movq	%rbx, %rsi
+100005c9a:	e8 12 37 00 00	callq	0x1000093b1
+100005c9f:	48 8b 7d c0	movq	-0x40(%rbp), %rdi
+100005ca3:	4c 89 ee	movq	%r13, %rsi
+100005ca6:	eb 32	jmp	0x100005cda
+100005ca8:	48 b8 ff ff ff ff ff ff ff 3f	movabsq	$0x3fffffffffffffff, %rax
+100005cb2:	49 89 dc	movq	%rbx, %r12
+100005cb5:	49 21 c4	andq	%rax, %r12
+100005cb8:	4c 8b 75 d0	movq	-0x30(%rbp), %r14
+100005cbc:	4d 8b 6e 10	movq	0x10(%r14), %r13
+100005cc0:	49 8b 46 18	movq	0x18(%r14), %rax
+100005cc4:	48 89 45 c0	movq	%rax, -0x40(%rbp)
+100005cc8:	4c 89 f7	movq	%r14, %rdi
+100005ccb:	48 89 de	movq	%rbx, %rsi
+100005cce:	e8 de 36 00 00	callq	0x1000093b1
+100005cd3:	4c 89 ef	movq	%r13, %rdi
+100005cd6:	48 8b 75 c0	movq	-0x40(%rbp), %rsi
+100005cda:	4c 89 e2	movq	%r12, %rdx
+100005cdd:	4c 89 f9	movq	%r15, %rcx
+100005ce0:	45 31 e4	xorl	%r12d, %r12d
+100005ce3:	e8 1f 36 00 00	callq	0x100009307
+100005ce8:	4c 89 65 c0	movq	%r12, -0x40(%rbp)
+100005cec:	4c 89 f7	movq	%r14, %rdi
+100005cef:	48 89 de	movq	%rbx, %rsi
+100005cf2:	e8 fa 36 00 00	callq	0x1000093f1
+100005cf7:	eb 2a	jmp	0x100005d23
+100005cf9:	49 89 e5	movq	%rsp, %r13
+100005cfc:	31 ff	xorl	%edi, %edi
+100005cfe:	31 f6	xorl	%esi, %esi
+100005d00:	31 d2	xorl	%edx, %edx
+100005d02:	4c 89 f9	movq	%r15, %rcx
+100005d05:	45 31 e4	xorl	%r12d, %r12d
+100005d08:	e8 26 39 00 00	callq	0x100009633
+100005d0d:	4c 89 65 c0	movq	%r12, -0x40(%rbp)
+100005d11:	4c 8b 75 d0	movq	-0x30(%rbp), %r14
+100005d15:	4c 89 f7	movq	%r14, %rdi
+100005d18:	48 89 de	movq	%rbx, %rsi
+100005d1b:	e8 d1 36 00 00	callq	0x1000093f1
+100005d20:	4c 89 ec	movq	%r13, %rsp
+100005d23:	4d 89 fd	movq	%r15, %r13
+100005d26:	4c 8b bd 70 ff ff ff	movq	-0x90(%rbp), %r15
+100005d2d:	4c 89 f8	movq	%r15, %rax
+100005d30:	4c 8b a5 00 ff ff ff	movq	-0x100(%rbp), %r12
+100005d37:	4c 89 e7	movq	%r12, %rdi
+100005d3a:	48 8b 75 c8	movq	-0x38(%rbp), %rsi
+100005d3e:	e8 8c 48 00 00	callq	0x10000a5cf ## symbol stub for: _$s9CryptoKit12HashFunctionP8finalize6DigestQzyFTj
+100005d43:	4c 89 ef	movq	%r13, %rdi
+100005d46:	4c 89 e6	movq	%r12, %rsi
+100005d49:	48 8b 45 90	movq	-0x70(%rbp), %rax
+100005d4d:	ff 50 08	callq	*0x8(%rax)
+100005d50:	4c 89 f7	movq	%r14, %rdi
+100005d53:	48 89 de	movq	%rbx, %rsi
+100005d56:	e8 96 36 00 00	callq	0x1000093f1
+100005d5b:	4c 8b b5 f0 fe ff ff	movq	-0x110(%rbp), %r14
+100005d62:	4c 89 f7	movq	%r14, %rdi
+100005d65:	4c 89 fe	movq	%r15, %rsi
+100005d68:	48 8b 9d 68 ff ff ff	movq	-0x98(%rbp), %rbx
+100005d6f:	48 89 da	movq	%rbx, %rdx
+100005d72:	48 8b 85 60 ff ff ff	movq	-0xa0(%rbp), %rax
+100005d79:	ff 50 10	callq	*0x10(%rax)
+100005d7c:	48 8d 3d 2d 86 00 00	leaq	0x862d(%rip), %rdi
+100005d83:	48 8b 35 be 76 00 00	movq	0x76be(%rip), %rsi ## literal pool symbol address: _$s9CryptoKit12SHA256DigestVMa
+100005d8a:	48 8b 15 af 76 00 00	movq	0x76af(%rip), %rdx ## literal pool symbol address: _$s9CryptoKit12SHA256DigestV10Foundation15ContiguousBytesAAMc
+100005d91:	e8 0d 37 00 00	callq	0x1000094a3
+100005d96:	48 89 c2	movq	%rax, %rdx
+100005d99:	48 8b 85 78 ff ff ff	movq	-0x88(%rbp), %rax
+100005da0:	4c 89 f7	movq	%r14, %rdi
+100005da3:	48 89 de	movq	%rbx, %rsi
+100005da6:	e8 36 48 00 00	callq	0x10000a5e1 ## symbol stub for: _$s9CryptoKit12SymmetricKeyV4dataACx_tc10Foundation15ContiguousBytesRzlufC
+100005dab:	48 8b 4d a0	movq	-0x60(%rbp), %rcx
+100005daf:	48 8b 41 28	movq	0x28(%rcx), %rax
+
+# AES-GCM nonce uint64_const and ASCII conversion
+100005dfc:	48 b8 75 69 6e 74 36 34 5f 63	movabsq	$0x635f3436746e6975, %rax
+100005e06:	49 89 45 00	movq	%rax, (%r13)
+100005e0a:	48 b8 6f 6e 73 74 00 00 00 ec	movabsq	$-0x13ffffff8b8c9191, %rax
+100005e14:	49 89 45 08	movq	%rax, 0x8(%r13)
+100005e18:	4c 8b 75 88	movq	-0x78(%rbp), %r14
+100005e1c:	4c 89 f0	movq	%r14, %rax
+100005e1f:	e8 1d 48 00 00	callq	0x10000a641 ## symbol stub for: _$sSS10FoundationE8EncodingV5asciiACvgZ
+100005e24:	48 8b 15 e5 76 00 00	movq	0x76e5(%rip), %rdx ## literal pool symbol address: _$sSSN
+100005e2b:	4c 8d ad 40 ff ff ff	leaq	-0xc0(%rbp), %r13
+100005e32:	4c 89 f7	movq	%r14, %rdi
+100005e35:	31 f6	xorl	%esi, %esi
+100005e37:	48 8b 8d e0 fe ff ff	movq	-0x120(%rbp), %rcx
+100005e3e:	e8 28 48 00 00	callq	0x10000a66b ## symbol stub for: _$sSy10FoundationE4data5using20allowLossyConversionAA4DataVSgSSAAE8EncodingV_SbtF
+100005e43:	48 89 c3	movq	%rax, %rbx
+100005e46:	49 89 d7	movq	%rdx, %r15
+100005e49:	4c 89 f7	movq	%r14, %rdi
+100005e4c:	48 8b 75 a8	movq	-0x58(%rbp), %rsi
+100005e50:	ff 95 e8 fe ff ff	callq	*-0x118(%rbp)
+100005e56:	49 8b 7d 08	movq	0x8(%r13), %rdi
+100005e5a:	e8 84 48 00 00	callq	0x10000a6e3 ## symbol stub for: _swift_bridgeObjectRelease
+
+# AES-GCM SealedBox construction and open
+100005f27:	48 83 ec 08	subq	$0x8, %rsp
+100005f2b:	48 8b 0d 36 71 00 00	movq	0x7136(%rip), %rcx ## literal pool symbol address: _$s10Foundation4DataVN
+100005f32:	4c 8b bd 08 ff ff ff	movq	-0xf8(%rbp), %r15
+100005f39:	4c 89 f8	movq	%r15, %rax
+100005f3c:	4c 89 e7	movq	%r12, %rdi
+100005f3f:	48 8d b5 40 ff ff ff	leaq	-0xc0(%rbp), %rsi
+100005f46:	48 89 da	movq	%rbx, %rdx
+100005f49:	49 89 c8	movq	%rcx, %r8
+100005f4c:	4d 89 e9	movq	%r13, %r9
+100005f4f:	4c 8b 65 b8	movq	-0x48(%rbp), %r12
+100005f53:	41 55	pushq	%r13
+100005f55:	e8 a5 46 00 00	callq	0x10000a5ff ## symbol stub for: _$s9CryptoKit3AESO3GCMO9SealedBoxV5nonce10ciphertext3tagAgE5NonceV_xq_tKc10Foundation12DataProtocolRzAmNR_r0_lufC
+100005f5a:	58	popq	%rax
+100005f5b:	59	popq	%rcx
+100005f5c:	4d 85 e4	testq	%r12, %r12
+100005f5f:	74 14	je	0x100005f75
+100005f61:	48 8b 7d 80	movq	-0x80(%rbp), %rdi
+100005f65:	48 8b 75 b0	movq	-0x50(%rbp), %rsi
+100005f69:	48 8b 45 98	movq	-0x68(%rbp), %rax
+100005f6d:	ff 50 08	callq	*0x8(%rax)
+100005f70:	e9 b3 00 00 00	jmp	0x100006028
+100005f75:	4d 89 fd	movq	%r15, %r13
+100005f78:	e8 88 46 00 00	callq	0x10000a605 ## symbol stub for: _$s9CryptoKit3AESO3GCMO9SealedBoxV8combined10Foundation4DataVSgvg
+100005f7d:	48 89 c3	movq	%rax, %rbx
+100005f80:	49 89 d6	movq	%rdx, %r14
+100005f83:	48 8b 85 20 ff ff ff	movq	-0xe0(%rbp), %rax
+100005f8a:	48 8b 40 08	movq	0x8(%rax), %rax
+100005f8e:	4c 89 ff	movq	%r15, %rdi
+100005f91:	4c 8b ad 18 ff ff ff	movq	-0xe8(%rbp), %r13
+100005f98:	4c 89 ee	movq	%r13, %rsi
+100005f9b:	48 89 45 b8	movq	%rax, -0x48(%rbp)
+100005f9f:	ff d0	callq	*%rax
+100005fa1:	48 b8 ff ff ff ff ff ff ff fe	movabsq	$-0x100000000000001, %rax
+100005fab:	49 39 c6	cmpq	%rax, %r14
+100005fae:	0f 87 c4 02 00 00	ja	0x100006278
+100005fb4:	48 89 df	movq	%rbx, %rdi
+100005fb7:	4c 89 f6	movq	%r14, %rsi
+100005fba:	e8 f2 33 00 00	callq	0x1000093b1
+100005fbf:	4c 8b bd 28 ff ff ff	movq	-0xd8(%rbp), %r15
+100005fc6:	4c 89 f8	movq	%r15, %rax
+100005fc9:	48 89 df	movq	%rbx, %rdi
+100005fcc:	4c 89 f6	movq	%r14, %rsi
+100005fcf:	e8 20 1a 00 00	callq	0x1000079f4
+100005fd4:	4d 85 e4	testq	%r12, %r12
+100005fd7:	48 8b 75 b0	movq	-0x50(%rbp), %rsi
+100005fdb:	75 35	jne	0x100006012
+100005fdd:	48 89 5d 90	movq	%rbx, -0x70(%rbp)
+100005fe1:	4c 89 75 88	movq	%r14, -0x78(%rbp)
+100005fe5:	4c 89 ff	movq	%r15, %rdi
+100005fe8:	48 8b b5 78 ff ff ff	movq	-0x88(%rbp), %rsi
+100005fef:	e8 f9 45 00 00	callq	0x10000a5ed ## symbol stub for: _$s9CryptoKit3AESO3GCMO4open_5using10Foundation4DataVAE9SealedBoxV_AA12SymmetricKeyVtKFZ
+100005ff4:	4d 85 e4	testq	%r12, %r12
+100005ff7:	0f 84 1c 01 00 00	je	0x100006119
+
+# ChaCha20-Poly1305: SHA-256 digest and SymmetricKey construction
+100006938:	48 8b 35 61 6b 00 00	movq	0x6b61(%rip), %rsi ## literal pool symbol address: _$s9CryptoKit6SHA256VMa
+10000693f:	48 8b 15 52 6b 00 00	movq	0x6b52(%rip), %rdx ## literal pool symbol address: _$s9CryptoKit6SHA256VAA12HashFunctionAAMc
+100006946:	e8 58 2b 00 00	callq	0x1000094a3
+10000694b:	48 89 c6	movq	%rax, %rsi
+10000694e:	4c 8b 7d b8	movq	-0x48(%rbp), %r15
+100006952:	4c 89 f8	movq	%r15, %rax
+100006955:	4d 89 f5	movq	%r14, %r13
+100006958:	4c 89 f7	movq	%r14, %rdi
+10000695b:	48 89 75 d0	movq	%rsi, -0x30(%rbp)
+10000695f:	e8 71 3c 00 00	callq	0x10000a5d5 ## symbol stub for: _$s9CryptoKit12HashFunctionPxycfCTj
+100006964:	4c 89 e0	movq	%r12, %rax
+100006967:	48 c1 e8 3e	shrq	$0x3e, %rax
+10000696b:	48 8d 0d 12 07 00 00	leaq	0x712(%rip), %rcx
+100006972:	48 63 04 81	movslq	(%rcx,%rax,4), %rax
+100006976:	48 01 c8	addq	%rcx, %rax
+100006979:	4c 89 b5 20 ff ff ff	movq	%r14, -0xe0(%rbp)
+100006980:	ff e0	jmpq	*%rax
+100006982:	49 89 e6	movq	%rsp, %r14
+100006985:	4c 89 e0	movq	%r12, %rax
+100006988:	48 c1 e8 30	shrq	$0x30, %rax
+10000698c:	0f b6 d0	movzbl	%al, %edx
+10000698f:	48 be ff ff ff ff ff ff 00 00	movabsq	$0xffffffffffff, %rsi
+100006999:	4c 21 e6	andq	%r12, %rsi
+10000699c:	48 89 df	movq	%rbx, %rdi
+10000699f:	4c 89 f9	movq	%r15, %rcx
+1000069a2:	4d 89 e5	movq	%r12, %r13
+1000069a5:	45 31 e4	xorl	%r12d, %r12d
+1000069a8:	e8 86 2c 00 00	callq	0x100009633
+1000069ad:	4c 89 65 c8	movq	%r12, -0x38(%rbp)
+1000069b1:	48 89 df	movq	%rbx, %rdi
+1000069b4:	4d 89 ec	movq	%r13, %r12
+1000069b7:	4c 89 ee	movq	%r13, %rsi
+1000069ba:	e8 32 2a 00 00	callq	0x1000093f1
+1000069bf:	4c 89 f4	movq	%r14, %rsp
+1000069c2:	e9 d2 00 00 00	jmp	0x100006a99
+1000069c7:	48 63 cb	movslq	%ebx, %rcx
+1000069ca:	49 89 dd	movq	%rbx, %r13
+1000069cd:	49 c1 fd 20	sarq	$0x20, %r13
+1000069d1:	49 39 cd	cmpq	%rcx, %r13
+1000069d4:	0f 8c a1 06 00 00	jl	0x10000707b
+1000069da:	48 b8 ff ff ff ff ff ff ff 3f	movabsq	$0x3fffffffffffffff, %rax
+1000069e4:	4d 89 e6	movq	%r12, %r14
+1000069e7:	49 21 c4	andq	%rax, %r12
+1000069ea:	48 89 4d c8	movq	%rcx, -0x38(%rbp)
+1000069ee:	48 89 df	movq	%rbx, %rdi
+1000069f1:	4c 89 f6	movq	%r14, %rsi
+1000069f4:	e8 b8 29 00 00	callq	0x1000093b1
+1000069f9:	48 8b 7d c8	movq	-0x38(%rbp), %rdi
+1000069fd:	4c 89 ee	movq	%r13, %rsi
+100006a00:	4c 89 e2	movq	%r12, %rdx
+100006a03:	4c 89 f9	movq	%r15, %rcx
+100006a06:	45 31 e4	xorl	%r12d, %r12d
+100006a09:	e8 f9 28 00 00	callq	0x100009307
+100006a0e:	4c 89 65 c8	movq	%r12, -0x38(%rbp)
+100006a12:	48 89 df	movq	%rbx, %rdi
+100006a15:	4d 89 f4	movq	%r14, %r12
+100006a18:	4c 89 f6	movq	%r14, %rsi
+100006a1b:	eb 49	jmp	0x100006a66
+100006a1d:	48 b8 ff ff ff ff ff ff ff 3f	movabsq	$0x3fffffffffffffff, %rax
+100006a27:	4d 89 e5	movq	%r12, %r13
+100006a2a:	49 21 c4	andq	%rax, %r12
+100006a2d:	4c 8b 73 10	movq	0x10(%rbx), %r14
+100006a31:	48 8b 43 18	movq	0x18(%rbx), %rax
+100006a35:	48 89 45 c8	movq	%rax, -0x38(%rbp)
+100006a39:	48 89 df	movq	%rbx, %rdi
+100006a3c:	4c 89 ee	movq	%r13, %rsi
+100006a3f:	e8 6d 29 00 00	callq	0x1000093b1
+100006a44:	4c 89 f7	movq	%r14, %rdi
+100006a47:	48 8b 75 c8	movq	-0x38(%rbp), %rsi
+100006a4b:	4c 89 e2	movq	%r12, %rdx
+100006a4e:	4c 89 f9	movq	%r15, %rcx
+100006a51:	45 31 e4	xorl	%r12d, %r12d
+100006a54:	e8 ae 28 00 00	callq	0x100009307
+100006a59:	4c 89 65 c8	movq	%r12, -0x38(%rbp)
+100006a5d:	48 89 df	movq	%rbx, %rdi
+100006a60:	4d 89 ec	movq	%r13, %r12
+100006a63:	4c 89 ee	movq	%r13, %rsi
+100006a66:	e8 86 29 00 00	callq	0x1000093f1
+100006a6b:	eb 2c	jmp	0x100006a99
+100006a6d:	49 89 e5	movq	%rsp, %r13
+100006a70:	31 ff	xorl	%edi, %edi
+100006a72:	31 f6	xorl	%esi, %esi
+100006a74:	31 d2	xorl	%edx, %edx
+100006a76:	4c 89 f9	movq	%r15, %rcx
+100006a79:	4d 89 e6	movq	%r12, %r14
+100006a7c:	45 31 e4	xorl	%r12d, %r12d
+100006a7f:	e8 af 2b 00 00	callq	0x100009633
+100006a84:	4c 89 65 c8	movq	%r12, -0x38(%rbp)
+100006a88:	48 89 df	movq	%rbx, %rdi
+100006a8b:	4d 89 f4	movq	%r14, %r12
+100006a8e:	4c 89 f6	movq	%r14, %rsi
+100006a91:	e8 5b 29 00 00	callq	0x1000093f1
+100006a96:	4c 89 ec	movq	%r13, %rsp
+100006a99:	4d 89 fd	movq	%r15, %r13
+100006a9c:	4c 8b bd 68 ff ff ff	movq	-0x98(%rbp), %r15
+100006aa3:	4c 89 f8	movq	%r15, %rax
+100006aa6:	4c 8b b5 20 ff ff ff	movq	-0xe0(%rbp), %r14
+100006aad:	4c 89 f7	movq	%r14, %rdi
+100006ab0:	48 8b 75 d0	movq	-0x30(%rbp), %rsi
+100006ab4:	e8 16 3b 00 00	callq	0x10000a5cf ## symbol stub for: _$s9CryptoKit12HashFunctionP8finalize6DigestQzyFTj
+100006ab9:	4c 89 ef	movq	%r13, %rdi
+100006abc:	4c 89 f6	movq	%r14, %rsi
+100006abf:	48 8b 45 a0	movq	-0x60(%rbp), %rax
+100006ac3:	ff 50 08	callq	*0x8(%rax)
+100006ac6:	48 89 df	movq	%rbx, %rdi
+100006ac9:	4c 89 e6	movq	%r12, %rsi
+100006acc:	e8 20 29 00 00	callq	0x1000093f1
+100006ad1:	4c 8b b5 10 ff ff ff	movq	-0xf0(%rbp), %r14
+100006ad8:	4c 89 f7	movq	%r14, %rdi
+100006adb:	4c 89 fe	movq	%r15, %rsi
+100006ade:	48 8b 9d 60 ff ff ff	movq	-0xa0(%rbp), %rbx
+100006ae5:	48 89 da	movq	%rbx, %rdx
+100006ae8:	48 8b 85 58 ff ff ff	movq	-0xa8(%rbp), %rax
+100006aef:	ff 50 10	callq	*0x10(%rax)
+100006af2:	48 8d 3d b7 78 00 00	leaq	0x78b7(%rip), %rdi
+100006af9:	48 8b 35 48 69 00 00	movq	0x6948(%rip), %rsi ## literal pool symbol address: _$s9CryptoKit12SHA256DigestVMa
+100006b00:	48 8b 15 39 69 00 00	movq	0x6939(%rip), %rdx ## literal pool symbol address: _$s9CryptoKit12SHA256DigestV10Foundation15ContiguousBytesAAMc
+100006b07:	e8 97 29 00 00	callq	0x1000094a3
+100006b0c:	48 89 c2	movq	%rax, %rdx
+100006b0f:	48 8b 45 80	movq	-0x80(%rbp), %rax
+100006b13:	4c 89 f7	movq	%r14, %rdi
+100006b16:	48 89 de	movq	%rbx, %rsi
+100006b19:	e8 c3 3a 00 00	callq	0x10000a5e1 ## symbol stub for: _$s9CryptoKit12SymmetricKeyV4dataACx_tc10Foundation15ContiguousBytesRzlufC
+100006b1e:	48 8b 4d c0	movq	-0x40(%rbp), %rcx
+100006b22:	48 8b 41 10	movq	0x10(%rcx), %rax
+
+# ChaCha20-Poly1305 nonce int128_const and ASCII conversion
+100006b6e:	48 b8 69 6e 74 31 32 38 5f 63	movabsq	$0x635f383231746e69, %rax
+100006b78:	49 89 45 00	movq	%rax, (%r13)
+100006b7c:	48 b8 6f 6e 73 74 00 00 00 ec	movabsq	$-0x13ffffff8b8c9191, %rax
+100006b86:	49 89 45 08	movq	%rax, 0x8(%r13)
+100006b8a:	48 8b 5d 88	movq	-0x78(%rbp), %rbx
+100006b8e:	48 89 d8	movq	%rbx, %rax
+100006b91:	e8 ab 3a 00 00	callq	0x10000a641 ## symbol stub for: _$sSS10FoundationE8EncodingV5asciiACvgZ
+100006b96:	48 8b 15 73 69 00 00	movq	0x6973(%rip), %rdx ## literal pool symbol address: _$sSSN
+100006b9d:	4c 8d ad 30 ff ff ff	leaq	-0xd0(%rbp), %r13
+100006ba4:	48 89 df	movq	%rbx, %rdi
+100006ba7:	31 f6	xorl	%esi, %esi
+100006ba9:	48 8b 8d 70 ff ff ff	movq	-0x90(%rbp), %rcx
+100006bb0:	e8 b6 3a 00 00	callq	0x10000a66b ## symbol stub for: _$sSy10FoundationE4data5using20allowLossyConversionAA4DataVSgSSAAE8EncodingV_SbtF
+100006bb5:	49 89 c6	movq	%rax, %r14
+100006bb8:	49 89 d7	movq	%rdx, %r15
+100006bbb:	48 89 df	movq	%rbx, %rdi
+100006bbe:	48 8b 75 b0	movq	-0x50(%rbp), %rsi
+100006bc2:	ff 95 78 ff ff ff	callq	*-0x88(%rbp)
+
+# ChaChaPoly SealedBox construction and open
+100006ccf:	41 55	pushq	%r13
+100006cd1:	e8 e7 38 00 00	callq	0x10000a5bd ## symbol stub for: _$s9CryptoKit03ChaC4PolyO9SealedBoxV5nonce10ciphertext3tagAeC5NonceV_xq_tKc10Foundation12DataProtocolRzAkLR_r0_lufC
+100006cd6:	59	popq	%rcx
+100006cd7:	5e	popq	%rsi
+100006cd8:	48 89 c3	movq	%rax, %rbx
+100006cdb:	4c 89 e0	movq	%r12, %rax
+100006cde:	4d 85 e4	testq	%r12, %r12
+100006ce1:	74 2f	je	0x100006d12
+100006ce3:	48 8b 7d 98	movq	-0x68(%rbp), %rdi
+100006ce7:	48 8b 75 a8	movq	-0x58(%rbp), %rsi
+100006ceb:	48 8b 45 90	movq	-0x70(%rbp), %rax
+100006cef:	ff 50 08	callq	*0x8(%rax)
+100006cf2:	48 8b 7d b0	movq	-0x50(%rbp), %rdi
+100006cf6:	4c 89 fe	movq	%r15, %rsi
+100006cf9:	e8 0d 27 00 00	callq	0x10000940b
+100006cfe:	48 8b 7d d0	movq	-0x30(%rbp), %rdi
+100006d02:	4c 89 f6	movq	%r14, %rsi
+100006d05:	e8 01 27 00 00	callq	0x10000940b
+100006d0a:	4d 89 e7	movq	%r12, %r15
+100006d0d:	e9 2b 01 00 00	jmp	0x100006e3d
+100006d12:	49 89 d5	movq	%rdx, %r13
+100006d15:	4c 89 7d a0	movq	%r15, -0x60(%rbp)
+100006d19:	48 89 df	movq	%rbx, %rdi
+100006d1c:	48 89 d6	movq	%rdx, %rsi
+100006d1f:	e8 8d 26 00 00	callq	0x1000093b1
+100006d24:	48 89 df	movq	%rbx, %rdi
+100006d27:	4c 89 ee	movq	%r13, %rsi
+100006d2a:	e8 5c 37 00 00	callq	0x10000a48b ## symbol stub for: _$s10Foundation4DataV5countSivg
+100006d2f:	48 83 f8 1b	cmpq	$0x1b, %rax
+100006d33:	4c 89 6d 88	movq	%r13, -0x78(%rbp)
+100006d37:	0f 8f 80 00 00 00	jg	0x100006dbd
+100006d3d:	31 ff	xorl	%edi, %edi
+100006d3f:	e8 7f 38 00 00	callq	0x10000a5c3 ## symbol stub for: _$s9CryptoKit0aB5ErrorOMa
+100006d44:	49 89 df	movq	%rbx, %r15
+100006d47:	48 89 c3	movq	%rax, %rbx
+100006d4a:	48 8b 35 c7 66 00 00	movq	0x66c7(%rip), %rsi ## literal pool symbol address: _$s9CryptoKit0aB5ErrorOMa
+100006d51:	48 8d 3d 80 76 00 00	leaq	0x7680(%rip), %rdi
+100006d58:	48 8b 15 c1 66 00 00	movq	0x66c1(%rip), %rdx ## literal pool symbol address: _$s9CryptoKit0aB5ErrorOs0C0AAMc
+100006d5f:	e8 3f 27 00 00	callq	0x1000094a3
+100006d64:	48 89 df	movq	%rbx, %rdi
+100006d67:	48 89 c6	movq	%rax, %rsi
+100006d6a:	31 d2	xorl	%edx, %edx
+100006d6c:	31 c9	xorl	%ecx, %ecx
+100006d6e:	e8 5e 39 00 00	callq	0x10000a6d1 ## symbol stub for: _swift_allocError
+100006d73:	49 89 c4	movq	%rax, %r12
+100006d76:	48 89 d7	movq	%rdx, %rdi
+100006d79:	48 8b 05 90 66 00 00	movq	0x6690(%rip), %rax ## literal pool symbol address: _$s9CryptoKit0aB5ErrorO22incorrectParameterSizeyA2CmFWC
+100006d80:	8b 30	movl	(%rax), %esi
+100006d82:	48 8b 43 f8	movq	-0x8(%rbx), %rax
+100006d86:	48 89 da	movq	%rbx, %rdx
+100006d89:	ff 50 68	callq	*0x68(%rax)
+100006d8c:	4d 89 fe	movq	%r15, %r14
+100006d8f:	4c 89 ff	movq	%r15, %rdi
+100006d92:	4c 89 ee	movq	%r13, %rsi
+100006d95:	e8 71 26 00 00	callq	0x10000940b
+100006d9a:	4c 89 65 c0	movq	%r12, -0x40(%rbp)
+100006d9e:	e8 a0 39 00 00	callq	0x10000a743 ## symbol stub for: _swift_willThrow
+100006da3:	48 8b 75 a8	movq	-0x58(%rbp), %rsi
+100006da7:	48 8b 7d 98	movq	-0x68(%rbp), %rdi
+100006dab:	48 8b 5d b8	movq	-0x48(%rbp), %rbx
+100006daf:	4c 8b 7d d0	movq	-0x30(%rbp), %r15
+100006db3:	4c 8b 65 a0	movq	-0x60(%rbp), %r12
+100006db7:	4c 8b 6d b0	movq	-0x50(%rbp), %r13
+100006dbb:	eb 53	jmp	0x100006e10
+100006dbd:	48 89 df	movq	%rbx, %rdi
+100006dc0:	4c 89 ee	movq	%r13, %rsi
+100006dc3:	e8 85 23 00 00	callq	0x10000914d
+100006dc8:	49 89 c5	movq	%rax, %r13
+100006dcb:	49 89 d6	movq	%rdx, %r14
+100006dce:	48 89 c7	movq	%rax, %rdi
+100006dd1:	48 89 d6	movq	%rdx, %rsi
+100006dd4:	48 8b 55 80	movq	-0x80(%rbp), %rdx
+100006dd8:	e8 ce 37 00 00	callq	0x10000a5ab ## symbol stub for: _$s9CryptoKit03ChaC4PolyO4open_5using10Foundation4DataVAC9SealedBoxV_AA12SymmetricKeyVtKFZ
+100006ddd:	4d 85 e4	testq	%r12, %r12
+

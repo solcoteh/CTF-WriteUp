@@ -1,0 +1,3 @@
+/mnt/data/drweb_staging/artifacts/encrypted/Crypt.exe:         PE32 executable for MS Windows 6.00 (console), Intel i386, 5 sections
+/mnt/data/drweb_staging/artifacts/encrypted/payload.encrypted: data
+/mnt/data/drweb_staging/artifacts/derived/DrWeb_recovered.pdf: PDF document, version 1.6, 1 page(s) (zip deflate encoded)

@@ -1,0 +1,763 @@
+BasicUpstart2(start)    // This creates a basic sys line that can start your program
+
+.const SCREEN_START = $0400
+.const COPY_TO_HIGH = $FE
+.const COPY_TO_LOW = $FD
+.const COPY_FROM_HIGH = $FC
+.const COPY_FROM_LOW = $FB
+
+.const PWD_X = 12
+.const PWD_Y = 14
+
+.const BG_COLOR = $d020
+.const BORDER_COLOR = $d021
+
+.const COLOR_BLACK = $00
+
+* = $4000 "Main Program"
+start:
+    lda #COLOR_BLACK
+    sta BG_COLOR
+    sta BORDER_COLOR
+    lda #$00
+    jsr music_init
+    sei
+    lda #$35
+    sta $01
+    SetRasterInt($80, music_irq)
+    lda #$81
+    sta $d01a
+    lda #$7f
+    sta $dc0d
+    sta $dd0d
+
+    lda $dc0d
+    lda $dd0d
+    lda #$ff
+    sta $d019
+
+    lda #%00011100
+    sta $d018
+
+    TypeTextAtPosition(input_prompt, 15, 12)
+    jsr erase_password
+
+    jsr scramble_password
+    jsr password_to_string
+    // TypeTextAtPosition(password_string, 15, 18)
+
+    cli
+main_loop:
+    jsr handle_password_input
+    jmp main_loop
+
+
+* = * "Keyboard-related functions"
+
+.const PRA = $dc00  // CIA#1 (Port Register A)
+.const DDRA = $dc02 // CIA#1 (Data Direction Register A)
+
+.const PRB = $dc01  // CIA#1 (Port Register B)
+.const DDRB = $dc03 // CIA#1 (Data Direction Register B)
+
+.const KEY_BACKSPACE = $00
+
+//                 CIA 1 Port B ($DC01)                                    Joy 2
+//         PB7     PB6     PB5     PB4     PB3     PB2     PB1     PB0
+// CIA1
+// Port A
+// ($DC00)
+// PA7     STOP    Q       C=      SPACE   2       CTRL    <-      1
+// PA6     /       ^       =       RSHIFT  HOME    ;       *       £
+// PA5     ,       @       :       .       -       L       P       +
+// PA4     N       O       K       M       0       J       I       9       Fire
+// PA3     V       U       H       B       8       G       Y       7       Right
+// PA2     X       T       F       C       6       D       R       5       Left
+// PA1     LSHIFT  E       S       Z       4       A       W       3       Down
+// PA0     CRSR DN F5      F3      F1      F7      CRSR RT RETURN  DELETE  Up
+// Joy 1                           Fire    Right   Left    Down    Up
+
+scancode_to_petscii:
+      .byte $ff,$ff,$ff,$ff,$ff,$ff,$ff,$ff
+      .byte $33,$17,$01,$34,$1a,$13,$05,$ff
+      .byte $35,$12,$04,$36,$03,$06,$14,$18
+      .byte $37,$19,$07,$38,$02,$08,$15,$16
+      .byte $39,$09,$0a,$30,$0d,$0b,$0f,$0e
+      .byte $2b,$10,$0c,$2d,$2e,$3a,$00,$2c
+      .byte $1c,$2a,$3b,$ff,$ff,$3d,$ff,$2f
+      .byte $31,$1f,$ff,$32,$20,$ff,$11,$ff
+
+columntab:
+      .byte $00,$01,$02,$03,$04,$05,$06,$07
+
+// return: C is set if key is pressed, not set otherwise
+//         A = key pressed
+get_key:
+{
+      lda #$00
+      sta PRA
+      lda PRB
+      cmp #$ff
+      beq nokey
+      // got column
+      tay
+      lda #$7f
+      sta nokey2+1
+      ldx #8
+nokey2:
+      lda #0
+      sta PRA
+      sec
+      ror nokey2+1
+      dex
+      bmi nokey
+      lda PRB
+      cmp #$ff
+      beq nokey2
+      // got column in Y
+      tya
+      ldy #$ff
+again:
+      lsr
+      iny
+      bcs again
+      // got row in X
+      txa
+      asl
+      asl
+      asl
+      ora columntab,y
+      ldx #%11111111
+      stx PRA
+      sec
+      rts
+nokey:
+      ldx #%11111111
+      stx PRA
+      clc
+      rts
+}
+
+* = * "Password-related functions"
+
+
+// convert password_string to password_data
+string_to_password:
+{
+    ldy #9
+    ldx #4
+!:
+    lda password_string,y
+    jsr char_to_hex_nibble
+    sta password_data,x
+    dey
+    lda password_string,y
+    jsr char_to_hex_nibble
+    asl
+    asl
+    asl
+    asl
+    ora password_data,x
+    sta password_data,x
+    dey
+    dex
+    bpl !-
+    rts
+}
+
+// A = char to convert
+// return: A = result
+char_to_hex_nibble:
+{
+    cmp #$30
+    bcc from_letter
+    // is digit => convert to [0-9]
+    sbc #$30
+    rts
+from_letter:
+    // is letter => convert to [a-f]
+    adc #09         // subtract 1 and add 0xA (C is clear here)
+    rts
+}
+
+
+// A = byte to convert (bits 0-4)
+// return:       A = character
+nibble_to_char:
+{
+    // zero bits 7-4
+    and #$0f
+    cmp #$0a
+    bcs to_letter
+    // convert to digit (C is clear here)
+    adc #$30
+    rts
+to_letter:
+    // convert to letter (subtract 10 and add 1) (C is set here)
+    sbc #$09
+    rts
+}
+
+
+// convert password_data to text representation and store it in password_string
+password_to_string:
+{
+    ldx #4
+    ldy #9
+!:
+    lda password_data,x
+    and #$0f
+    jsr nibble_to_char
+    sta password_string,y
+    lda password_data,x
+    lsr
+    lsr
+    lsr
+    lsr
+    jsr nibble_to_char
+    dey
+    sta password_string,y
+    dey
+    dex
+    bpl !-
+    rts
+}
+
+
+scramble_password:
+{
+    lda password_data
+    sta temp_data
+    lda password_data+1
+    sta temp_data+1
+    lda password_data+2
+    sta temp_data+2
+    lda password_data+3
+    sta temp_data+3
+    // init index
+    lda #4
+    sta current_idx
+    lda password_data+4
+    sta current_byte
+next_round:
+    lda current_byte
+    tax
+    and #$0f
+    tay
+    // add 1 so [0:15] => [1:16] (what's a point of copying 0 bytes?)
+    iny
+    txa
+    and #$f0
+    lsr
+    lsr
+    lsr
+    lsr
+    tax
+    jsr invert_bytestring_fast
+
+    dec current_idx
+    bmi end_rounds
+
+    // swap bytes at indexes 1 and 3
+    // lda temp_data+1
+    // ldx temp_data+3
+    // sta temp_data+3
+    // stx temp_data+1
+
+    // move to the next byte
+    ldx current_idx
+    ldy current_byte
+    lda temp_data,x
+    sta current_byte
+    tya
+    sta temp_data,x
+    jmp next_round
+end_rounds:
+    // copy temp_data to data back
+    lda current_byte
+    sta password_data
+    lda temp_data
+    sta password_data+1
+    lda temp_data+1
+    sta password_data+2
+    lda temp_data+2
+    sta password_data+3
+    lda temp_data+3
+    sta password_data+4
+    rts
+}
+
+descramble_password:
+{
+    lda password_data
+    sta current_byte
+    lda password_data+1
+    sta temp_data
+    lda password_data+2
+    sta temp_data+1
+    lda password_data+3
+    sta temp_data+2
+    lda password_data+4
+    sta temp_data+3
+    lda #$ff
+    sta current_idx
+decode_next:
+    lda current_byte
+    tax
+    and #$0f
+    tay
+    iny
+    txa
+    lsr
+    lsr
+    lsr
+    lsr
+    tax
+    jsr invert_bytestring_fast
+
+    inc current_idx
+    lda current_idx
+    cmp #4
+    bcs end_decode
+
+    tax
+    ldy current_byte
+    lda temp_data,x
+    sta current_byte
+    tya
+    sta temp_data,x
+
+    // swap indexes 1-3
+    // lda temp_data+1
+    // ldx temp_data+3
+    // sta temp_data+3
+    // stx temp_data+1
+
+    jmp decode_next
+end_decode:
+    lda current_byte
+    sta password_data+4
+    lda temp_data
+    sta password_data
+    lda temp_data+1
+    sta password_data+1
+    lda temp_data+2
+    sta password_data+2
+    lda temp_data+3
+    sta password_data+3
+    rts
+}
+
+
+// x = start bit index [0-15]
+// y = bit count [0-15]
+invert_bytestring_fast:
+{
+    stx bit_index
+    sty bit_count
+    lda byte_index_table,x
+    sta byte_index
+    txa
+    and #$07
+    sta temp_bit_index
+    clc
+    adc bit_count
+    adc #7
+    and #$18
+    cmp #$18
+    beq handle_three
+    cmp #$10
+    beq handle_two
+    // handle one byte
+    ldx temp_bit_index
+    lda invert_rows,x
+    dec bit_count
+    ora bit_count
+    tay
+    ldx byte_index
+    lda temp_data,x
+    eor invert_table,y
+    sta temp_data,x
+    rts
+handle_two:
+    ldx temp_bit_index
+    lda invert_rows,x
+    ora #$07
+    tay
+    ldx byte_index
+    lda temp_data,x
+    eor invert_table,y
+    sta temp_data,x
+    lda bit_count
+    clc
+    adc temp_bit_index
+    adc #-9
+    tay
+    lda temp_data+1,x
+    eor invert_table,y
+    sta temp_data+1,x
+    rts
+handle_three:
+    ldx temp_bit_index
+    lda invert_rows,x
+    ora #$7
+    tay
+    ldx byte_index
+    lda temp_data,x
+    eor invert_table,y
+    sta temp_data,x
+    lda temp_data+1,x
+    eor #$ff
+    sta temp_data+1,x
+    lda bit_count
+    clc
+    adc temp_bit_index
+    adc #-17
+    tay
+    lda temp_data+2,x
+    eor invert_table,y
+    sta temp_data+2,x
+    rts
+}
+
+
+current_idx:    .byte 0
+current_byte:   .byte 0
+bit_index:      .byte 0
+bit_count:      .byte 0
+byte_index:     .byte 0
+temp_bit_index: .byte 0
+
+byte_index_table:
+    .byte $00, $00, $00, $00, $00, $00, $00, $00
+    .byte $01, $01, $01, $01, $01, $01, $01, $01
+
+invert_rows:
+    .byte $00, $08, $10, $18, $20, $28, $30, $38
+
+invert_table:
+    .byte $80, $C0, $E0, $F0, $F8, $FC, $FE, $FF
+    .byte $40, $60, $70, $78, $7C, $7E, $7F, $7F
+    .byte $20, $30, $38, $3C, $3E, $3F, $3F, $3F
+    .byte $10, $18, $1C, $1E, $1F, $1F, $1F, $1F
+    .byte $08, $0C, $0E, $0F, $0F, $0F, $0F, $0F
+    .byte $04, $00, $07, $07, $07, $07, $07, $07
+    .byte $02, $03, $03, $03, $03, $03, $03, $03
+    .byte $01, $01, $01, $01, $01, $01, $01, $01
+
+ortable:
+    .byte %00000001
+    .byte %00000010
+    .byte %00000100
+    .byte %00001000
+    .byte %00010000
+    .byte %00100000
+    .byte %01000000
+    .byte %10000000
+
+handle_password_input:
+{
+    jsr get_key
+    bcs check_write_pwd
+    lda #0
+    sta was_write_pwd
+    jmp skip_write_pwd
+check_write_pwd:
+    tax
+    lda #1
+    cmp was_write_pwd
+    sta was_write_pwd
+    bne do_write_pwd
+    jmp skip_write_pwd
+do_write_pwd:
+    cpx #KEY_BACKSPACE
+    bne check_char
+    // handle backspace key
+    // 1. Move cursor to the left
+    ldx pwd_idx
+    beq skip_write_pwd
+    dex
+    stx pwd_idx
+    // 2. Erase symbol in password string
+    lda #$00
+    sta password_string,x
+    // 3. Erase symbol on screen
+    txa
+    lda index_to_x,x
+    clc
+    adc #PWD_X
+    tax
+    ldy #PWD_Y
+    lda #'.'
+    jsr put_char
+    jmp skip_write_pwd
+check_char:
+    lda scancode_to_petscii,x
+    cmp #$ff
+    beq skip_write_pwd
+    cmp #$3a
+    bcs skip_write_pwd
+    cmp #$30
+    bcc check_letter
+    // 0x30 <= char <= 0x39, so char is digit
+    jmp write_char
+check_letter:
+    cmp #$07
+    bcs skip_write_pwd
+    cmp #$01
+    bcc skip_write_pwd
+    // 0x01 <= char <= 0x06, so char is hexadecimal letter
+write_char:
+    ldx pwd_idx
+    sta password_string,x
+    pha
+    txa
+    lda index_to_x,x
+    clc
+    adc #PWD_X
+    tax
+    ldy #PWD_Y
+    pla
+    jsr put_char
+    inc pwd_idx
+    lda pwd_idx
+    cmp #$0a
+    bcc skip_decode_pwd
+    jsr string_to_password
+    jsr descramble_password
+    jsr check_password
+    bne do_erase_password
+    jsr decode_flag
+loop:
+    jmp loop
+do_erase_password:
+    jsr wrong_password
+skip_decode_pwd:
+skip_write_pwd:
+    rts
+}
+
+was_write_pwd:  .byte 0
+pwd_idx:        .byte 0
+
+//----------------------------------------------------------
+music_irq:
+    EnterInterrupt()
+
+    SetBorderColor(RED)
+    jsr music_play
+    SetBorderColor(BLACK)
+
+    SetRasterInt($80, music_irq)
+
+    jmp leave_interrupt
+
+
+leave_interrupt:
+    pla
+    tay
+    pla
+    tax
+    pla
+    rti
+
+
+wrong_password:
+{
+    TypeTextAtPosition(wrong, 17, 18)
+    TypeTextAtPosition(you_got, 6, 20)
+    TypeTextAtPosition(i_need, 26, 20)
+    jsr password_to_string
+    TypeTextAtPosition(password_string, 5, 22)
+    TypeTextAtPosition(need_value, 25, 22)
+    jsr erase_password
+    rts
+}
+
+
+erase_password:
+{
+    lda #0
+    .for (var x = 0; x < 10; x++) {
+        sta password_string+x
+    }
+    sta pwd_idx
+    TypeTextAtPosition(input_template, PWD_X, PWD_Y)
+    rts
+}
+
+
+check_password:
+{
+    ldx #5
+loop:
+    dex
+    beq !+
+    lda password_data,x
+    cmp password_data_need,x
+    beq loop
+!:
+    rts
+}
+
+decode_flag:
+{
+    ldx #0
+loop_reset_y:
+    ldy #0
+loop:
+    lda encoded_flag,x
+    eor password_string,y
+    sta encoded_flag,x
+    inx
+    cpx flag_length
+    bcs !+
+    iny
+    cpy #10
+    bcc loop
+    jmp loop_reset_y
+!:
+    ldx #18
+    lda mul40.hi,x
+    clc
+    adc #>SCREEN_START
+    sta COPY_TO_HIGH
+    lda mul40.lo,x
+    sta COPY_TO_LOW
+    ldy #0
+!:
+    lda #' '
+    sta (COPY_TO_LOW),y
+    dey
+    bne !-
+    TypeTextAtPosition(encoded_flag, 10, 20)
+    TypeTextAtPosition(congrats, 9, 18)
+    rts
+}
+
+// Type a null-terminated text string
+// [COPY_FROM_LOW:COPY_FROM_HIGH] - string address
+// X: X coordinate
+// Y: Y coordinate
+// Use:
+//	[COPY_TO_LOW:COPY_TO_HIGH]
+type_text:
+{
+    stx COPY_TO_LOW
+    tya
+    tax
+    lda mul40.hi,x
+    clc
+    adc #>SCREEN_START
+    sta COPY_TO_HIGH
+    lda mul40.lo,x
+    adc COPY_TO_LOW
+    sta COPY_TO_LOW
+    ldy #0
+!:
+    lda (COPY_FROM_LOW),y
+    beq !+
+    sta (COPY_TO_LOW),y
+    iny
+    jmp !-
+!:
+    rts
+}
+
+// A: char to put on the screen
+// X: X coordinate
+// Y: Y coordinate
+// Use:
+//	[COPY_TO_LOW:COPY_TO_HIGH]
+put_char:
+{
+    stx COPY_TO_LOW
+    pha
+    lda mul40.hi,y
+    clc
+    adc #>SCREEN_START
+    sta COPY_TO_HIGH
+    lda mul40.lo,y
+    adc COPY_TO_LOW
+    sta COPY_TO_LOW
+    pla
+    ldy #0
+    sta (COPY_TO_LOW),y
+    rts
+}
+
+//----------------------------------------------------------
+*=$1000 "Music"
+    .label music_init =*			// <- You can define label with any value (not just at the current pc position as in 'music_init:') 
+    .label music_play =*+3			// <- and that is useful here
+    .import binary "assets/ode to 64.bin"	// <- import is used for importing files (binary, source, c64 or text)
+
+* = * "Resources"
+    .encoding "screencode_mixed"
+    wrong:              .text @"WRONG!\$00"
+    you_got:            .text @"You got:\$00"
+    i_need:             .text @"I need:\$00"
+    need_value:         .text @"65021560a7\$00"
+    congrats:           .text @"CONGRATS! Your flag is:\$00"
+    flag_length:        .byte 20
+    encoded_flag:       .byte $73, $2a, $64, $07, $06, $04, $08, $02, $35, $0b, $3c, $0b, $00, $12, $35, $38, $0e, $25, $11, $09, $00
+    input_prompt:       .text @"Password:\$00"
+    input_template:     .text @".. .. .. .. ..\$00"
+    index_to_x:         .byte 0, 1, 3, 4, 6, 7, 9, 10, 12, 13
+    password_string:    .byte 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+                        .byte 0  // null terminator for type_text
+    password_data:      .byte $65, $02, $15, $60, $a7
+    password_data_need: .byte $65, $02, $15, $60, $a7
+    temp_data:          .byte 0, 0, 0, 0
+
+    // table of numbers from 0 to 25 multiplied by 40
+    mul40:	.lohifill 25, 40*i
+
+*=$3000 "Character set"
+    .import c64 "assets/lowercase_charset.64c"
+
+*=$5000 "Sources"
+    .import binary "sources.txt.gz"
+
+* = * "Symbol table"
+    .import binary "crackme.sym"
+
+//----------------------------------------------------------
+
+.macro SetBorderColor(color) {
+    lda #color
+    sta $d020
+}
+
+.macro SetRasterInt(line, address) {
+    lda #$7f        // clear high bit of raster line
+    and $d011
+    sta $d011
+
+    lda #line       // set raster interrupt to trigger on line
+    sta $d012
+
+    lda #<address   // set pointer for raster interrupt
+    sta $fffe
+    lda #>address
+    sta $ffff
+}
+
+.macro TypeTextAtPosition(address, x_pos, y_pos) {
+    lda #>address
+    sta COPY_FROM_HIGH
+    lda #<address
+    sta COPY_FROM_LOW
+    ldx #x_pos
+    ldy #y_pos
+    jsr type_text
+}
+
+.macro EnterInterrupt() {
+    pha
+    txa
+    pha
+    tya
+    pha
+    inc $d019
+}

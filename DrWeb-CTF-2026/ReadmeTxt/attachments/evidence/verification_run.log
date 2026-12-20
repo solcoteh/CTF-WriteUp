@@ -1,0 +1,18 @@
+[1] Archive listing / CRC metadata
+[OK] encrypted/Crypt.exe: size=218112 CRC32=18c70d02
+[OK] encrypted/pQo1eyYCrZfv0ndQhPPDSBqLStF39GKaO2RzHPVa-QWkW0==.encrypted: size=719270 CRC32=0502bd36
+[OK] readme.txt: size=69 CRC32=a74adc1f
+
+[2] PE and payload signatures
+[OK] Crypt.exe starts with MZ
+[INFO] payload trailer (last 32 bytes): d2a472655bb1728f1cc24012d4ab72e876c2d7c4e2bb2faa9bfc444fd2e65016
+
+[3] Recovered PDF text
+[INFO] pages=1, PDF=PDF 1.6, is_repaired=False
+[OK] extracted: DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}
+
+[4] Payload/PDF length consistency
+payload size: 719270
+payload minus 32-byte trailer: 719238
+provided recovered PDF size: 733191
+[WARN] Length mismatch: this package does not prove byte-for-byte decryption of the payload into this PDF.

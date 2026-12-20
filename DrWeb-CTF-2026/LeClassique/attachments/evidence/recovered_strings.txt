@@ -1,0 +1,42 @@
+LeClassique - recovered Affine-cipher values
+============================================
+
+Alphabet convention:
+A=0, B=1, ..., Z=25
+
+Encryption:
+C = (11*P + 8) mod 26
+
+Decryption:
+P = (19*C + 4) mod 26
+
+Digits:
+Encryption: C = (P - 2) mod 10
+Decryption: P = (C + 2) mod 10
+
+Non-alphanumeric characters are unchanged. The @ character separates groups
+in the recovered literals and is removed when reassembling the password/flag.
+
+Known plaintext/ciphertext pairs used as consistency checks:
+string       -> yjnsvw
+userdata     -> uyanpiji
+java.lang    -> difi.zivw
+cannot find  -> eivvgj lsvp
+
+Encoded check/password literal:
+G3GS@LETB@41TA@1FUS@2J67@RJVV@4RLF@6KNK@
+
+Decoded (grouped):
+O5OI@FCBX@63BE@3VUI@4T89@PTNN@6PFV@8MRM@
+
+Decoded input (without group separators):
+O5OIFCBX63BE3VUI4T89PTNN6PFV8MRM
+
+Success-output fragments:
+PnQa@  -> DrWe@
+t080@  -> b202@
+2{3EC@ -> 4{5CQ@
+5F2}@  -> 7V4}@
+
+Reassembled flag:
+DrWeb2024{5CQ7V4}

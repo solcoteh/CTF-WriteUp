@@ -1,0 +1,9 @@
+EverlastingReverse.rar (RAR5)
+Password: drweb
+
+Entries:
+- game.exe | 17,794,560 bytes
+- game.pck | 848,256 bytes
+
+Extraction command:
+  7z x EverlastingReverse.rar -oextracted -pdrweb -y

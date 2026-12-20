@@ -1,0 +1,41 @@
+There are 32 section headers, starting at offset 0x106e8:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .MIPS.abiflags    MIPS_ABIFLAGS   00000001200002a8 0002a8 000018 18   A  0   0  8
+  [ 2] .MIPS.options     MIPS_OPTIONS    00000001200002c0 0002c0 000168 01  Ao  0   0  8
+  [ 3] .note.gnu.build-id NOTE            0000000120000428 000428 000024 00   A  0   0  4
+  [ 4] .note.ABI-tag     NOTE            000000012000044c 00044c 000020 00   A  0   0  4
+  [ 5] .dynamic          DYNAMIC         0000000120000470 000470 000270 10   A  8   0  8
+  [ 6] .hash             HASH            00000001200006e0 0006e0 000178 04   A  7   0  8
+  [ 7] .dynsym           DYNSYM          0000000120000858 000858 000528 18   A  8   1  8
+  [ 8] .dynstr           STRTAB          0000000120000d80 000d80 000a29 00   A  0   0  1
+  [ 9] .gnu.version      VERSYM          00000001200017aa 0017aa 00006e 02   A  7   0  2
+  [10] .gnu.version_r    VERNEED         0000000120001818 001818 0000c0 00   A  8   4  8
+  [11] .rel.dyn          REL             00000001200018d8 0018d8 000020 10   A  7   0  8
+  [12] .init             PROGBITS        0000000120001938 001938 000040 00  AX  0   0  4
+  [13] .text             PROGBITS        0000000120001980 001980 001630 00  AX  0   0 16
+  [14] .MIPS.stubs       PROGBITS        0000000120002fb0 002fb0 000190 00  AX  0   0  8
+  [15] .fini             PROGBITS        0000000120003140 003140 000028 00  AX  0   0  4
+  [16] .rodata           PROGBITS        0000000120003170 003170 000060 00   A  0   0 16
+  [17] .interp           PROGBITS        00000001200031d0 0031d0 00000f 00   A  0   0  1
+  [18] .eh_frame_hdr     PROGBITS        00000001200031e0 0031e0 0000ac 00   A  0   0  4
+  [19] .eh_frame         PROGBITS        0000000120003290 003290 000440 00   A  0   0  8
+  [20] .gcc_except_table PROGBITS        000000012001ffab 00ffab 000045 00  WA  0   0  1
+  [21] .init_array       INIT_ARRAY      000000012001fff0 00fff0 000008 08  WA  0   0  8
+  [22] .fini_array       FINI_ARRAY      000000012001fff8 00fff8 000008 08  WA  0   0  8
+  [23] .data             PROGBITS        0000000120020000 010000 000100 00  WA  0   0 16
+  [24] .rld_map          PROGBITS        0000000120020100 010100 000008 00  WA  0   0  8
+  [25] .got              PROGBITS        0000000120020110 010110 0001d8 08 WAp  0   0 16
+  [26] .sdata            PROGBITS        00000001200202e8 0102e8 000008 00 WAp  0   0  8
+  [27] .bss              NOBITS          00000001200202f0 0102f0 000010 00  WA  0   0 16
+  [28] .comment          PROGBITS        0000000000000000 0102f0 000025 01  MS  0   0  1
+  [29] .pdr              PROGBITS        0000000000000000 010318 000280 00      0   0  4
+  [30] .gnu.attributes   GNU_ATTRIBUTES  0000000000000000 010598 000010 00      0   0  1
+  [31] .shstrtab         STRTAB          0000000000000000 0105a8 00013b 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)

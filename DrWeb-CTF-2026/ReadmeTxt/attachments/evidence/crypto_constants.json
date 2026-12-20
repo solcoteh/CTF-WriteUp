@@ -1,0 +1,37 @@
+{
+  "rar_container": {
+    "format": "RAR4 container with RAR3 encrypted file streams",
+    "password": "drweb",
+    "salt": "e01e355d3709d4c8",
+    "kdf": "RAR3 SHA-1 string-to-key; 16 * 0x4000 rounds",
+    "cipher": "AES-128-CBC",
+    "aes_key": "2541c385dd7c6a8403bb77c68b59bb3e",
+    "aes_iv": "ad38a27b4a043a4532e4c4dd114215b9"
+  },
+  "filename_obfuscation": {
+    "encoded_name": "pQo1eyYCrZfv0ndQhPPDSBqLStF39GKaO2RzHPVa-QWkW0==",
+    "custom_base64_alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ+-",
+    "alphabet_file_offset": "0x2fee8",
+    "sbox_file_offset": "0x2ff50",
+    "decoded_name": "DrWeb2024{VeRy_1mp0rtAnT_f1le}.pdf",
+    "raw_transformed_bytes_hex": "6746013a2f266fd3df017374473ce7da56afd9da4326ab8ac82d63af3e4aff4e94e8",
+    "md5_raw_transformed_bytes": "18acabf99328483e1ff26d01c24b8534"
+  },
+  "file_encryption_static_analysis": {
+    "static_x25519_public_key": "28b8e9fa1789a67e48bf471940da1a65de0a7cac582de8948c6e99d3ddd97248",
+    "payload_last_32_bytes_ephemeral_public_key_candidate": "d2a472655bb1728f1cc24012d4ab72e876c2d7c4e2bb2faa9bfc444fd2e65016",
+    "filename_hash_function": "MD5 (inferred from disassembly)",
+    "shared_secret_hash_function": "SHA-512 (inferred from disassembly)",
+    "stream_core": "Salsa20/8",
+    "round_count": 8,
+    "scalar_stack_layout_inferred": {
+      "bytes_0_1": "RtlGenRandom output; only two bytes survive",
+      "bytes_2_15": "14 low bytes from MSVC rand()",
+      "bytes_16_31": "16-byte MD5 output for transformed filename string",
+      "effective_unknown_bits_after_X25519_clamp": 13
+    },
+    "private_scalar_recovered": false,
+    "seed_recovered": false
+  },
+  "final_flag": "DrWeb2024{aNy_CryPt0_SchEmE_can_bE_Br0keN_dUe_2_wEAk_keY$,1sn'T_iT?}"
+}

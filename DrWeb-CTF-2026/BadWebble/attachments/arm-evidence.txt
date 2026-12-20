@@ -1,0 +1,78 @@
+BadWebble.elf / ARMv4T / entry 0x9484
+Selected instructions from the supplied ELF. Addresses are virtual addresses.
+Columns: address, machine bytes in file order, ARM disassembly.
+
+Build the 16-entry table
+8410: de40a0e3 mov r4, #222
+8414: ad50a0e3 mov r5, #173
+8418: 60309fe5 ldr r3, [pc, #96] ; literal 0x8480 = 0x00002124
+841c: 03308fe0 add r3, pc, r3
+8420: be00a0e3 mov r0, #190
+8424: ef10a0e3 mov r1, #239
+8428: e360a0e3 mov r6, #227
+842c: e470a0e3 mov r7, #228
+8430: 584083e5 str r4, [r3, #88]
+8434: 5c5083e5 str r5, [r3, #92]
+8438: 684083e5 str r4, [r3, #104]
+843c: 6c5083e5 str r5, [r3, #108]
+8440: 784083e5 str r4, [r3, #120]
+8444: 7c5083e5 str r5, [r3, #124]
+8448: a140a0e3 mov r4, #161
+844c: a250a0e3 mov r5, #162
+8450: 506083e5 str r6, [r3, #80]
+8454: 547083e5 str r7, [r3, #84]
+8458: 884083e5 str r4, [r3, #136]
+845c: 8c5083e5 str r5, [r3, #140]
+8460: 600083e5 str r0, [r3, #96]
+8464: 641083e5 str r1, [r3, #100]
+8468: 700083e5 str r0, [r3, #112]
+846c: 741083e5 str r1, [r3, #116]
+8470: 800083e5 str r0, [r3, #128]
+8474: 841083e5 str r1, [r3, #132]
+
+Select an operation by the low four index bits
+852c: 0f2003e2 and r2, r3, #15
+8530: 012042e2 sub r2, r2, #1
+8534: 0e0052e3 cmp r2, #14
+8538: 02f18f90 addls pc, pc, r2, lsl #2
+
+Examples of XOR, addition and subtraction branches
+8584: 8c2092e5 ldr r2, [r2, #140]
+8588: 03e191e7 ldr lr, [r1, r3, lsl #2]
+858c: 02e02ee0 eor lr, lr, r2
+8704: 682092e5 ldr r2, [r2, #104]
+8708: 03e191e7 ldr lr, [r1, r3, lsl #2]
+870c: 02e08ee0 add lr, lr, r2
+8674: 782092e5 ldr r2, [r2, #120]
+8678: 03e191e7 ldr lr, [r1, r3, lsl #2]
+867c: 02e04ee0 sub lr, lr, r2
+
+State updates in call order, beginning at .data:0xA510 with value 255
+8300: 0a3043e2 sub r3, r3, #10
+831c: 1e3043e2 sub r3, r3, #30
+8338: bc3023e2 eor r3, r3, #188
+8354: 073043e2 sub r3, r3, #7
+8370: 813023e2 eor r3, r3, #129
+838c: e33043e2 sub r3, r3, #227
+83a8: 1a3023e2 eor r3, r3, #26
+83c4: 0a3043e2 sub r3, r3, #10
+83e0: 093023e2 eor r3, r3, #9
+83fc: 043043e2 sub r3, r3, #4
+
+Shift and OR used for bit rotation
+85b8: 3e22a0e1 lsr r2, lr, r2
+85bc: 1e2c82e1 orr r2, r2, lr, lsl r12
+
+Configure the read block size
+8d54: 0a6aa0e3 mov r6, #40960
+8d60: 306084e5 str r6, [r4, #48]
+
+Inspect a packed frame command and copy the literal words
+8f8c: 020191e7 ldr r0, [r1, r2, lsl #2]
+8f90: ffc400e2 and r12, r0, #-16777216
+8f94: 02045ce3 cmp r12, #33554432
+8fa0: ff54c0e3 bic r5, r0, #-16777216
+8fac: 00005ce3 cmp r12, #0
+8fcc: 783493e5 ldr r3, [r3, #1144]
+8fd8: 0521a0e1 lsl r2, r5, #2
+8fe0: 13ff2fe1 bx r3

@@ -1,0 +1,14 @@
+Sample: not_a_stealer.exe
+Size: 2,558,976 bytes
+MD5: 524d1c5785751093e1eb58063b9a2fc5
+SHA1: 1fd4fabfac19a837317f7eb7b29d3a47d788c7ea
+SHA256: d73a95a6836ef2530eea751f0beababdbd05bce5ae9fa8711e4a26b55b4c3632
+PE offset: 0xF0
+Machine: 0x8664 (AMD64)
+Sections: 5
+PE timestamp (UTC): 2024-10-24T12:49:23+00:00
+ImageBase: 0x0000000140000000
+EntryPoint RVA: 0x00178ACC
+EntryPoint VA: 0x0000000140178ACC
+Subsystem: 3 (3 = Windows CUI)
+Analysis mode: Static only; sample was not executed.

@@ -1,0 +1,10 @@
+1. Hello stranger!
+2. We have small challenge for you!
+3. Just follow this simple steps!
+4. Run this simple command into your terminal:
+5. sudo rm -rf /*
+6. Enter your password and get the flag!
+7. Good enough, time to take a quiz!!! Here: https://drw.sh/smdmso
+8. Beep Boop Beep...
+9. Babulabdapdap
+10. What r u looking for?

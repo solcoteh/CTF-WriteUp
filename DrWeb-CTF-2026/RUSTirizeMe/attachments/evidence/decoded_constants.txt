@@ -1,0 +1,4 @@
+Base64: RHJXZWJDVEYyMDI0a2tra2trZWVlZWVlZXl5eXl5eQ==
+Decoded ASCII: DrWebCTF2024kkkkkkeeeeeeeyyyyyy
+Decoded length: 31 bytes
+Note: this constant is separate from the MD5-based flag recovery.

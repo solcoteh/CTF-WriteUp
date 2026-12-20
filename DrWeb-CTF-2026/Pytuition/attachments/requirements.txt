@@ -1,0 +1,2 @@
+# No third-party Python packages required.
+# Runtime: Python 3.9+; external CLI tools: 7z, file, strings, sha256sum.

@@ -1,0 +1,31 @@
+Pytuition CTF — recovered string evidence
+===========================================
+
+Source archive: Pytuition.7z
+Archive password: drweb
+
+part1.bin constant:
+BtQcd4642}j5R3Y0c1Y
+
+part2.bin constant:
+36k5Yv_1n6hYb5l2PS{
+
+Concatenation:
+BtQcd4642}j5R3Y0c1Y36k5Yv_1n6hYb5l2PS{
+
+XOR key:
+0x06
+
+Decoded part 1:
+DrWeb2024{l3T5_6e7_
+
+Decoded part 2:
+50m3_pY7h0n_d3j4VU}
+
+Final flag:
+DrWeb2024{l3T5_6e7_50m3_pY7h0n_d3j4VU}
+
+Note:
+These constants are transcribed from the earlier static-analysis result
+for this challenge. The supplied source archive is included so the extraction
+and binary inspection can be reproduced locally.

@@ -1,0 +1,33 @@
+LeClassique APK metadata
+========================
+
+Outer archive entry: app-release.apk
+APK size: 10,154,248 bytes
+APK SHA-256: f02f18f906e152d0821cb7a1dadfe3fb046dc5b7b74d97488cbed88a0e6e9bfc
+
+AndroidManifest.xml (binary XML)
+- package: s.bespalov.androlua
+- launcher activity: s.bespalov.androlua.MainActivity
+- versionName: 1.0
+- versionCode: 1
+- minSdkVersion: 28
+- targetSdkVersion: 34
+
+Application label from resources.arsc:
+- Crack Me DrWeb2024
+
+Important APK entries
+- classes.dex: 8,265,924 bytes
+- assets/import.lua: 3,301 bytes
+- lib/armeabi-v7a/libluajava.so: 154,388 bytes
+- lib/x86/libluajava.so: 305,884 bytes
+
+Native library strings identify Lua 5.3.3 and the LuaJava JNI bridge.
+The raw assets/import.lua does not begin with the Lua bytecode signature (1B 4C 75 61).
+
+Hashes
+- AndroidManifest.xml: 912844115a5c9a525b099031f07f48fe369a85de4536e0124c1fbfc78678571a
+- classes.dex: ec9b2897cef9a017901a7203adaad01e49a0f55653761e51e78032832358fc27
+- assets/import.lua: b4221b58b38527422bcfdedbad9340e49380e9f3428b61a2ce76340a55c2e0ef
+- lib/armeabi-v7a/libluajava.so: b8023d78ace6ea5ffac6e19f704f87f21b11e97d76f62406d0f55a1bb161472f
+- lib/x86/libluajava.so: d197bed533f3527eea7ba8027ffb981b7a955cb5678d52be73a655802f962fd1

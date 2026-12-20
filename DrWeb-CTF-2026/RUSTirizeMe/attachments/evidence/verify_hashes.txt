@@ -1,0 +1,4 @@
+[+] All 14 one-character MD5 values validate.
+[+] Stored-order text: WFDreb{T1nyl6}
+[+] Reordered flag:    DrWeb{T1nyFl6}
+[+] Flag verification: PASS

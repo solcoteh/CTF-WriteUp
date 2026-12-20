@@ -1,0 +1,9 @@
+SHA512 block transform for x86, CRYPTOGAMS by <appro@openssl.org>
+filename too long
+Advapi32.dll
+SystemFunction036
+<filename to encrypt>
+Usage: 
+.encrypted
+C:\Crypt\Crypt\Release\Crypt.pdb
+GetModuleFileNameW
