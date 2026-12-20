@@ -9,7 +9,7 @@
 | Category | Reverse Engineering — Rust PE and malware-style static analysis (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The `DrWeb{...}` wrapper is the challenge flag format and is not evidence of the event year. Category and difficulty are analytical. See the [repository README](../../README.md).
+> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The `DrWeb{...}` wrapper is the challenge flag format and is not evidence of the event year. Category and difficulty are analytical. See the [event README](../README.md).
 
 ## Challenge Description
 

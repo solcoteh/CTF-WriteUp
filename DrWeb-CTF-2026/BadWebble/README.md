@@ -9,7 +9,7 @@
 | Category | Reverse Engineering — ARM firmware and file-format analysis (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the reused `DrWeb2024{...}` wrapper and does not indicate the event year. Category and difficulty are analytical. See the [repository README](../../README.md).
+> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the reused `DrWeb2024{...}` wrapper and does not indicate the event year. Category and difficulty are analytical. See the [event README](../README.md).
 
 ## Challenge Description
 

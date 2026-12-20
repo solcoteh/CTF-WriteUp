@@ -9,7 +9,7 @@
 | Category | Reverse Engineering (.NET) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the organizers' reused `DrWeb{...}` wrapper. See the [repository README](../../README.md) for event-year and category provenance.
+> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the organizers' reused `DrWeb{...}` wrapper. See the [event README](../README.md) for event-year and category provenance.
 
 ## Challenge Description
 

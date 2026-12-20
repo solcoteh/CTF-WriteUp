@@ -9,7 +9,7 @@
 | Category | Reverse Engineering / YARA Rule Analysis (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the `DrWeb2024{...}` wrapper, which is a reused challenge flag format and not evidence of the event year. Category and difficulty are analytical because no official category label was preserved. See the [repository README](../../README.md).
+> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The flag uses the `DrWeb2024{...}` wrapper, which is a reused challenge flag format and not evidence of the event year. Category and difficulty are analytical because no official category label was preserved. See the [event README](../README.md).
 
 ## Challenge Description
 

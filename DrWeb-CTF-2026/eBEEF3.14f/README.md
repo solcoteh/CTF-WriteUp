@@ -9,7 +9,7 @@
 | Category | Reverse Engineering — Linux eBPF (analytical; source front matter lists `reverse`) |
 | Difficulty | Medium |
 
-> **Provenance note.** The source write-up front matter records `ctf: "DrWeb CTF"`, `date: 2026-12-12`, `category: reverse`, and `difficulty: medium`; the event-year attribution follows the repository's event provenance note. The `DrWeb{...}` flag wrapper is the format given for this challenge and is not evidence of the event year. See the [repository README](../../README.md).
+> **Provenance note.** The source write-up front matter records `ctf: "DrWeb CTF"`, `date: 2026-12-12`, `category: reverse`, and `difficulty: medium`; the event-year attribution follows the event provenance note. The `DrWeb{...}` flag wrapper is the format given for this challenge and is not evidence of the event year. See the [event README](../README.md).
 
 ## Challenge Description
 

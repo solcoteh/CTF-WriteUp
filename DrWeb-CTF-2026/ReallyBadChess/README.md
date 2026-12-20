@@ -9,7 +9,7 @@
 | Category | Reverse Engineering — chess steganography (analytical) |
 | Difficulty | Not Specified |
 
-> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The official announcements preserved in the investigation list two wrappers, `DrWeb{FLAG}` and `DrWeb2024{FLAG}`; neither wrapper determines the event year. Category and difficulty are analytical. See the [repository README](../../README.md).
+> **Provenance note.** The source package dates the challenge to the Dr.Web CTF 2026 (1405) event window. The official announcements preserved in the investigation list two wrappers, `DrWeb{FLAG}` and `DrWeb2024{FLAG}`; neither wrapper determines the event year. Category and difficulty are analytical. See the [event README](../README.md).
 
 > **Status warning.** The move sequence and a 28-byte decoded string are strongly reproducible from the supplied files. **An accepted competition flag has not been confirmed.** The detailed investigation in [attachments/ReallyBadChess_Master_EN.md](attachments/ReallyBadChess_Master_EN.md) reports that the literal result and tested wrapped versions were rejected, while an earlier write-up proposed a different case-normalized candidate without a saved judge acceptance. Both are documented below.
 
