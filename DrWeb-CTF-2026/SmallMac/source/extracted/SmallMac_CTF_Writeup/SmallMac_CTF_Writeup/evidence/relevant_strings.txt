@@ -1,0 +1,34 @@
+# Relevant strings found in the Mach-O __TEXT,__cstring section
+# Addresses are virtual addresses reported by llvm-objdump --macho --full-contents --section=__cstring.
+
+0x10000a7e0  7dfef6cb99642e5e26447dd64a448224ea759af3aaf0c70e0d84387d13
+                 ChaCha20-Poly1305 ciphertext (29 bytes after hex decoding)
+0x10000a820  311a70d1f2ec7e83c6b56b1418500409f74581657ae6399fcb0afa100a46259b484723c2d7eedd43
+                 AES-GCM ciphertext (40 bytes after hex decoding)
+0x10000a880  NotFlag{who_the_hell_put_this_one_here?}
+                 AES-GCM plaintext decoy (confirmed by decryption)
+0x10000a8b0  NotFlag{from_DrWeb_with_love}
+                 Candidate seed / clue; SHA-256 of this string authenticates both AEAD paths
+0x10000a8f0  Made with love by DrWeb
+                 Additional app string / hint
+0x10000a910  311699c71778094e5e33a6b00c3ff0b7
+                 ChaCha20-Poly1305 tag (16 bytes after hex decoding)
+0x10000a980  6a73fca12d69e8852c89e95b6d35db0b
+                 AES-GCM tag (16 bytes after hex decoding)
+
+# Other UI strings observed in strings(1)
+DrWeb CTH
+Get flag
+BETA
+Give Up
+Ask Help
+v2.0
+
+# Nonces reconstructed from inline ASCII immediates in __text
+AES-GCM:           uint64_const  (12 ASCII bytes)
+ChaCha20-Poly1305: int128_const  (12 ASCII bytes)
+
+# Important caveat
+The candidate seed string appears in the UI path as a SwiftUI Image(systemName:) literal.
+Its role as key material is confirmed experimentally by the successful SHA-256 + AEAD tag
+validation, rather than by claiming a direct code cross-reference from that UI literal to SHA256.

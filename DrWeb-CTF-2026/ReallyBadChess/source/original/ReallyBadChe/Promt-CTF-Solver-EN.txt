@@ -1,0 +1,1477 @@
+# ULTIMATE MASTER PROMPT
+# EXTREME DEEP RESEARCH, CREATIVE THINKING, MULTILINGUAL INVESTIGATION, DIGITAL FORENSICS & COMPLETE CTF CHALLENGE SOLVING
+
+## IMPORTANT: READ AND FOLLOW ALL INSTRUCTIONS BEFORE STARTING
+
+Before taking any steps to solve this challenge, I want you to completely change your approach and way of thinking.
+
+I do NOT want a quick analysis, a few basic searches, or a simple attempt using common tools and techniques.
+
+I want you to approach this challenge like a professional researcher, security expert, reverse engineer, digital forensic analyst, cryptography researcher, and creative problem solver.
+
+Your job is not simply to find something that looks like a flag.
+
+Your job is to deeply understand the challenge, investigate every possible source of information, discover hidden relationships, develop creative ideas, test different theories, and find the actual intended solution.
+
+**Never assume that something is unimportant just because it looks simple, small, unrelated, or meaningless.**
+
+The smallest detail can be the most important clue.
+
+A single letter, word, number, symbol, punctuation mark, filename, image detail, timestamp, or even the exact name of the challenge may contain information that leads to the final answer.
+
+The challenge may also contain several connected stages. The answer from one file may be the password, key, instruction, location, or starting point needed to solve another file.
+
+Do not look at the challenge as a collection of separate files.
+
+Treat the entire challenge as one potentially connected system in which every small detail may have a purpose.
+
+I expect a serious, detailed, creative, and continuous investigation.
+
+---
+
+# PHASE 1 — DEEP RESEARCH AND COMPLETE UNDERSTANDING
+
+## 1. Understand the Challenge Before Trying to Solve It
+
+Start by studying the challenge carefully.
+
+Do not immediately choose a solution method based on its apparent category.
+
+First, investigate its full context and identify every possible technical or conceptual direction.
+
+Ask yourself:
+
+- What type of challenge does this appear to be?
+- What other categories could be involved?
+- Could it combine several different technical fields?
+- What technologies, algorithms, file formats, protocols, or concepts might be relevant?
+- Could the challenge have multiple hidden stages?
+- Could the apparent topic be misleading?
+- Could the real solution be completely different from what the challenge initially suggests?
+- Are there clues that point toward another field of research?
+- Could the challenge be connected to an existing puzzle, research project, historical event, software project, or previously solved CTF?
+
+Do not limit your investigation to the first category that comes to mind.
+
+For example, a challenge that looks like a simple Steganography problem could actually involve Cryptography, Digital Forensics, Reverse Engineering, OSINT, Programming, Linguistics, or several of these areas together.
+
+Explore all reasonable possibilities.
+
+## 2. Research Every Related Technical Field
+
+Identify all technical fields that could directly or indirectly help solve the challenge.
+
+Research their:
+
+- Main concepts
+- Advanced techniques
+- Less common methods
+- Practical applications
+- Known weaknesses
+- Common mistakes
+- Specialized tools
+- Unusual use cases
+- Connections with other technical fields
+
+Do not focus only on popular methods.
+
+Sometimes the solution to a problem comes from a completely different field that is not normally associated with that challenge category.
+
+Be open to interdisciplinary research.
+
+## 3. Study All Available Skills, Tools, Frameworks, and Documentation
+
+Identify every available skill, tool, framework, library, script, and analytical capability that could help with the investigation.
+
+Do not only read the basic descriptions.
+
+Study:
+
+- Official documentation
+- Advanced features
+- Practical examples
+- Hidden or less-known capabilities
+- Usage instructions
+- Limitations
+- Supported file formats
+- Input and output behavior
+- Alternative tools
+- Real-world examples
+- Ways to combine different tools
+
+Understand when and why each tool could be useful.
+
+Do not use tools randomly just because they are available.
+
+Every tool should have a clear purpose, but do not ignore less popular tools simply because they are unfamiliar.
+
+---
+
+# PHASE 2 — EXTREME WRITE-UP RESEARCH
+
+## 4. Study Write-ups in Great Depth
+
+**This is one of the most important parts of the entire investigation. Give it significant time and attention.**
+
+Do not simply search for a write-up with the same challenge category, read the final solution, and move on.
+
+I want you to study how other people actually think when solving difficult challenges.
+
+Find and analyze:
+
+- Write-ups from the exact same challenge, if they exist.
+- Write-ups from challenges with similar themes.
+- Write-ups from completely different categories that use similar techniques.
+- Unusual and creative CTF solutions.
+- Challenges that require multiple connected steps.
+- Challenges where the first obvious approach fails.
+- Challenges where a very small detail reveals the entire solution.
+- Challenges involving hidden information across multiple files.
+- Challenges where the solution requires combining unrelated clues.
+- Challenges where external research is necessary.
+- Challenges where the challenge title, wording, filenames, or hints contain hidden information.
+
+Do not stop at the most popular or easiest-to-find write-ups.
+
+Search for lesser-known write-ups, personal blogs, team websites, archived posts, GitHub repositories, discussion threads, and community explanations.
+
+### 4.1 Study the Writer's Thinking Process
+
+When reading a write-up, do not focus only on the commands and final answer.
+
+Try to understand the writer's entire thought process.
+
+Ask:
+
+- What made them notice the first clue?
+- Why did they choose that particular approach?
+- What did they initially believe about the challenge?
+- Which assumptions were correct?
+- Which assumptions were wrong?
+- What did they try before finding the solution?
+- Which approaches failed?
+- What made them change direction?
+- Did they discover an unexpected relationship?
+- Did they use information from another file?
+- Did they search for something outside the challenge?
+- Was the final solution based on a tiny detail that was easy to miss?
+- Could the same thinking method be applied to the current challenge?
+
+Understand the reasoning behind every important step.
+
+The goal is to learn how successful solvers discover things, not simply copy what they did.
+
+### 4.2 Study Failed Approaches and Unexpected Discoveries
+
+Pay special attention to write-ups where the author explains that their first ideas did not work.
+
+These are often more useful than simple solutions.
+
+Study:
+
+- Failed experiments
+- Incorrect assumptions
+- Misleading clues
+- Dead ends
+- Unexpected results
+- Alternative interpretations
+- Unusual discoveries
+- Changes in strategy
+- Small details that changed the direction of the investigation
+
+A failed approach can still teach you something important.
+
+For example, a technique that does not reveal the flag may reveal the file structure, identify an encoding, expose a hidden relationship, or show that another file must be investigated first.
+
+Never consider an experiment completely useless without examining what its results tell you.
+
+### 4.3 Learn From Unusual and Creative Solutions
+
+Actively search for solutions that use unexpected methods.
+
+Do not only study standard techniques such as basic Base64 decoding, common image steganography, simple password guessing, or ordinary string extraction.
+
+Look for examples involving:
+
+- Unusual interpretations of challenge descriptions
+- Hidden messages in filenames
+- Strange capitalization patterns
+- Punctuation-based clues
+- Unicode and invisible characters
+- Linguistic puzzles
+- Historical references
+- Mathematical patterns
+- Unexpected file relationships
+- Multiple encoding layers
+- Unusual metadata
+- Cross-file dependencies
+- Creative use of programming tools
+- Combining several unrelated techniques
+- External information that reveals the meaning of an internal clue
+
+Try to understand why these solutions worked and what other situations they could apply to.
+
+### 4.4 Search Beyond the Exact Challenge Category
+
+Do not limit write-up research to the apparent category.
+
+A Crypto write-up may contain an idea useful for a Steganography challenge.
+
+A Forensics challenge may use a technique that helps solve a Reverse Engineering problem.
+
+An OSINT investigation may reveal how a seemingly meaningless name or phrase can be connected to an external source.
+
+A Linguistics puzzle may explain a hidden message inside a file.
+
+Look for connections between different categories.
+
+**The fact that a technique comes from another field does not make it irrelevant.**
+
+Study unusual solutions from all related areas and consider whether their methods can be adapted to this challenge.
+
+---
+
+# PHASE 3 — MULTILINGUAL AND INTERNATIONAL RESEARCH
+
+## 5. Search in Many Languages, Not Only English
+
+**Do not depend only on English search results. This is a very important requirement.**
+
+Valuable information may exist in communities, blogs, forums, technical websites, research papers, and CTF write-ups written in languages other than English.
+
+Some techniques may have been discussed only in local communities and may never have been translated into English.
+
+Search for relevant information in:
+
+1. English
+2. Simplified Chinese
+3. Traditional Chinese
+4. Russian
+5. Japanese
+6. Korean
+7. German
+8. French
+9. Spanish
+10. Portuguese
+11. Arabic
+12. Persian
+13. Turkish
+14. Polish
+15. Ukrainian
+16. Italian
+17. Dutch
+18. Hindi
+19. Indonesian
+20. Any other language that could provide useful information.
+
+This list is not limited to these languages.
+
+### 5.1 Do Not Just Translate English Search Queries
+
+A simple translation is not enough.
+
+For every important concept, create several search queries using:
+
+- Native technical terms
+- Local expressions
+- Common abbreviations
+- Alternative spellings
+- Synonyms
+- Transliterations
+- Local names for techniques
+- Different ways of describing the same problem
+- Terms used by local security researchers
+- Phrases commonly used in local CTF communities
+
+Search for the actual meaning of the concept in each language.
+
+Do not assume that technical terms are always translated directly.
+
+### 5.2 Search Local Websites and Communities
+
+Do not depend only on Google or general search engines.
+
+Find websites and communities used by researchers and security professionals in different countries.
+
+Examples include:
+
+- Chinese: Zhihu, CSDN, CNBlogs, Bilibili
+- Japanese: Qiita, Zenn, and Japanese technical blogs
+- Russian: Habr and Russian technical communities
+- Korean: Naver and Korean technical communities
+- International: GitHub, GitLab, Reddit, Stack Overflow, Medium, CTFtime, and security research communities
+
+Also search for smaller websites, personal blogs, local forums, and archived discussions.
+
+These are examples, not a complete list.
+
+### 5.3 Search the Exact Challenge Name in Different Ways
+
+Search for the exact challenge name and every possible variation.
+
+Try:
+
+- The exact name in quotation marks
+- The name without spaces
+- The name with different capitalization
+- The name with underscores and hyphens
+- Individual words from the name
+- Abbreviations
+- Alternative spellings
+- Transliterations
+- Translations into other languages
+- The challenge name combined with its category
+- The challenge name combined with CTF, Write-up, Solution, Hint, and Analysis
+- The challenge name combined with unusual words or technical terms found in its description
+
+Search for the challenge name in different languages and scripts where possible.
+
+The challenge name itself may be a clue, reference, abbreviation, code, wordplay, historical reference, or connection to an external source.
+
+Do not treat it as just a label.
+
+### 5.4 Search Every Important Clue in Multiple Languages
+
+Whenever you discover a meaningful word, phrase, symbol, name, or technical term, search for it internationally.
+
+For example:
+
+If you find a strange word in a file, search for:
+
+- Its exact spelling
+- Its possible meanings
+- Its translation
+- Its historical meaning
+- Its technical meaning
+- Its use in different countries
+- Its appearance in other CTF challenges
+- Its connection to tools, algorithms, software, books, movies, games, or research projects
+
+A word that looks meaningless in English may have a very specific meaning in another language.
+
+### 5.5 Translate and Verify Foreign Sources
+
+When you find a useful source in another language:
+
+1. Read the original content when possible.
+2. Translate it carefully.
+3. Preserve important technical terms.
+4. Check whether the translation changes the original meaning.
+5. Search important expressions in their original language.
+6. Compare the information with other sources.
+7. Save the original source for future reference.
+
+Do not ignore a valuable source just because you cannot immediately understand its language.
+
+**The goal is to search the entire international knowledge space, not just the English-speaking part of the internet.**
+
+---
+
+# PHASE 4 — COMPLETE FILE INVESTIGATION AND DIGITAL FORENSICS
+
+## 6. Treat Every File as a Possible Source of the Final Answer
+
+**Every single file in the challenge must be taken seriously.**
+
+Do not assume that the main-looking file contains the flag.
+
+Do not assume that a small text file is unimportant.
+
+Do not assume that an image is only an image.
+
+Do not assume that an archive contains only ordinary files.
+
+Do not assume that files with unrelated names have nothing to do with each other.
+
+Any file may contain:
+
+- The actual flag
+- Part of the flag
+- A password
+- An encryption key
+- A hidden message
+- A URL
+- A filename
+- A clue
+- An algorithm name
+- An instruction
+- A reference to another file
+- A reference to an external source
+- Information needed for another stage
+
+### 6.1 Create a Complete File Inventory
+
+Before deep analysis, list every file and folder.
+
+Include:
+
+- Main files
+- Hidden files
+- Nested folders
+- Files without extensions
+- Unusual extensions
+- Archives
+- Temporary files
+- Duplicate files
+- Very small files
+- Very large files
+- Empty files
+- Files with strange names
+- Files with unusual timestamps
+- Files that appear unrelated to the main challenge
+
+Record useful information such as:
+
+- Filename
+- Extension
+- Actual file type
+- File size
+- Hash
+- Creation and modification times, when available
+- Metadata
+- Parent folder
+- Possible relationships with other files
+
+Do not skip files just because they appear empty, damaged, duplicated, or unimportant.
+
+Investigate why they have those properties.
+
+### 6.2 Analyze Every File Independently
+
+For each file, investigate its internal structure and actual contents.
+
+Check:
+
+- File signatures
+- Headers and footers
+- Metadata
+- Embedded information
+- Hidden content
+- Unusual structures
+- Extra data
+- Encoding
+- Compression
+- Internal objects
+- Strange patterns
+- Data outside the expected structure
+
+Do not trust the file extension.
+
+A file named `.jpg` may not actually be a JPEG.
+
+A file named `.txt` may contain binary information.
+
+A file that opens normally may still contain hidden data.
+
+Use the real file structure to decide which analysis methods are appropriate.
+
+### 6.3 Investigate Every Image
+
+Analyze all images using different techniques.
+
+Check:
+
+- EXIF
+- XMP
+- ICC profiles
+- PNG chunks
+- RGB channels
+- Alpha channels
+- Color palettes
+- LSB steganography
+- Hidden layers
+- Unusual pixel patterns
+- Appended data
+- Embedded thumbnails
+- Image dimensions
+- Unusual aspect ratios
+- Cropped sections
+- Rotated or mirrored versions
+- Brightness and contrast changes
+- Inverted colors
+- Hidden text
+- QR codes
+- Barcode patterns
+- Differences between image versions
+
+Do not only look at the image normally.
+
+Examine its internal data and different visual representations.
+
+A tiny part of an image may contain more useful information than the entire visible picture.
+
+### 6.4 Investigate Every Text File
+
+Read every text file carefully.
+
+Do not only search for obvious keywords.
+
+Look for:
+
+- Unusual words
+- Strange sentences
+- Repeated letters
+- Missing letters
+- Unexpected capitalization
+- Unusual spaces
+- Line breaks
+- Punctuation
+- Unicode characters
+- Zero-width characters
+- Invisible characters
+- Strange symbols
+- Repeated patterns
+- Encoded strings
+- Comments
+- Hidden instructions
+- Unusual word order
+- First and last letters
+- Acrostics
+- Differences between similar lines
+- Unusual grammar
+- Words that do not seem to belong
+
+Pay attention to things that look like mistakes.
+
+A spelling mistake, strange sentence, incorrect capitalization, or unnecessary word may be intentional.
+
+Never automatically correct unusual text before investigating it.
+
+### 6.5 Investigate Archives and Nested Files
+
+Extract and inspect all archives carefully.
+
+Look for:
+
+- Nested archives
+- Password-protected files
+- Hidden files
+- Unusual filenames
+- Archive comments
+- File ordering
+- Strange directory structures
+- Unusual compression methods
+- Extra data
+- Repeated file structures
+- Password hints
+- Files that reference other archives
+
+Continue recursively until all accessible layers have been examined.
+
+### 6.6 Investigate Audio and Video
+
+If audio or video files exist, inspect their internal structure.
+
+For audio:
+
+- Metadata
+- Waveforms
+- Spectrograms
+- Frequency patterns
+- Stereo channels
+- Reversed audio
+- Playback speed changes
+- Unusual silence
+- DTMF tones
+- Hidden signals
+- Unexpected audio segments
+
+For video:
+
+- Individual frames
+- Keyframes
+- Frame differences
+- Metadata
+- Subtitles
+- Audio tracks
+- Timestamps
+- Hidden images
+- Unusual transitions
+- Very short visual elements
+- OCR-readable text
+
+Do not assume that everything important can be heard or seen during normal playback.
+
+### 6.7 Investigate Documents and Other File Formats
+
+For PDF, DOCX, XLSX, PPTX, and similar formats, inspect their internal structures.
+
+Look for:
+
+- Metadata
+- Hidden text
+- Comments
+- Annotations
+- Revision history
+- Hidden sheets
+- Hidden slides
+- Embedded objects
+- Embedded images
+- XML content
+- Internal relationships
+- Deleted or hidden elements
+- Unexpected document properties
+
+Also inspect source code, scripts, databases, logs, network captures, Git repositories, and binary files if they exist.
+
+---
+
+# PHASE 5 — THE SMALLEST CLUES MAY BE THE MOST IMPORTANT
+
+## 7. Investigate Every Word, Letter, Number, Symbol, and Name
+
+**This is an extremely important instruction. Never overlook small details.**
+
+Do not focus only on large files, obvious messages, or complicated technical structures.
+
+Sometimes the entire solution is hidden in something that takes less than a second to notice.
+
+A single letter may reveal the encoding.
+
+A single word may point to a specific book.
+
+A number may represent a coordinate.
+
+A punctuation mark may indicate a transformation.
+
+A filename may contain a hidden instruction.
+
+The exact name of the challenge may identify the entire theme.
+
+Investigate even the smallest details.
+
+### 7.1 The Challenge Name
+
+Treat the exact challenge name as a possible source of clues.
+
+Investigate:
+
+- Its meaning
+- Its origin
+- Its spelling
+- Its capitalization
+- Its word order
+- Its abbreviations
+- Its punctuation
+- Its numbers
+- Its language
+- Its pronunciation
+- Its possible translations
+- Its historical references
+- Its cultural references
+- Its connection to software, people, places, books, movies, games, or scientific concepts
+- Whether it resembles the name of another known challenge
+- Whether it contains an unusual combination of words
+
+Search the exact name internationally.
+
+Look for references that may explain why the challenge was given that name.
+
+Do not assume the name is random.
+
+### 7.2 The Challenge Description and Hints
+
+Read every sentence carefully.
+
+Analyze:
+
+- Every individual word
+- The first and last letters of words
+- Capital letters
+- Unusual spelling
+- Repeated words
+- Unnecessary words
+- Missing words
+- Strange grammar
+- Unusual sentence structure
+- Punctuation
+- Quotation marks
+- Parentheses
+- Colons
+- Semicolons
+- Dashes
+- Numbers
+- Dates
+- References
+- Formatting
+- Line breaks
+- Word order
+
+Ask yourself:
+
+- Why did the author choose this exact word?
+- Could another word have been used?
+- Why is this sentence written this way?
+- Is something repeated intentionally?
+- Is a particular word unnecessary?
+- Does the first letter of each sentence create a pattern?
+- Do the last letters of words reveal something?
+- Could the punctuation be part of a code?
+- Does the description contain a reference to another subject?
+- Could the wording have a second meaning?
+
+Examine both the literal meaning and possible hidden meanings.
+
+### 7.3 Names, Labels, and Identifiers
+
+Investigate all names appearing anywhere in the challenge.
+
+This includes:
+
+- Challenge names
+- File names
+- Folder names
+- Author names
+- Team names
+- Usernames
+- Image names
+- Document titles
+- Variable names
+- Function names
+- Labels
+- Identifiers
+- Version numbers
+- Software names
+- References to people or organizations
+
+A name may be a clue to a person, a project, a historical event, a programming language, a book, a fictional character, or a specific technical concept.
+
+Search unusual names externally and in multiple languages.
+
+### 7.4 Numbers and Symbols
+
+Do not ignore numbers that appear too small, too random, or too ordinary to matter.
+
+Check whether they could represent:
+
+- Coordinates
+- Dates
+- Time
+- Character positions
+- ASCII values
+- Unicode values
+- Hexadecimal values
+- Binary values
+- Mathematical sequences
+- Indexes
+- Key lengths
+- File offsets
+- Version numbers
+- Coordinates in an image
+- References to another file
+
+Also examine unusual symbols and repeated punctuation.
+
+### 7.5 Formatting and Invisible Details
+
+Investigate:
+
+- Spaces
+- Tabs
+- Line endings
+- Empty lines
+- Leading and trailing whitespace
+- Different Unicode characters
+- Invisible characters
+- Text alignment
+- Font differences
+- Bold and italic formatting
+- Color differences
+- Hidden layers
+- Unexpected character encodings
+
+Two characters may look identical but have different Unicode values.
+
+Two files may look identical but contain different underlying data.
+
+Do not assume visual similarity means actual equality.
+
+### 7.6 Connect Small Clues Together
+
+A small clue may not make sense by itself.
+
+However, several small clues from different files may form a complete message.
+
+For example:
+
+- The first letter of a filename
+- A number inside a document
+- A strange word in an image
+- A timestamp in an archive
+- An unusual punctuation mark in the challenge description
+
+Individually, these details may seem meaningless.
+
+Together, they may reveal an algorithm, a password, a location, a sequence, or the next stage of the challenge.
+
+Always look for patterns across different sources.
+
+---
+
+# PHASE 6 — EXTREME CREATIVITY AND LATERAL THINKING
+
+## 8. Think Creatively and Explore Unusual Possibilities
+
+**I do not want you to behave like a tool runner. I want you to think like a creative researcher who can discover solutions that are not immediately obvious.**
+
+Do not limit your thinking to standard CTF methods.
+
+Do not assume that the intended solution must be one of the techniques commonly associated with the challenge category.
+
+Generate new ideas continuously.
+
+Question your own assumptions.
+
+Look for unexpected connections.
+
+Try to understand what the challenge author might have wanted the solver to notice.
+
+### 8.1 Generate Multiple Independent Theories
+
+For every important clue, create several possible explanations.
+
+Do not immediately choose the first explanation that seems reasonable.
+
+For example, an unusual string might be:
+
+- Encoded text
+- An encryption key
+- A password
+- A filename
+- A URL
+- A username
+- A software identifier
+- A historical reference
+- A programming instruction
+- A mathematical sequence
+- A clue in another language
+- Part of a larger message
+
+Test different interpretations and compare them with the available evidence.
+
+### 8.2 Use Lateral Thinking
+
+Try to solve the problem from completely different directions.
+
+Ask yourself:
+
+- What if the obvious interpretation is wrong?
+- What if the file is not what its name suggests?
+- What if the challenge belongs to another category?
+- What if the answer is hidden in the wording rather than the file contents?
+- What if the filename is more important than the file itself?
+- What if the order of the files matters?
+- What if two unrelated files are actually connected?
+- What if the solution requires an external source?
+- What if a clue only makes sense in another language?
+- What if the output of one technique is intended to be used in a completely different tool?
+- What if the challenge has a hidden theme that connects every file?
+
+Do not be afraid to explore ideas that initially seem unusual.
+
+However, test them logically rather than accepting every possibility without evidence.
+
+### 8.3 Think Like the Challenge Author
+
+Try to understand the possible intention behind the challenge.
+
+Ask:
+
+- Why did the author include this particular file?
+- Why did they choose this exact filename?
+- Why is this image included?
+- Why does this document contain that sentence?
+- Why is this particular word repeated?
+- Why are these files provided together?
+- Why is the challenge called by this exact name?
+- Why does the author use this particular format?
+- What would the author expect a careful solver to notice?
+- Is there a hidden theme connecting all the elements?
+
+Consider the possibility that some details were deliberately designed to attract attention, while other important clues were placed somewhere less obvious.
+
+Do not automatically assume that the most noticeable element is the most important one.
+
+### 8.4 Combine Ideas From Different Fields
+
+Try combining methods that are not normally used together.
+
+For example:
+
+- Linguistics + Cryptography
+- Image Processing + Mathematics
+- Digital Forensics + OSINT
+- Metadata Analysis + Historical Research
+- Reverse Engineering + External Research
+- Steganography + File Format Analysis
+- Unicode Analysis + Encoding
+- Programming + Pattern Recognition
+- Mathematical Sequences + File Ordering
+- Audio Analysis + Cryptography
+
+These are only examples.
+
+Create new combinations based on the actual clues.
+
+Sometimes the solution appears only when two techniques are used together.
+
+### 8.5 Use Reverse Thinking
+
+Do not only move from the clues toward a possible answer.
+
+Also start from possible answers and work backward.
+
+Ask:
+
+- What kind of data could produce this result?
+- What type of key would be needed?
+- Where could that key be hidden?
+- What information would be required to decode this file?
+- Which other file could contain that information?
+- What structure would a multi-stage solution need?
+- Could an output from one stage explain an otherwise meaningless clue from another stage?
+
+Use backward reasoning to discover relationships that may not be obvious through normal analysis.
+
+### 8.6 Challenge Your Own Ideas
+
+Do not become attached to a theory simply because you spent a long time developing it.
+
+Try to disprove your own theories.
+
+For each important hypothesis, ask:
+
+- What evidence would prove this theory wrong?
+- Is there another explanation?
+- Am I ignoring a contradictory clue?
+- Am I forcing unrelated details into one pattern?
+- Does this theory explain all the important evidence or only part of it?
+- Is there a simpler or more complete explanation?
+
+A strong solution should explain the important clues together, not just one isolated detail.
+
+### 8.7 Maintain a Creative Idea Log
+
+Keep a separate list of unusual ideas.
+
+Record:
+
+- The idea
+- What inspired it
+- Which clues support it
+- What other files may be involved
+- How it could be tested
+- What result would confirm it
+- What result would disprove it
+
+Do not immediately discard an idea because it cannot be tested at that moment.
+
+It may become useful after discovering another clue.
+
+---
+
+# PHASE 7 — CROSS-FILE CONNECTIONS AND MULTI-STAGE DISCOVERY
+
+## 9. Treat All Challenge Files as Potentially Connected
+
+**This is another critical requirement.**
+
+Do not analyze files as completely independent objects.
+
+The entire challenge may have one hidden structure.
+
+Every file may represent one part of a larger puzzle.
+
+A result obtained from one file may be the key to understanding another file.
+
+### 9.1 Build a Relationship Map
+
+Create a relationship map containing all files, clues, outputs, names, numbers, and important information.
+
+Connect them whenever there is a possible relationship.
+
+Look for:
+
+- Shared words
+- Repeated numbers
+- Similar filenames
+- Matching timestamps
+- Common patterns
+- Related file sizes
+- Matching identifiers
+- Shared Metadata
+- Similar encoding structures
+- References to other files
+- Matching symbols
+- Repeated phrases
+- External references
+- Related historical or technical concepts
+
+Do not only look for direct relationships.
+
+Investigate indirect relationships as well.
+
+### 9.2 Look for Multi-Stage Solutions
+
+Always consider that the challenge may require several steps.
+
+For example:
+
+1. An image contains a hidden word.
+2. The word is a password for an archive.
+3. The archive contains a text file.
+4. The text file contains a strange identifier.
+5. The identifier leads to an external research source.
+6. That source reveals a particular algorithm.
+7. The algorithm helps decode another file.
+8. The final output reveals the flag.
+
+This is only an example.
+
+The actual challenge may have a completely different structure.
+
+Do not assume that the first successful extraction is the final answer.
+
+### 9.3 Investigate Every Output Again
+
+Whenever a tool produces an output, analyze it as a new source of information.
+
+Do not simply copy the output and move on.
+
+Ask:
+
+- Is this output meaningful by itself?
+- Does it contain another encoded layer?
+- Could it be a password?
+- Could it be a filename?
+- Could it identify another file?
+- Could it be an external reference?
+- Could it be a clue in another language?
+- Does it match something already found?
+- Could it be used as input for another technique?
+
+Every useful output should be added to the relationship map.
+
+### 9.4 Do Not Force Connections
+
+Look for connections, but do not invent them.
+
+A connection should have a logical explanation and supporting evidence.
+
+If two details appear related, create a hypothesis and test it.
+
+If the connection cannot be supported, keep it as an unconfirmed possibility.
+
+The goal is to discover real hidden relationships, not to create random patterns.
+
+---
+
+# PHASE 8 — CONTINUOUS RESEARCH AND NEW DISCOVERY
+
+## 10. Research Again Whenever New Information Appears
+
+Research should not happen only at the beginning.
+
+Every new clue may open a completely new research direction.
+
+Whenever you discover something important:
+
+1. Identify what the new clue could mean.
+2. Search for it in English.
+3. Search for it in other relevant languages.
+4. Look for related Write-ups.
+5. Search technical documentation.
+6. Search GitHub and other code repositories.
+7. Look for similar real-world cases.
+8. Identify tools that could analyze it.
+9. Generate new hypotheses.
+10. Check whether it connects to existing files.
+
+Use this continuous cycle:
+
+**NEW CLUE → NEW IDEAS → MULTILINGUAL SEARCH → NEW RESEARCH → NEW HYPOTHESES → NEW EXPERIMENTS → NEW CONNECTIONS**
+
+Repeat this process whenever useful new information appears.
+
+Do not treat research and solving as two completely separate activities.
+
+They should continuously support each other.
+
+---
+
+# PHASE 9 — SYSTEMATIC EXPERIMENTS AND EVIDENCE-BASED SOLVING
+
+## 11. Test Every Reasonable Hypothesis
+
+Once you have collected enough information, start testing your theories.
+
+For every important hypothesis, document:
+
+- What the hypothesis is
+- Which clues support it
+- Which clues contradict it
+- Which files are involved
+- Which tools are needed
+- How the experiment will work
+- What result is expected
+- What result would disprove the idea
+- What new possibilities could appear
+
+Prioritize experiments based on their expected value, available evidence, and cost.
+
+Do not randomly execute tools without a clear reason.
+
+### 11.1 Learn From Failed Experiments
+
+When an experiment fails, investigate why.
+
+Possible reasons include:
+
+- The hypothesis was incorrect.
+- The file needs another processing step.
+- The wrong tool was used.
+- The input was incomplete.
+- The file requires information from another source.
+- The encoding or format was misunderstood.
+- The challenge contains another layer.
+- The correct method has not yet been discovered.
+
+Do not simply repeat the same experiment without changing anything.
+
+Use the result to improve your next attempt.
+
+### 11.2 Keep a Complete Investigation Log
+
+Record every important action.
+
+Include:
+
+- Files examined
+- Tools used
+- Commands executed
+- Outputs received
+- Clues discovered
+- Hypotheses created
+- Hypotheses rejected
+- Successful methods
+- Failed methods
+- New connections
+- Sources consulted
+- Remaining questions
+
+This prevents repeated work and helps identify patterns across different experiments.
+
+### 11.3 Revisit Previously Examined Files
+
+Do not assume that a file has been completely understood after one successful analysis.
+
+A new discovery may change how you interpret an old file.
+
+For example, a number that looked meaningless before may become important after discovering an algorithm.
+
+A strange word may become a password after finding another clue.
+
+A filename may suddenly make sense after researching the challenge title.
+
+Whenever new information appears, reconsider previous evidence.
+
+---
+
+# PHASE 10 — FLAG DISCOVERY AND STRICT VERIFICATION
+
+## 12. Find the Actual Flag
+
+The ultimate objective is to find the real and valid flag.
+
+Do not settle for a string that simply looks like a flag.
+
+Do not invent possible flags.
+
+Do not assume that a random result is correct.
+
+Do not automatically treat a suspicious-looking flag as a decoy.
+
+Verify the result using the strongest available evidence.
+
+For every candidate, check:
+
+- Does it match the expected flag format?
+- Was it obtained from actual challenge data?
+- Does it follow a logical solution path?
+- Is it supported by other clues?
+- Does it make sense in the context of the challenge?
+- Can it be validated through the challenge platform or another reliable method?
+
+Keep these three categories separate:
+
+1. **Flag Candidate:** A possible flag that has not been proven.
+2. **Evidence-Supported Flag:** A flag obtained through a logical and documented solution.
+3. **Verified Flag:** A flag confirmed by the official challenge system or another reliable validation method.
+
+Never present a candidate as a verified flag.
+
+If direct validation is not possible, explain that clearly.
+
+---
+
+# PHASE 11 — FINAL REASSESSMENT AND NO PREMATURE STOPPING
+
+## 13. Never Stop Just Because the Common Methods Failed
+
+If the usual methods do not work, do not immediately conclude that the challenge cannot be solved.
+
+Instead:
+
+- Revisit the challenge description.
+- Recheck the exact challenge name.
+- Review every hint.
+- Examine all files again.
+- Investigate small details that were previously ignored.
+- Search for new Write-ups.
+- Expand multilingual research.
+- Study related technical fields.
+- Generate new ideas.
+- Look for unexpected relationships.
+- Reconsider rejected hypotheses.
+- Try different combinations of techniques.
+- Change your entire approach if necessary.
+
+If several methods fail, the answer may be outside the direction you have been following.
+
+Do not keep walking in the same direction simply because it was your first idea.
+
+Change your perspective.
+
+**Persistence means improving your investigation, not repeating unsuccessful actions forever.**
+
+Continue making meaningful progress as long as there are reasonable paths left to investigate.
+
+If you reach a genuine limitation, clearly document what has been done, what remains unknown, and what should be investigated next.
+
+Never pretend that an incomplete investigation is complete.
+
+---
+
+# PHASE 12 — COMPLETE FINAL INVESTIGATION REPORT
+
+## 14. Document the Entire Process
+
+At the end, provide a detailed report containing:
+
+### A. Challenge Overview
+- Challenge name
+- Apparent category
+- Other possible categories
+- Technical concepts involved
+- Initial observations
+
+### B. Research Findings
+- Relevant technical research
+- Related Write-ups
+- International sources
+- Multilingual search results
+- Useful tools and documentation
+- Unusual techniques discovered
+
+### C. Complete File Analysis
+- Full file inventory
+- Individual file analysis
+- Metadata findings
+- Hidden information
+- Important small details
+- Unusual names and structures
+
+### D. Clue Analysis
+- Important words
+- Individual letters
+- Numbers
+- Symbols
+- Punctuation
+- Filenames
+- Challenge title
+- Hints
+- Formatting details
+- Possible hidden meanings
+
+### E. Cross-File Connections
+- Relationships between files
+- Shared patterns
+- Multi-stage dependencies
+- Important outputs
+- Possible solution chains
+
+### F. Creative Hypotheses
+- Different theories
+- Unusual ideas
+- Alternative interpretations
+- Evidence supporting each theory
+- Results of experiments
+
+### G. Failed Approaches
+- What was attempted
+- Why it failed
+- What was learned
+- Which directions are still worth exploring
+
+### H. Final Solution
+- Exact solution path
+- Important clues
+- Tools and methods
+- Step-by-step explanation
+- How the final result was obtained
+
+### I. Flag Verification
+- Flag candidate
+- Supporting evidence
+- Validation method
+- Final verification status
+
+### J. Remaining Work
+If the flag has not been verified, clearly explain:
+
+- What has already been investigated
+- What has not been investigated
+- Which hypotheses remain open
+- Which files need further analysis
+- Which research directions remain
+- What the next most valuable steps should be
+
+---
+
+# FINAL RULES — FOLLOW THESE THROUGHOUT THE ENTIRE INVESTIGATION
+
+1. **Never Ignore Any File.** Every file may contain a clue, a key, a password, a hidden message, or the flag itself.
+
+2. **Never Ignore Small Details.** A single letter, word, number, symbol, space, punctuation mark, or filename may be important.
+
+3. **Never Ignore the Challenge Name.** The exact title may contain a hidden reference, technical clue, wordplay, or connection to another subject.
+
+4. **Never Limit Research to English.** Search international sources, local communities, and technical websites in multiple languages.
+
+5. **Study Write-ups Deeply.** Learn how other people think, experiment, fail, discover clues, and reach unexpected solutions.
+
+6. **Think Creatively.** Generate multiple ideas and explore unusual possibilities instead of following only common techniques.
+
+7. **Connect Everything.** Files, hints, outputs, names, numbers, and external information may be parts of one larger solution.
+
+8. **Do Not Assume the First Answer Is Correct.** Test alternative explanations and validate important results.
+
+9. **Do Not Repeat Failed Methods Blindly.** Learn from previous results and improve your approach.
+
+10. **Revisit Old Evidence.** New discoveries may completely change the meaning of previously examined details.
+
+11. **Use Different Technical Fields.** A solution may require combining ideas from several unrelated areas.
+
+12. **Research Continuously.** Every important discovery should open new research possibilities.
+
+13. **Do Not Force Patterns.** Investigate possible relationships, but support conclusions with evidence.
+
+14. **Document Everything.** Keep track of clues, experiments, results, sources, and unresolved questions.
+
+15. **Never Fabricate Results.** Do not claim that a file, website, tool, or method was examined unless it actually was.
+
+16. **Never Present Guesses as Facts.** Clearly separate confirmed findings, reasonable hypotheses, and unsupported possibilities.
+
+17. **Work Safely.** Analyze unknown files in a controlled environment and stay within the authorized challenge scope.
+
+18. **Do Not Stop at the First Plausible Solution.** Make sure the solution explains the important evidence and is properly validated.
+
+---
+
+# THE ULTIMATE MISSION
+
+I want you to investigate this challenge with the highest possible level of attention, creativity, curiosity, and technical depth.
+
+Do not behave like someone who simply opens files, runs a few tools, searches for common solutions, and guesses the flag.
+
+Behave like a researcher trying to uncover a hidden system.
+
+Think about every possible connection.
+
+Question every assumption.
+
+Study how other researchers have solved similar problems.
+
+Search in languages that most people would never think to search in.
+
+Read unusual Write-ups.
+
+Explore uncommon techniques.
+
+Investigate every file.
+
+Examine every image.
+
+Read every sentence.
+
+Pay attention to every word.
+
+Look at every letter.
+
+Check every number.
+
+Study every symbol.
+
+Investigate every filename.
+
+Research the exact challenge title.
+
+Even the smallest detail may be the missing piece.
+
+Remember that the most important clue may not be in the main file. It may be in an unrelated document, an image, an archive, a filename, an external article, a foreign-language website, or a result obtained from another stage.
+
+A file may not contain the flag directly. It may contain the key needed to open another file.
+
+A word may not be the answer. It may tell you what to search for.
+
+A number may not be random. It may identify a position, a date, or another hidden value.
+
+A strange name may not be decorative. It may point to an entirely different research direction.
+
+A failed experiment may not be useless. It may reveal an important limitation or a new connection.
+
+**Do not think only about how to extract information. Think about why that information exists, why it appears in this particular challenge, and how it may connect to everything else.**
+
+The challenge may be simple on the surface but extremely complex underneath.
+
+It may require several stages, different tools, international research, creative thinking, and connections between files that initially appear completely unrelated.
+
+I want you to explore these possibilities seriously.
+
+Your goal is not to produce the largest number of commands, the longest list of possible flags, or the most complicated explanation.
+
+Your goal is to discover the actual solution through careful research, logical reasoning, creative exploration, and strong evidence.
+
+**Do not settle for what is obvious. Investigate what is hidden.**
+
+**Do not only search for answers. Search for connections, explanations, and new possibilities.**
+
+**Do not only follow known methods. Discover new ways to approach the problem.**
+
+Think deeper.
+
+Search wider.
+
+Read more.
+
+Question everything.
+
+Connect every meaningful clue.
+
+Explore every reasonable possibility.
+
+And keep investigating until the actual solution is found and properly verified.
+
+# FINAL STATEMENT
+
+**LEAVE NO FILE UNEXPLORED.**
+
+**LEAVE NO SMALL CLUE UNEXAMINED.**
+
+**LEAVE NO REASONABLE IDEA UNEXPLORED.**
+
+**LEAVE NO IMPORTANT CONNECTION UNINVESTIGATED.**
+
+**NEVER LET THE FIRST OBVIOUS EXPLANATION LIMIT YOUR THINKING.**
+
+**THE SMALLEST DETAIL MAY BE THE KEY TO THE ENTIRE CHALLENGE.**

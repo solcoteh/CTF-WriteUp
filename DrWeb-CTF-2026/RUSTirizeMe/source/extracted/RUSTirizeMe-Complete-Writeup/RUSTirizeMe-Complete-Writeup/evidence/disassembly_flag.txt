@@ -1,0 +1,73 @@
+Flag-related disassembly excerpt (GNU objdump, Intel syntax)
+
+   1400182a3:	48 8d 15 5e aa 16 00 	lea    rdx,[rip+0x16aa5e]        # 0x140182d08
+   1400182aa:	48 8d 8b 50 0c 00 00 	lea    rcx,[rbx+0xc50]
+   1400182b1:	6a 07                	push   0x7
+   1400182b3:	41 58                	pop    r8
+   1400182b5:	e8 c6 82 0d 00       	call   0x1400f0580
+   1400182ba:	48 8b 8b 50 0c 00 00 	mov    rcx,QWORD PTR [rbx+0xc50]
+   1400182c1:	48 89 c8             	mov    rax,rcx
+   1400182c4:	48 f7 d8             	neg    rax
+   1400182c7:	0f 80 30 07 00 00    	jo     0x1400189fd
+   1400182cd:	48 b8 01 00 00 00 00 	movabs rax,0x8000000000000001
+   1400182d4:	00 00 80 
+   1400182d7:	48 39 c1             	cmp    rcx,rax
+   1400182da:	0f 85 11 07 00 00    	jne    0x1400189f1
+   1400182e0:	48 8b 83 58 0c 00 00 	mov    rax,QWORD PTR [rbx+0xc58]
+   1400182e7:	f3 0f 6f 83 60 0c 00 	movdqu xmm0,XMMWORD PTR [rbx+0xc60]
+   1400182ee:	00 
+   1400182ef:	66 0f 7f 83 80 12 00 	movdqa XMMWORD PTR [rbx+0x1280],xmm0
+   1400182f6:	00 
+   1400182f7:	48 89 c1             	mov    rcx,rax
+   1400182fa:	48 f7 d9             	neg    rcx
+   1400182fd:	0f 80 fa 06 00 00    	jo     0x1400189fd
+   140018303:	48 8d 93 80 12 00 00 	lea    rdx,[rbx+0x1280]
+   14001830a:	66 0f 6f 02          	movdqa xmm0,XMMWORD PTR [rdx]
+   14001830e:	4c 8d 83 60 07 00 00 	lea    r8,[rbx+0x760]
+   140018315:	f3 41 0f 7f 40 08    	movdqu XMMWORD PTR [r8+0x8],xmm0
+   14001831b:	49 89 00             	mov    QWORD PTR [r8],rax
+   14001831e:	48 8d 05 2a aa 16 00 	lea    rax,[rip+0x16aa2a]        # 0x140182d4f
+   140018325:	48 89 83 50 0c 00 00 	mov    QWORD PTR [rbx+0xc50],rax
+   14001832c:	6a 20                	push   0x20
+   14001832e:	58                   	pop    rax
+   14001832f:	48 89 83 58 0c 00 00 	mov    QWORD PTR [rbx+0xc58],rax
+   140018336:	48 8d 0d 32 aa 16 00 	lea    rcx,[rip+0x16aa32]        # 0x140182d6f
+   14001833d:	48 89 8b 60 0c 00 00 	mov    QWORD PTR [rbx+0xc60],rcx
+   140018344:	48 89 83 68 0c 00 00 	mov    QWORD PTR [rbx+0xc68],rax
+   14001834b:	48 8d 0d bd a9 16 00 	lea    rcx,[rip+0x16a9bd]        # 0x140182d0f
+   140018352:	48 89 8b 70 0c 00 00 	mov    QWORD PTR [rbx+0xc70],rcx
+   140018359:	48 89 83 78 0c 00 00 	mov    QWORD PTR [rbx+0xc78],rax
+   140018360:	48 8d 0d 28 aa 16 00 	lea    rcx,[rip+0x16aa28]        # 0x140182d8f
+   140018367:	48 89 8b 80 0c 00 00 	mov    QWORD PTR [rbx+0xc80],rcx
+   14001836e:	48 89 83 88 0c 00 00 	mov    QWORD PTR [rbx+0xc88],rax
+   140018375:	48 8d 0d 33 aa 16 00 	lea    rcx,[rip+0x16aa33]        # 0x140182daf
+   14001837c:	48 89 8b 90 0c 00 00 	mov    QWORD PTR [rbx+0xc90],rcx
+   140018383:	48 89 83 98 0c 00 00 	mov    QWORD PTR [rbx+0xc98],rax
+   14001838a:	48 8d 0d 3e aa 16 00 	lea    rcx,[rip+0x16aa3e]        # 0x140182dcf
+   140018391:	48 89 8b a0 0c 00 00 	mov    QWORD PTR [rbx+0xca0],rcx
+   140018398:	48 89 83 a8 0c 00 00 	mov    QWORD PTR [rbx+0xca8],rax
+   14001839f:	48 8d 0d 49 aa 16 00 	lea    rcx,[rip+0x16aa49]        # 0x140182def
+   1400183a6:	48 89 8b b0 0c 00 00 	mov    QWORD PTR [rbx+0xcb0],rcx
+   1400183ad:	48 89 83 b8 0c 00 00 	mov    QWORD PTR [rbx+0xcb8],rax
+   1400183b4:	48 8d 0d 54 aa 16 00 	lea    rcx,[rip+0x16aa54]        # 0x140182e0f
+   1400183bb:	48 89 8b c0 0c 00 00 	mov    QWORD PTR [rbx+0xcc0],rcx
+   1400183c2:	48 89 83 c8 0c 00 00 	mov    QWORD PTR [rbx+0xcc8],rax
+   1400183c9:	48 8d 0d 5f aa 16 00 	lea    rcx,[rip+0x16aa5f]        # 0x140182e2f
+   1400183d0:	48 89 8b d0 0c 00 00 	mov    QWORD PTR [rbx+0xcd0],rcx
+   1400183d7:	48 89 83 d8 0c 00 00 	mov    QWORD PTR [rbx+0xcd8],rax
+   1400183de:	48 8d 0d 6a aa 16 00 	lea    rcx,[rip+0x16aa6a]        # 0x140182e4f
+   1400183e5:	48 89 8b e0 0c 00 00 	mov    QWORD PTR [rbx+0xce0],rcx
+   1400183ec:	48 89 83 e8 0c 00 00 	mov    QWORD PTR [rbx+0xce8],rax
+   1400183f3:	48 8d 0d 35 a9 16 00 	lea    rcx,[rip+0x16a935]        # 0x140182d2f
+   1400183fa:	48 89 8b f0 0c 00 00 	mov    QWORD PTR [rbx+0xcf0],rcx
+   140018401:	48 89 83 f8 0c 00 00 	mov    QWORD PTR [rbx+0xcf8],rax
+   140018408:	48 8d 0d 60 aa 16 00 	lea    rcx,[rip+0x16aa60]        # 0x140182e6f
+   14001840f:	48 89 8b 00 0d 00 00 	mov    QWORD PTR [rbx+0xd00],rcx
+   140018416:	48 89 83 08 0d 00 00 	mov    QWORD PTR [rbx+0xd08],rax
+   14001841d:	48 8d 0d 6b aa 16 00 	lea    rcx,[rip+0x16aa6b]        # 0x140182e8f
+   140018424:	48 89 8b 10 0d 00 00 	mov    QWORD PTR [rbx+0xd10],rcx
+   14001842b:	48 89 83 18 0d 00 00 	mov    QWORD PTR [rbx+0xd18],rax
+   140018432:	48 8d 0d 76 aa 16 00 	lea    rcx,[rip+0x16aa76]        # 0x140182eaf
+   140018439:	48 89 8b 20 0d 00 00 	mov    QWORD PTR [rbx+0xd20],rcx
+   140018440:	48 89 83 28 0d 00 00 	mov    QWORD PTR [rbx+0xd28],rax
+   140018447:	4c 89 83 50 03 00 00 	mov    QWORD PTR [rbx+0x350],r8

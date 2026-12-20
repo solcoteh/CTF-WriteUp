@@ -1,0 +1,13 @@
+Key scan command:
+  gcc -O3 -Wno-deprecated-declarations tools/scan_pck_key.c -lcrypto -o scan_pck_key
+  ./scan_pck_key unpacked.bin artifacts/game.pck
+
+Observed output:
+  hits=1
+  HIT offset=0x3ad6d50 len=88
+  key=ecbb01ac54f2cdf7eb22c2c9545c3c8a061b5ac049a8d8e1634293f84431d7fd
+  first_plain=580000007265733a2f2f2e676f646f74
+
+The first plaintext bytes are:
+  58 00 00 00 = 88 (first path length)
+  72 65 73 3a 2f 2f = "res://"

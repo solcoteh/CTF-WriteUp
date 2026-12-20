@@ -1,0 +1,21 @@
+# Decompressed constant map embedded in pyiboot02_builtins
+# Each value is compiled as an eval-mode code object.
+
+{
+    "hh": compile("k - 1299438726123", "", "eval"),
+    "jj": compile("0x15a2bff5 << 32", "", "eval"),
+    "vv": compile("__import__('math').sqrt", "", "eval"),
+    "ff": compile(
+        "iter([l + 21938543607537, "
+        "777142040687048661846 // n, "
+        "0x85909993 | jj, "
+        "211028864817193 << hh, "
+        "int(vv(153020020278169939495309921))])",
+        "", "eval"
+    ),
+    "gg": compile("next(ff)", "", "eval"),
+    "tt": compile(
+        "(((t + 8236) // gg) * gg + ((t + 8236) % gg))",
+        "", "eval"
+    ),
+}

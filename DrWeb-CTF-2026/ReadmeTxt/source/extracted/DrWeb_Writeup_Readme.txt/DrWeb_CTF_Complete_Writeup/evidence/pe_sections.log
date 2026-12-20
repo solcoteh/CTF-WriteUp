@@ -1,0 +1,15 @@
+
+/mnt/data/drweb_staging/artifacts/encrypted/Crypt.exe:     file format pei-i386
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         0002512c  00401000  00401000  00000400  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .rdata        0000cfd6  00427000  00427000  00025600  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .data         00001000  00434000  00434000  00032600  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  3 .rsrc         000001e0  00436000  00436000  00033600  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .reloc        00001b90  00437000  00437000  00033800  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA

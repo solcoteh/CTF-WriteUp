@@ -1,0 +1,89 @@
+.label decode_flag=$4479 {
+  .label loop=$447d
+  .label loop_reset_y=$447b
+}
+.label handle_password_input=$4322 {
+  .label check_write_pwd=$432f
+  .label check_letter=$4373
+  .label loop=$43a8
+  .label do_write_pwd=$433d
+  .label write_char=$437b
+  .label do_erase_password=$43ab
+  .label skip_decode_pwd=$43ae
+  .label check_char=$4361
+  .label skip_write_pwd=$43ae
+}
+.label invert_rows=$42d2
+.label nibble_to_char=$411d {
+  .label to_letter=$4126
+}
+.label music_irq=$43b1 {
+}
+.label index_to_x=$22fb
+.label current_byte=$42bd
+.label music_play=$1003
+.label scancode_to_petscii=$4065
+.label need_value=$22a9
+.label music_init=$1000
+.label put_char=$44eb {
+}
+.label input_template=$22ec
+.label ortable=$431a
+.label current_idx=$42bc
+.label descramble_password=$41b8 {
+  .label decode_next=$41db
+  .label end_decode=$4207
+}
+.label password_data=$2310
+.label byte_index=$42c0
+.label you_got=$2298
+.label encoded_flag=$22cd
+.label i_need=$22a1
+.label flag_length=$22cc
+.label password_string=$2305
+.label pwd_idx=$43b0
+.label char_to_hex_nibble=$4113 {
+  .label from_letter=$411a
+}
+.label byte_index_table=$42c2
+.label password_data_need=$2315
+.label leave_interrupt=$43e0
+.label wrong_password=$43e6 {
+}
+.label bit_index=$42be
+.label erase_password=$4438 {
+}
+.label check_password=$446b {
+  .label loop=$446d
+}
+.label temp_data=$231a
+.label was_write_pwd=$43af
+.label input_prompt=$22e2
+.label invert_table=$42da
+.label type_text=$44cb {
+}
+.label start=$4000
+.label scramble_password=$414b {
+  .label next_round=$416e
+  .label end_rounds=$4199
+}
+.label invert_bytestring_fast=$4226 {
+  .label handle_three=$428b
+  .label handle_two=$4262
+}
+.label columntab=$40a5
+.label main_loop=$405f
+.label temp_bit_index=$42c1
+.label congrats=$22b4
+.label wrong=$2291
+.label mul40=$231e
+.label bit_count=$42bf
+.label get_key=$40ad {
+  .label nokey2=$40c1
+  .label again=$40d7
+  .label nokey=$40e9
+}
+.label string_to_password=$40f0 {
+}
+.label password_to_string=$4129 {
+}

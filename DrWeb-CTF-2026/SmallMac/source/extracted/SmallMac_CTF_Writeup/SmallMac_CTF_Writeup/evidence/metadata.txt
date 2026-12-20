@@ -1,0 +1,70 @@
+# file(1)
+extracted/CTF.app/Contents/MacOS/CTF: Mach-O 64-bit x86_64 executable, flags:<NOUNDEFS|DYLDLINK|TWOLEVEL|PIE>
+
+# Info.plist selected values
+CFBundleExecutable = CTF
+CFBundleIdentifier = drweb.CTF
+CFBundleName = CTF
+CFBundleShortVersionString = 1.0
+CFBundleVersion = 1
+LSMinimumSystemVersion = 14.5
+DTPlatformName = macosx
+DTPlatformVersion = 14.5
+DTXcode = 1540
+
+# Mach-O sections (llvm-objdump --macho --section-headers)
+
+Sections:
+Idx Name             Size     VMA              Type
+  0 __text           0000889f 0000000100001bb0 TEXT
+  1 __stubs          000002fa 000000010000a44f TEXT
+  2 __cstring        000002d2 000000010000a750 DATA
+  3 __objc_methname  00000118 000000010000aa22 DATA
+  4 __const          000002a4 000000010000ab40 DATA
+  5 __constg_swiftt  00000120 000000010000ade4 DATA
+  6 __swift5_typeref 00001a6c 000000010000af04 DATA
+  7 __swift5_reflstr 000000ce 000000010000c970 DATA
+  8 __swift5_fieldmd 0000011c 000000010000ca40 DATA
+  9 __swift5_types   00000014 000000010000cb5c DATA
+ 10 __swift5_assocty 00000048 000000010000cb70 DATA
+ 11 __swift5_capture 00000110 000000010000cbb8 DATA
+ 12 __swift5_proto   0000000c 000000010000ccc8 DATA
+ 13 __swift5_entry   00000008 000000010000ccd4 DATA
+ 14 __unwind_info    00000230 000000010000ccdc DATA
+ 15 __eh_frame       000000e8 000000010000cf10 DATA
+ 16 __got            000006e0 000000010000d000 DATA
+ 17 __const          000004e8 000000010000d6e0 DATA
+ 18 __objc_classlist 00000010 000000010000dbc8 DATA
+ 19 __objc_imageinfo 00000008 000000010000dbd8 DATA
+ 20 __objc_classrefs 00000020 000000010000dbe0 DATA
+ 21 __objc_const     000000f0 000000010000e000 DATA
+ 22 __objc_selrefs   00000060 000000010000e0f0 DATA
+ 23 __objc_data      000000d0 000000010000e150 DATA
+ 24 __data           00000318 000000010000e220 DATA
+ 25 __common         00000008 000000010000e538 BSS
+ 26 __bss            000001b0 000000010000e540 BSS
+
+# CryptoKit-related undefined symbols (llvm-objdump --macho --syms)
+0000000000000000         *UND* _$s9CryptoKit03ChaC4PolyO4open_5using10Foundation4DataVAC9SealedBoxV_AA12SymmetricKeyVtKFZ
+0000000000000000         *UND* _$s9CryptoKit03ChaC4PolyO5NonceV4dataAEx_tKc10Foundation12DataProtocolRzlufC
+0000000000000000         *UND* _$s9CryptoKit03ChaC4PolyO5NonceVMa
+0000000000000000         *UND* _$s9CryptoKit03ChaC4PolyO9SealedBoxV5nonce10ciphertext3tagAeC5NonceV_xq_tKc10Foundation12DataProtocolRzAkLR_r0_lufC
+0000000000000000         *UND* _$s9CryptoKit0aB5ErrorO22incorrectParameterSizeyA2CmFWC
+0000000000000000         *UND* _$s9CryptoKit0aB5ErrorOMa
+0000000000000000         *UND* _$s9CryptoKit0aB5ErrorOs0C0AAMc
+0000000000000000         *UND* _$s9CryptoKit12HashFunctionP6update13bufferPointerySW_tFTj
+0000000000000000         *UND* _$s9CryptoKit12HashFunctionP8finalize6DigestQzyFTj
+0000000000000000         *UND* _$s9CryptoKit12HashFunctionPxycfCTj
+0000000000000000         *UND* _$s9CryptoKit12SHA256DigestV10Foundation15ContiguousBytesAAMc
+0000000000000000         *UND* _$s9CryptoKit12SHA256DigestVMa
+0000000000000000         *UND* _$s9CryptoKit12SymmetricKeyV4dataACx_tc10Foundation15ContiguousBytesRzlufC
+0000000000000000         *UND* _$s9CryptoKit12SymmetricKeyVMa
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO4open_5using10Foundation4DataVAE9SealedBoxV_AA12SymmetricKeyVtKFZ
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO5NonceV4dataAGx_tKc10Foundation12DataProtocolRzlufC
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO5NonceVMa
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO9SealedBoxV5nonce10ciphertext3tagAgE5NonceV_xq_tKc10Foundation12DataProtocolRzAmNR_r0_lufC
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO9SealedBoxV8combined10Foundation4DataVSgvg
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO9SealedBoxV8combinedAG10Foundation4DataV_tcfC
+0000000000000000         *UND* _$s9CryptoKit3AESO3GCMO9SealedBoxVMa
+0000000000000000         *UND* _$s9CryptoKit6SHA256VAA12HashFunctionAAMc
+0000000000000000         *UND* _$s9CryptoKit6SHA256VMa

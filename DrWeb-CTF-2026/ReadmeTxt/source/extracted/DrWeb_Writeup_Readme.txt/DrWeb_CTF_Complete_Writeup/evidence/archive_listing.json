@@ -1,0 +1,58 @@
+[
+  {
+    "name": "encrypted/Crypt.exe",
+    "header_offset": 20,
+    "header_size": 78,
+    "data_offset": 98,
+    "packed_size": 99840,
+    "unpacked_size": 218112,
+    "crc32": "18c70d02",
+    "flags": "0x9484",
+    "method": "0x33",
+    "salt": "e01e355d3709d4c8",
+    "mtime": "2024-10-07 16:41:53.638710800",
+    "is_dir": false
+  },
+  {
+    "name": "encrypted/pQo1eyYCrZfv0ndQhPPDSBqLStF39GKaO2RzHPVa-QWkW0==.encrypted",
+    "header_offset": 99938,
+    "header_size": 118,
+    "data_offset": 100056,
+    "packed_size": 721104,
+    "unpacked_size": 719270,
+    "crc32": "0502bd36",
+    "flags": "0x9484",
+    "method": "0x33",
+    "salt": "e01e355d3709d4c8",
+    "mtime": "2024-10-10 10:10:10",
+    "is_dir": false
+  },
+  {
+    "name": "readme.txt",
+    "header_offset": 821160,
+    "header_size": 69,
+    "data_offset": 821229,
+    "packed_size": 80,
+    "unpacked_size": 69,
+    "crc32": "a74adc1f",
+    "flags": "0x9484",
+    "method": "0x33",
+    "salt": "e01e355d3709d4c8",
+    "mtime": "2024-10-24 12:07:12.648170100",
+    "is_dir": false
+  },
+  {
+    "name": "encrypted/",
+    "header_offset": 821309,
+    "header_size": 60,
+    "data_offset": 821369,
+    "packed_size": 0,
+    "unpacked_size": 0,
+    "crc32": "00000000",
+    "flags": "0x90e0",
+    "method": "0x30",
+    "salt": null,
+    "mtime": "2024-10-07 16:57:57.315098600",
+    "is_dir": true
+  }
+]

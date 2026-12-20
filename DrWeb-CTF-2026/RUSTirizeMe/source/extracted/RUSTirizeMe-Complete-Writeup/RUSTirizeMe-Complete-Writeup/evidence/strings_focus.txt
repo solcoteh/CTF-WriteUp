@@ -1,0 +1,26 @@
+Focused strings (offsets refer to the original sample file):
+Note: adjacent Rust string literals may be packed without NUL separators.
+
+FileOffset=0x181308  VA=0x140182D08  APPDATA prefix: APPDATA
+FileOffset=0x181508  VA=0x140182F08  Rust source path: Telegram module: src\apps\telegram.rs
+FileOffset=0x181580  VA=0x140182F80  JSON/field literal: usertag
+FileOffset=0x1815A0  VA=0x140182FA0  JSON/field literal: settings
+FileOffset=0x1815C0  VA=0x140182FC0  JSON/field literal: key_data
+FileOffset=0x1815E0  VA=0x140182FE0  JSON/field literal: ctf_data
+FileOffset=0x181600  VA=0x140183000  JSON/field literal: clock_data
+FileOffset=0x181628  VA=0x140183028  Embedded literal: DW:
+FileOffset=0x181788  VA=0x140183188  Rust source path: funcs module: src\utils\funcs.rs
+FileOffset=0x1818D8  VA=0x1401832D8  IP geolocation URL: http://ip-api.com/json/?fields=country,countryCode,query
+FileOffset=0x1819B0  VA=0x1401833B0  Loopback/default IP literal: 127.0.0.1
+FileOffset=0x1819C0  VA=0x1401833C0  Registry path: SOFTWARE\Microsoft\Cryptography
+FileOffset=0x1819F8  VA=0x1401833F8  Registry value name: MachineGuid
+FileOffset=0x181A20  VA=0x140183420  ZIP extension: .zip
+FileOffset=0x181A48  VA=0x140183448  Host ID field: hwid
+FileOffset=0x181A68  VA=0x140183468  Host metadata field: hostname
+FileOffset=0x181A79  VA=0x140183479  Country metadata field: country_code
+FileOffset=0x181A85  VA=0x140183485  Encryption-key field literal: enc_key
+FileOffset=0x181AD0  VA=0x1401834D0  MIME type: application/zip
+FileOffset=0x181ADF  VA=0x1401834DF  Multipart/form field literal: originalname
+FileOffset=0x181AEB  VA=0x1401834EB  Loopback HTTP endpoint: http://localhost:777/badguysserver
+FileOffset=0x181B0D  VA=0x14018350D  Custom header/field literal: X-STEAL
+FileOffset=0x181BB8  VA=0x1401835B8  Base64 constant: RHJXZWJDVEYyMDI0a2tra2trZWVlZWVlZXl5eXl5eQ==

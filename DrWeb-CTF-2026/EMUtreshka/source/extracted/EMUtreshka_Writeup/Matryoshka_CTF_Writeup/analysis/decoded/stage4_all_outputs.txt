@@ -1,0 +1,22 @@
+Selectors and recovered messages for input value 91738264:
+
+0x1337 (4919), shifts 0..3:
+Boo! Scared? Don't be afraid!!!
+
+0xDEAD (57005), shifts 4..7:
+I'm a friend, I won't hurt you!
+
+0xBEEF (48879), shifts 8..11:
+Come, come to me sit next to me
+
+0xFACE (64206), shifts 12..15:
+Look into my eyes you see me???
+
+0xFEED (65261), shifts 16..19:
+DrWeb{L00k_47_5p4Rc_1n_My_EyE5}
+
+0xBABE (47806), shifts 20..23:
+I see you too let's look at ...
+
+0xC0FF (49407), shifts 24..27:
+Each other til eyes get tired!!

@@ -1,0 +1,6 @@
+[+] PE32/.NET metadata version: v4.0.30319
+[+] SHA-256: ff595e370f44e5ec832a5e5348a37a6c7f60061b4a270c2c4199c9af213ad037
+[+] module static field values recovered: 9837
+[+] compressed bytes: 1120 -> Deflate raw bytes: 2298
+[+] Random.Next calls: 138 -> pairs: 69
+[+] FLAG: DrWeb{1_h34Rd_y0u_kN0w_d07net_bUT_wH47_4b0u7_51735_1n_D07ru_s36mEn7?}

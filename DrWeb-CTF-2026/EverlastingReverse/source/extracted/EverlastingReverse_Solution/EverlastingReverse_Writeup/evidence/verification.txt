@@ -1,0 +1,27 @@
+Verification results
+====================
+RAR extraction:
+  game.exe: 17,794,560 bytes
+  game.pck: 848,256 bytes
+
+NRV2E decompression:
+  input source offset: 0x21d
+  bytes consumed: 17,781,240
+  output size: 65,082,737
+  output SHA256: 3dc9f4baaef7f8b48000ca971ca629d553629015b0691d1038690a3e9a34650a
+
+PCK directory:
+  stored MD5: 45dc9a53fd08926f64b10e3d244b3948
+  computed MD5: 45dc9a53fd08926f64b10e3d244b3948
+  88/88 files extracted and individual MD5 checks passed
+
+Final ChaCha20 parameters:
+  key (ASCII): base_cool_spider_thinking_screen
+  key length: 32 bytes
+  nonce (ASCII): Black_spider
+  nonce length: 12 bytes
+  counter: 1
+  rounds: 20
+
+Flag:
+  DrWeb2024{Pr4153_7h3_50uRc3_c0D3}

@@ -1,0 +1,5096 @@
+// Function: _DT_INIT @ 0x3000
+void _DT_INIT(void)
+{
+  if (dat_15ff0)
+    __gmon_start__();
+}
+
+// Function: sub_3020 @ 0x3020
+void sub_3020(void)
+{
+  (*dat_15db0)(); // jump-as-call
+}
+
+// Function: __cxa_finalize @ 0x3450
+void __cxa_finalize(void)
+{
+  __cxa_finalize(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::~basic_string @ 0x3460
+void std::__cxx11::basic_string::~basic_string(void)
+{
+  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEED1Ev(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::operator= @ 0x3470
+void std::__cxx11::basic_string::operator=(void)
+{
+  (*dat_15db8)(); // jump-as-call
+}
+
+// Function: std::chrono::_V2::system_clock::now @ 0x3480
+unsigned long std::chrono::_V2::system_clock::now(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15dc0)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::append @ 0x3490
+void std::__cxx11::basic_string::append(void)
+{
+  (*dat_15dc8)(); // jump-as-call
+}
+
+// Function: std::getline @ 0x34a0
+unsigned long std::getline(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15dd0)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::ostream::operator<< @ 0x34b0
+unsigned long std::ostream::operator<<(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15dd8)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::basic_ifstream::~basic_ifstream @ 0x34c0
+void std::basic_ifstream::~basic_ifstream(void)
+{
+  (*dat_15de0)(); // jump-as-call
+}
+
+// Function: std::__throw_bad_alloc @ 0x34d0
+void std::__throw_bad_alloc(void)
+{
+  (*dat_15de8)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::get_allocator @ 0x34e0
+void std::__cxx11::basic_string::get_allocator(void)
+{
+  (*dat_15df0)(); // jump-as-call
+}
+
+// Function: ctime @ 0x34f0
+char * ctime(void *a0)
+{
+  char *v1; // rax
+  
+  v1 = (char *)(*dat_15df8)(); // jump-as-call
+  return v1;
+}
+
+// Function: __cxa_begin_catch @ 0x3500
+void __cxa_begin_catch(void)
+{
+  (*dat_15e00)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::c_str @ 0x3510
+unsigned long std::__cxx11::basic_string::c_str(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15e08)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::basic_string @ 0x3520
+void std::__cxx11::basic_string::basic_string(void)
+{
+  (*dat_15e10)(); // jump-as-call
+}
+
+// Function: strlen @ 0x3530
+unsigned long strlen(char *a0)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15e18)(); // jump-as-call
+  return v1;
+}
+
+// Function: memcmp @ 0x3540
+int memcmp(void *a0,void *a1,unsigned long a2)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15e20)(); // jump-as-call
+  return v1;
+}
+
+// Function: __cxa_allocate_exception @ 0x3550
+unsigned long __cxa_allocate_exception(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15e28)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__throw_length_error @ 0x3560
+void std::__throw_length_error(void)
+{
+  (*dat_15e30)(); // jump-as-call
+}
+
+// Function: memset @ 0x3570
+void * memset(void *a0,int a1,unsigned long a2)
+{
+  void *v1; // rax
+  
+  v1 = (void *)(*dat_15e38)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::basic_string @ 0x3580
+void std::__cxx11::basic_string::basic_string(void)
+{
+  (*dat_15e40)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::operator+= @ 0x3590
+void std::__cxx11::basic_string::operator+=(void)
+{
+  (*dat_15e48)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::size @ 0x35a0
+unsigned long std::__cxx11::basic_string::size(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15e50)(); // jump-as-call
+  return v1;
+}
+
+// Function: isupper @ 0x35b0
+int isupper(int a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15e58)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::basic_ofstream::is_open @ 0x35c0
+char std::basic_ofstream::is_open(void)
+{
+  char v1; // al
+  
+  v1 = (*dat_15e60)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__throw_bad_array_new_length @ 0x35d0
+void std::__throw_bad_array_new_length(void)
+{
+  (*dat_15e68)(); // jump-as-call
+}
+
+// Function: memcpy @ 0x35e0
+void * memcpy(void *a0,void *a1,unsigned long a2)
+{
+  void *v1; // rax
+  
+  v1 = (void *)(*dat_15e70)(); // jump-as-call
+  return v1;
+}
+
+// Function: system @ 0x35f0
+int system(char *a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15e78)(); // jump-as-call
+  return v1;
+}
+
+// Function: __cxa_atexit @ 0x3600
+void __cxa_atexit(void)
+{
+  (*dat_15e80)(); // jump-as-call
+}
+
+// Function: std::operator<< @ 0x3610
+unsigned long std::operator<<(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15e88)(); // jump-as-call
+  return v1;
+}
+
+// Function: operator delete @ 0x3620
+void operator delete(void *a0)
+{
+  (*dat_15e90)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::operator+= @ 0x3630
+void std::__cxx11::basic_string::operator+=(void)
+{
+  (*dat_15e98)(); // jump-as-call
+}
+
+// Function: std::operator<< @ 0x3640
+unsigned long std::operator<<(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15ea0)(); // jump-as-call
+  return v1;
+}
+
+// Function: operator new @ 0x3650
+void * operator new(unsigned long a0)
+{
+  void *v1; // rax
+  
+  v1 = (void *)(*dat_15ea8)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::substr @ 0x3660
+void std::__cxx11::basic_string::substr(void)
+{
+  (*dat_15eb0)(); // jump-as-call
+}
+
+// Function: std::ostream::operator<< @ 0x3670
+void std::ostream::operator<<(void)
+{
+  (*dat_15eb8)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::operator[] @ 0x3680
+unsigned long std::__cxx11::basic_string::operator[](void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15ec0)(); // jump-as-call
+  return v1;
+}
+
+// Function: __stack_chk_fail @ 0x3690
+void __stack_chk_fail(void)
+{
+  (*dat_15ec8)(); // jump-as-call
+}
+
+// Function: std::operator<< @ 0x36a0
+unsigned long std::operator<<(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15ed0)(); // jump-as-call
+  return v1;
+}
+
+// Function: fflush @ 0x36b0
+int fflush(FILE *a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15ed8)(); // jump-as-call
+  return v1;
+}
+
+// Function: exit @ 0x36c0
+void exit(int a0)
+{
+  (*dat_15ee0)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::operator= @ 0x36d0
+void std::__cxx11::basic_string::operator=(void)
+{
+  (*dat_15ee8)(); // jump-as-call
+}
+
+// Function: std::basic_ios::operator bool @ 0x36e0
+char std::basic_ios::operator bool(void)
+{
+  char v1; // al
+  
+  v1 = (*dat_15ef0)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::operator+= @ 0x36f0
+void std::__cxx11::basic_string::operator+=(void)
+{
+  (*dat_15ef8)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::data @ 0x3700
+unsigned long std::__cxx11::basic_string::data(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15f00)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::compare @ 0x3710
+unsigned int std::__cxx11::basic_string::compare(void)
+{
+  unsigned int v1; // eax
+  
+  v1 = (*dat_15f08)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::operator= @ 0x3720
+void std::__cxx11::basic_string::operator=(void)
+{
+  (*dat_15f10)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::basic_string @ 0x3730
+void std::__cxx11::basic_string::basic_string(void)
+{
+  (*dat_15f18)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::basic_string @ 0x3740
+void std::__cxx11::basic_string::basic_string(void)
+{
+  (*dat_15f20)(); // jump-as-call
+}
+
+// Function: usleep @ 0x3750
+int usleep(unsigned int a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15f28)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::basic_ofstream::close @ 0x3760
+void std::basic_ofstream::close(void)
+{
+  (*dat_15f30)(); // jump-as-call
+}
+
+// Function: tolower @ 0x3770
+int tolower(int a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15f38)(); // jump-as-call
+  return v1;
+}
+
+// Function: __cxa_rethrow @ 0x3780
+void __cxa_rethrow(void)
+{
+  (*dat_15f40)(); // jump-as-call
+}
+
+// Function: std::basic_ofstream::~basic_ofstream @ 0x3790
+void std::basic_ofstream::~basic_ofstream(void)
+{
+  (*dat_15f48)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::length @ 0x37a0
+unsigned long std::__cxx11::basic_string::length(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15f50)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::reserve @ 0x37b0
+void std::__cxx11::basic_string::reserve(void)
+{
+  (*dat_15f58)(); // jump-as-call
+}
+
+// Function: std::basic_ifstream::basic_ifstream @ 0x37c0
+void std::basic_ifstream::basic_ifstream(void)
+{
+  (*dat_15f60)(); // jump-as-call
+}
+
+// Function: memmove @ 0x37d0
+void * memmove(void *a0,void *a1,unsigned long a2)
+{
+  void *v1; // rax
+  
+  v1 = (void *)(*dat_15f68)(); // jump-as-call
+  return v1;
+}
+
+// Function: __cxa_end_catch @ 0x37e0
+void __cxa_end_catch(void)
+{
+  (*dat_15f70)(); // jump-as-call
+}
+
+// Function: __cxa_throw @ 0x37f0
+void __cxa_throw(void)
+{
+  (*dat_15f78)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::basic_string @ 0x3800
+void std::__cxx11::basic_string::basic_string(void)
+{
+  (*dat_15f80)(); // jump-as-call
+}
+
+// Function: std::ostream::operator<< @ 0x3810
+unsigned long std::ostream::operator<<(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15f88)(); // jump-as-call
+  return v1;
+}
+
+// Function: _Unwind_Resume @ 0x3820
+void _Unwind_Resume(void)
+{
+  (*dat_15f90)(); // jump-as-call
+}
+
+// Function: toupper @ 0x3830
+int toupper(int a0)
+{
+  int v1; // eax
+  
+  v1 = (*dat_15f98)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::append @ 0x3840
+unsigned long std::__cxx11::basic_string::append(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15fa0)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::basic_ofstream::basic_ofstream @ 0x3850
+void std::basic_ofstream::basic_ofstream(void)
+{
+  (*dat_15fa8)(); // jump-as-call
+}
+
+// Function: std::__cxx11::basic_string::find @ 0x3860
+unsigned long std::__cxx11::basic_string::find(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15fb0)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::operator[] @ 0x3870
+unsigned long std::__cxx11::basic_string::operator[](void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15fb8)(); // jump-as-call
+  return v1;
+}
+
+// Function: std::__cxx11::basic_string::find @ 0x3880
+unsigned long std::__cxx11::basic_string::find(void)
+{
+  unsigned long v1; // rax
+  
+  v1 = (*dat_15fc0)(); // jump-as-call
+  return v1;
+}
+
+// Function: sub_3890 @ 0x3890
+__attribute__((noinline)) void sub_3890(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  char v1 [8]; // stack - 0x8
+  unsigned long v2; // rsi | stack + 0x0
+  
+  __libc_start_main(main,v2,((char *)__builtin_dwarf_cfa()),0,0,a2,v1);
+  while( true ) {
+  }
+}
+
+// Function: sub_38c0 @ 0x38c0
+void sub_38c0(void)
+{
+  return;
+}
+
+// Function: _FINI_0 @ 0x3930
+void _FINI_0(void)
+{
+  if (dat_163d0)
+    return;
+  if (dat_15fc8)
+    __cxa_finalize(dat_16008);
+  sub_38c0();
+  dat_163d0 = 1;
+}
+
+// Function: _INIT_0 @ 0x3970
+void _INIT_0(void)
+{
+  return;
+}
+
+// Function: sub_397a @ 0x397a
+unsigned long sub_397a(char a0) // return-dupe
+{
+  if (isupper(a0))
+    return 0;
+  return 1;
+}
+
+// Function: sub_39a8 @ 0x39a8
+unsigned long sub_39a8(char a0)
+{
+  unsigned long v1; // rax
+  
+  v1 = sub_397a(a0);
+  return CONCAT71((undefined7)(v1 >> 8),(int)v1 == 0);
+}
+
+// Function: sub_39cc @ 0x39cc
+unsigned long sub_39cc(char a0)
+{
+  unsigned long v1; // rax
+  
+  v1 = sub_397a(a0);
+  return CONCAT71((undefined7)(v1 >> 8),(int)v1 == 1);
+}
+
+// Function: sub_39f0 @ 0x39f0
+void * sub_39f0(void *a0,char a1)
+{
+  std::__cxx11::basic_string::basic_string(a0);
+  if (sub_39a8(a1)) // branch-flip
+    std::__cxx11::basic_string::operator+=(a0,"White ");
+  else {
+    std::__cxx11::basic_string::operator+=(a0,"Black ");
+  }
+  switch(toupper(a1)) {
+    case 0x42:
+      std::__cxx11::basic_string::operator+=(a0,"bishop");
+      break;
+    case 0x4e:
+      std::__cxx11::basic_string::operator+=(a0,"knight");
+      break;
+    case 0x50:
+      std::__cxx11::basic_string::operator+=(a0,"pawn");
+      break;
+    case 0x51:
+      std::__cxx11::basic_string::operator+=(a0,"queen");
+      break;
+    case 0x52:
+      std::__cxx11::basic_string::operator+=(a0,"rook");
+      break;
+    default:
+      std::__cxx11::basic_string::operator+=(a0,"unknow piece");
+    
+  }
+  return a0;
+}
+
+// Function: sub_3b42 @ 0x3b42
+void sub_3b42(char *a0)
+{
+  char v1; // stack - 0x49
+  long v2; // fs_offset
+  char *v3; // rax | stack - 0x48
+  char *v4; // rax | stack - 0x40
+  char *v5; // rax | stack - 0x38
+  long v6; // rax | stack - 0x30
+  
+  v6 = *(long *)(v2 + 0x28);
+  sub_913c(a0);
+  sub_934a((struct_5 *)&a0[0x40]);
+  sub_93b2(&a0[0x90]);
+  sub_93b2(&a0[0xa8]);
+  v3 = &v1;
+  std::__cxx11::basic_string::basic_string(&a0[0xc0],"pA3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe0],"pC3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x100],"qa8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x120],"qb8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x140],"qc8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x160],"qf8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x180],"qf8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x1a0],"qh8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x1c0],"qg8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x1e0],"pe3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x200],"rb7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x220],"rh7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x240],"ke8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x260],"qa7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x280],"qg4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x2a0],"ka1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x2c0],"nh5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x2e0],"nb5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x300],"ka2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[800],"qd7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x340],"nf5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x360],"nd5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x380],"na5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x3a0],"ba6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x3c0],"bb6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x3e0],"bd6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x400],"be6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x420],"bf6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x440],"bg6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x460],"qb1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x480],"qa2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x4a0],"qb2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x4c0],"ka1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x4e0],"kh1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x500],"ka8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x520],"kh8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x540],"kc7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x560],"kh4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x580],"kd6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x5a0],"rf7",&v1);
+  sub_9ad4(&v1);
+  v4 = &v1;
+  std::__cxx11::basic_string::basic_string(&a0[0x5c0],"ke4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x5e0],"pd5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x600],"kc7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x620],"ph6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x640],"pb5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x660],"kc5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x680],"ph3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x6a0],"ka8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x6c0],"kd5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x6e0],"ke7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x700],"ph6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x720],"pe2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x740],"pc5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x760],"ke2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x780],"pb5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x7a0],"kh6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x7c0],"pa6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x7e0],"kc2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x800],"pc3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x820],"kf5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x840],"pg6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x860],"ph3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x880],"kg1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x8a0],"ph6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x8c0],"pf1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x8e0],"kb1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x900],"ph6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x920],"ke4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x940],"pg6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x960],"ke7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x980],"kb8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x9a0],"kf1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x9c0],"pd8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0x9e0],"pg8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xa00],"kh6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xa20],"pc5",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xa40],"kg2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xa60],"kd4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xa80],"ph7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xaa0],"kc8",&v1);
+  sub_9ad4(&v1);
+  v5 = &v1;
+  std::__cxx11::basic_string::basic_string(&a0[0xac0],"pA2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xae0],"pC2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xb00],"qd7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xb20],"qa7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xb40],"qa7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xb60],"qa7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xb80],"qa7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xba0],"qa1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xbc0],"qg4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xbe0],"pe1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xc00],"rg1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xc20],"rb1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xc40],"ka1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xc60],"qb1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xc80],"qb2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xca0],"ka2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xcc0],"nc1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xce0],"nc2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xd00],"ka1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xd20],"qa2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xd40],"nc3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xd60],"nb3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xd80],"na3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xda0],"bd4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xdc0],"bd3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xde0],"bd2",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe00],"bd1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe20],"bc4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe40],"ba4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe60],"qa8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xe80],"qh8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xea0],"qh1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xec0],"kh1",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xee0],"ka8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xf00],"kh8",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xf20],"kc7",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xf40],"kh4",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xf60],"kd6",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[0xf80],"kc3",&v1);
+  std::__cxx11::basic_string::basic_string(&a0[4000],"rg7",&v1);
+  sub_9ad4(&v1);
+  *(unsigned int *)&a0[0x102c] = 0;
+  a0[0x1030] = 0;
+  a0[0x1001] = 0;
+  a0[0x1000] = 0;
+  a0[0x1002] = 0;
+  a0[0x1003] = 0;
+  a0[0x1004] = 0;
+  a0[0x1010] = 0;
+  memcpy(&a0[0xfc0],a0,0x40);
+  a0[0x1028] = 1;
+  a0[0x1029] = 1;
+  a0[0x102a] = 1;
+  a0[0x102b] = 1;
+  if (v6 != *(long *)(v2 + 0x28))
+    __stack_chk_fail(); // no-return
+}
+
+// Function: sub_4dea @ 0x4dea
+void sub_4dea(void *a0)
+{
+  long v1; // rbx
+  
+  sub_96ec(&((long *)a0)[0x12]);
+  sub_96ec(&((long *)a0)[0x15]);
+  sub_9716((long)a0 + 0x40);
+  if (a0 != (void *)0xfffffffffffff540) {
+    v1 = (long)a0 + 0xfc0;
+    while (v1 != (long)a0 + 0xac0) {
+      v1 -= 0x20;
+      std::__cxx11::basic_string::~basic_string(v1);
+    }
+  }
+  if (a0 != (void *)0xfffffffffffffa40) {
+    v1 = (long)a0 + 0xac0;
+    while (v1 != (long)a0 + 0x5c0) {
+      v1 -= 0x20;
+      std::__cxx11::basic_string::~basic_string(v1);
+    }
+  }
+  if (a0 != (void *)0xffffffffffffff40) {
+    v1 = (long)a0 + 0x5c0;
+    while (v1 != (long)a0 + 0xc0) {
+      v1 -= 0x20;
+      std::__cxx11::basic_string::~basic_string(v1);
+    }
+  }
+  sub_9692((struct_4 *)((long)a0 + 0xa8));
+  sub_9692((struct_4 *)((long)a0 + 0x90));
+  sub_9584((long)a0 + 0x40);
+}
+
+// Function: sub_4f22 @ 0x4f22
+void sub_4f22(long a0,void *a1)
+{
+  memcpy((void *)(a0 + 0xfc0),a1,0x40);
+}
+
+// Function: sub_4f58 @ 0x4f58
+void sub_4f58(void *a0,unsigned long a1,unsigned long a2,struct_14 *a3,struct_13 *a4,struct_15 *a5)
+{
+  char v1; // al | stack - 0x13
+  int v2; // eax
+  char v3; // al | stack - 0x14
+  char v4; // al | stack - 0x13
+  int v5; // ecx | esi | stack - 0x30
+  int v6; // eax | edx | stack - 0x2c
+  int v7; // ecx | stack - 0x28
+  int v8; // eax | stack - 0x24
+  char v9; // al | stack - 0x12
+  char v10; // al | stack - 0x11
+  
+  v9 = sub_58a0(a0,a1);
+  v3 = sub_58a0(a0,a2);
+  if (v3 != ' ') { // branch-flip
+    if (((int *)a0)[0x40b]) // branch-flip
+      sub_9772((void *)((long)a0 + 0xa8),&v3);
+    else {
+      sub_9772((void *)((long)a0 + 0x90),&v3);
+    }
+    ((char *)a0)[0x1001] = 1;
+    memset((void *)((long)a0 + 0x1004),0,0xc);
+  }
+  else if (a3->field_0x0 != '\x01') { // branch-flip
+    ((char *)a0)[0x1001] = 0;
+    memset((void *)((long)a0 + 0x1004),0,0xc);
+  }
+  else {
+    v1 = sub_586a(a0,a3->field_0x4,a3->field_0x8);
+    v4 = v1;
+    if (sub_397a(v1)) // branch-flip
+      sub_9772((void *)((long)a0 + 0xa8),&v4);
+    else {
+      sub_9772((void *)((long)a0 + 0x90),&v4);
+    }
+    ((char *)a0)[(int)a3->field_0x8 + (int)a3->field_0x4 * 8L + 0xfc0] = 0x20;
+    ((char *)a0)[0x1001] = 1;
+    memcpy((void *)((long)a0 + 0x1004),a3,0xc);
+  }
+  v7 = a1;
+  v8 = a1 >> 0x20;
+  ((char *)a0)[v8 + v7 * 8L + 0xfc0] = 0x20;
+  v5 = a2;
+  v6 = a2 >> 0x20;
+  if (a5->field_0x0 != '\x01') { // branch-flip
+    ((char *)a0)[v6 + v5 * 8L + 0xfc0] = v9;
+    memset((void *)((long)a0 + 0x1024),0,3);
+  }
+  else {
+    ((char *)a0)[v6 + v5 * 8L + 0xfc0] = a5->field_0x2;
+    memcpy((void *)((long)a0 + 0x1024),a5,3);
+  }
+  if (a4->field_0x0 != '\x01') // branch-flip
+    memset((void *)((long)a0 + 0x1010),0,0x14);
+  else {
+    v10 = sub_586a(a0,a4->field_0x4,a4->field_0x8);
+    ((char *)a0)[(int)a4->field_0x8 + (int)a4->field_0x4 * 8L + 0xfc0] = 0x20;
+    ((char *)a0)[a4->field_0x10 + a4->field_0xc * 8L + 0xfc0] = v10;
+    memcpy((void *)((long)a0 + 0x1010),a4,0x14);
+    ((char *)a0)[0x1002] = (&((char *)a0)[0x1028])[(int)sub_8bb6(a0)];
+    ((char *)a0)[0x1003] = (&((char *)a0)[0x102a])[(int)sub_8bb6(a0)];
+  }
+  v2 = v9;
+  if (toupper(v2) != 0x4b) { // branch-flip
+    v2 = v9;
+    if (toupper(v2) == 0x52) {
+      if (v8) { // branch-flip
+        if (v8 == 7)
+          (&((char *)a0)[0x1028])[(int)sub_8bb6(a0)] = '\0';
+      }
+      else {
+        (&((char *)a0)[0x102a])[(int)sub_8bb6(a0)] = '\0';
+      }
+    }
+  }
+  else {
+    (&((char *)a0)[0x1028])[(int)sub_8bb6(a0)] = '\0';
+    (&((char *)a0)[0x102a])[(int)sub_8bb6(a0)] = '\0';
+  }
+  sub_8b60(a0);
+  ((char *)a0)[0x1000] = 1;
+}
+
+// Function: sub_53c2 @ 0x53c2
+void sub_53c2(long a0)
+{
+  char v1; // al | stack - 0x79 | stack - 0x7a
+  int v2; // eax
+  char v3 [32]; // stack - 0x68
+  char v4 [40]; // stack - 0x48
+  int v5; // ecx | stack - 0x70
+  int v6; // ecx | esi | stack - 0x78
+  char v7; // al | stack - 0x7b
+  int v8; // eax | edx | stack - 0x74
+  int v9; // eax | stack - 0x6c
+  
+  sub_8ef2(v3,a0);
+  std::__cxx11::basic_string::basic_string(v4,v3);
+  sub_8c08(a0,v4,&v6,&v5,NULL);
+  std::__cxx11::basic_string::~basic_string(v4);
+  v1 = sub_586a(a0,v5,v9);
+  if (((char *)0x1024)[a0] != '\x01') // branch-flip
+    *(char *)(v8 + a0 + v6 * 8L + 0xfc0) = v1;
+  else {
+    *(char *)(v8 + a0 + v6 * 8L + 0xfc0) = ((char *)0x1025)[a0];
+  }
+  sub_8b60(a0);
+  if (((char *)0x1001)[a0]) { // branch-flip
+    if (*(int *)&((char *)0x102c)[a0]) { // branch-flip
+      v7 = *(char *)sub_983e(a0 + 0x90);
+      sub_98a4((struct_16 *)(a0 + 0x90));
+    }
+    else {
+      v7 = *(char *)sub_983e(a0 + 0xa8);
+      sub_98a4((struct_16 *)(a0 + 0xa8));
+    }
+    if (((char *)0x1004)[a0]) { // branch-flip
+      *(char *)(*(int *)&((char *)0x100c)[a0] + a0 + *(int *)&((char *)0x1008)[a0] * 8L + 0xfc0) = v7;
+      *(char *)(v9 + a0 + v5 * 8L + 0xfc0) = 0x20;
+    }
+    else {
+      *(char *)(v9 + a0 + v5 * 8L + 0xfc0) = v7;
+    }
+  }
+  else {
+    *(char *)(v9 + a0 + v5 * 8L + 0xfc0) = 0x20;
+  }
+  if (((char *)0x1010)[a0]) {
+    v1 = sub_586a(a0,*(unsigned int *)&((char *)0x101c)[a0],*(unsigned int *)&((char *)0x1020)[a0]);
+    *(char *)(*(int *)&((char *)0x1020)[a0] + a0 + *(int *)&((char *)0x101c)[a0] * 8L + 0xfc0) = 0x20;
+    *(char *)(*(int *)&((char *)0x1018)[a0] + a0 + *(int *)&((char *)0x1014)[a0] * 8L + 0xfc0) = v1;
+    v2 = sub_8bb6(a0);
+    ((char *)0x1028)[v2 + a0] = ((char *)0x1002)[a0];
+    v2 = sub_8bb6(a0);
+    ((char *)0x102a)[v2 + a0] = ((char *)0x1003)[a0];
+  }
+  *(char *)(a0 + 0x1000) = 0;
+  ((char *)0x1001)[a0] = '\0';
+  ((char *)0x1004)[a0] = '\0';
+  ((char *)0x1010)[a0] = '\0';
+  ((char *)0x1024)[a0] = '\0';
+  ((char *)0x1030)[a0] = '\0';
+  sub_8fc8(a0);
+  std::__cxx11::basic_string::~basic_string(v3);
+}
+
+// Function: sub_5812 @ 0x5812
+char sub_5812(void *a0)
+{
+  return ((char *)a0)[0x1000];
+}
+
+// Function: sub_582c @ 0x582c
+char sub_582c(char *a0,int a1,int a2) // return-dupe
+{
+  if (a1 == 2)
+    return a0[(long)&((char *)0x102a)[a2]];
+  return a0[(long)&((char *)0x1028)[a2]];
+}
+
+// Function: sub_586a @ 0x586a
+char sub_586a(long a0,int a1,int a2)
+{
+  return *(char *)(a2 + a0 + a1 * 8L + 0xfc0);
+}
+
+// Function: sub_58a0 @ 0x58a0
+char sub_58a0(char *a0,unsigned long a1)
+{
+  int v1; // ecx | stack - 0x18
+  int v2; // eax | stack - 0x14
+  
+  v1 = a1;
+  v2 = a1 >> 0x20;
+  return a0[v2 + v1 * 8L + 0xfc0];
+}
+
+// Function: sub_58d4 @ 0x58d4
+char sub_58d4(long a0,int a1,int a2,struct_11 *a3)
+{
+  char v1; // al | stack - 0x9
+  
+  if (a3) { // branch-flip
+    if ((a1 != a3->field_0x4) || (a2 != a3->field_0x8)) {
+      if ((a1 != a3->field_0xc) || (a2 != a3->field_0x10))
+        v1 = sub_586a(a0,a1,a2);
+      else {
+        v1 = a3->field_0x0;
+      }
+    }
+    else {
+      v1 = 0x20;
+    }
+  }
+  else {
+    v1 = sub_586a(a0,a1,a2);
+  }
+  return v1;
+}
+
+// Function: sub_596e @ 0x596e
+unsigned long sub_596e(long a0,int a1,int a2,int a3)
+{
+  char v1; // al | stack - 0xa5 | stack - 0xa6 | stack - 0xa7 | stack - 0xa8 | stack - 0xa9 | stack - 0xaa | stack - 0xab | stack - 0xac | stack - 0xad
+  int v2; // eax | stack - 0x60 | stack - 0x64 | stack - 0x68 | stack - 0x6c | stack - 0x70
+  int v3; // eax | stack - 0x5c
+  int v4 [18]; // stack - 0x1c | stack - 0x20 | stack - 0x24 | stack - 0x28 | stack - 0x2c | stack - 0x30 | stack - 0x34 | stack - 0x38 | stack - 0x3c | stack - 0x40 | stack - 0x44 | stack - 0x48 | stack - 0x4c | stack - 0x50 | stack - 0x54 | stack - 0x58
+  int v5; // eax | edx | stack - 0xa4 | stack - 0xc8
+  int v6; // eax | edx | stack - 0xa0 | stack - 0xc8
+  int v7; // eax | esi | stack - 0x9c | stack - 0xc4
+  int v8; // eax | esi | stack - 0x98 | stack - 0xc4
+  int v9; // eax | esi | stack - 0x94 | stack - 0xc4
+  int v10; // eax | edx | stack - 0x90 | stack - 0xc8
+  int v11; // eax | esi | stack - 0x8c | stack - 0xc4
+  int v12; // eax | edx | stack - 0x88 | stack - 0xc8
+  int v13; // eax | esi | stack - 0x84 | stack - 0xc4
+  int v14; // eax | edx | stack - 0x80 | stack - 0xc8
+  int v15; // eax | esi | stack - 0x7c | stack - 0xc4
+  int v16; // eax | edx | stack - 0x78 | stack - 0xc8
+  int v17; // eax | stack - 0x74
+  
+  v5 = a2;
+  do {
+    v5 += 1;
+    v6 = a2;
+    if (8 <= v5) goto label_5b3d;
+    v1 = sub_58d4(a0,a1,v5,NULL);
+  } while (v1 == ' ');
+  if (a3 == (int)sub_397a(v1)) {
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x52))
+      return 1;
+    if ((toupper(v1) == 0x4b) && (v5 == a2 + 1))
+      return 1;
+  }
+label_5b3d:
+  do {
+    v6 -= 1;
+    v7 = a1;
+    if (v6 <= -1) goto label_5c11;
+    v1 = sub_58d4(a0,a1,v6,NULL);
+  } while (v1 == ' ');
+  if (a3 == (int)sub_397a(v1)) {
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x52))
+      return 1;
+    if ((toupper(v1) == 0x4b) && (v6 == a2 + -1))
+      return 1;
+  }
+label_5c11:
+  do {
+    v7 += 1;
+    v8 = a1;
+    if (8 <= v7) goto label_5ce5;
+    v1 = sub_58d4(a0,v7,a2,NULL);
+  } while (v1 == ' ');
+  if (a3 == (int)sub_397a(v1)) {
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x52))
+      return 1;
+    if ((toupper(v1) == 0x4b) && (v7 == a1 + 1))
+      return 1;
+  }
+label_5ce5:
+  do {
+    v8 -= 1;
+    v9 = a1;
+    v10 = a2;
+    if (v8 <= -1) goto label_5e2e;
+    v1 = sub_58d4(a0,v8,a2,NULL);
+  } while (v1 == ' ');
+  if (a3 == (int)sub_397a(v1)) {
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x52))
+      return 1;
+    if ((toupper(v1) == 0x4b) && (v8 == a1 + -1))
+      return 1;
+  }
+label_5e2e:
+  do {
+    v10 += 1;
+    v9 += 1;
+    v11 = a1;
+    v12 = a2;
+    if ((8 <= v9) || (8 <= v10)) goto label_5f71;
+    v1 = sub_58d4(a0,v9,v10,NULL);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a3 == v2) {
+    if ((((toupper(v1) == 0x50) && (v9 == a1 + 1)) && (v10 == a2 + 1)) && (v2 == 1))
+      return 1;
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x42))
+      return 1;
+    if (((toupper(v1) == 0x4b) && (v9 == a1 + 1)) && (v10 == a2 + 1))
+      return 1;
+  }
+label_5f71:
+  do {
+    v12 -= 1;
+    v11 += 1;
+    v13 = a1;
+    v14 = a2;
+    if ((8 <= v11) || (v12 <= -1)) goto label_60a2;
+    v1 = sub_58d4(a0,v11,v12,NULL);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a3 == v2) {
+    if ((((toupper(v1) == 0x50) && (v11 == a1 + 1)) && (v12 == a2 + -1)) && (v2 == 1))
+      return 1;
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x42))
+      return 1;
+    if (((toupper(v1) == 0x4b) && (v11 == a1 + 1)) && (v12 == a2 + -1))
+      return 1;
+  }
+label_60a2:
+  do {
+    v14 += 1;
+    v13 -= 1;
+    v15 = a1;
+    v16 = a2;
+    if ((v13 <= -1) || (8 <= v14)) goto label_61d0;
+    v1 = sub_58d4(a0,v13,v14,NULL);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a3 == v2) {
+    if ((((toupper(v1) == 0x50) && (v13 == a1 + -1)) && (v14 == a2 + 1)) && (!v2))
+      return 1;
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x42))
+      return 1;
+    if (((toupper(v1) == 0x4b) && (v13 == a1 + -1)) && (v14 == a2 + 1))
+      return 1;
+  }
+label_61d0:
+  do {
+    v16 -= 1;
+    v15 -= 1;
+    if ((v15 <= -1) || (v16 <= -1)) goto label_61e3;
+    v1 = sub_58d4(a0,v15,v16,NULL);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a3 == v2) {
+    if ((((toupper(v1) == 0x50) && (v15 == a1 + -1)) && (v16 == a2 + -1)) && (!v2))
+      return 1;
+    if ((toupper(v1) == 0x51) || (toupper(v1) == 0x42))
+      return 1;
+    if (((toupper(v1) == 0x4b) && (v15 == a1 + -1)) && (v16 == a2 + -1))
+      return 1;
+  }
+label_61e3:
+  v4[0] = 1;
+  v4[1] = 0xfffffffe;
+  v4[2] = 2;
+  v4[3] = 0xffffffff;
+  v4[4] = 2;
+  v4[5] = 1;
+  v4[6] = 1;
+  v4[7] = 2;
+  v4[8] = 0xffffffff;
+  v4[9] = 0xfffffffe;
+  v4[10] = 0xfffffffe;
+  v4[0xb] = 0xffffffff;
+  v4[0xc] = 0xfffffffe;
+  v4[0xd] = 1;
+  v4[0xe] = 0xffffffff;
+  v4[0xf] = 2;
+  v17 = 0;
+  while( true ) {
+    if (8 <= v17)
+      return 0;
+    v2 = a1 + v4[v17 * 2L];
+    v3 = a2 + v4[v17 * 2L + 1];
+    if ((((0 <= v2) && (v2 <= 7)) && (0 <= v3)) && (v3 <= 7)) {
+      v1 = sub_58d4(a0,v2,v3,NULL);
+      if ((v1 != ' ') && (a3 == (int)sub_397a(v1))) {
+        if (toupper(v1) == 0x4e)
+          return 1;
+      }
+    }
+    v17 += 1;
+  }
+}
+
+// Function: sub_632e @ 0x632e
+unsigned long * sub_632e(unsigned long *a0,long a1,int a2,int a3,int a4,struct_11 *a5)
+{
+  char v1; // al | stack - 0xa5 | stack - 0xa6 | stack - 0xa7 | stack - 0xa8 | stack - 0xa9 | stack - 0xaa | stack - 0xab | stack - 0xac | stack - 0xad
+  int v2; // eax | stack - 0x60 | stack - 0x64 | stack - 0x68 | stack - 0x6c | stack - 0x70
+  int v3; // eax | stack - 0x5c
+  int v4 [18]; // stack - 0x1c | stack - 0x20 | stack - 0x24 | stack - 0x28 | stack - 0x2c | stack - 0x30 | stack - 0x34 | stack - 0x38 | stack - 0x3c | stack - 0x40 | stack - 0x44 | stack - 0x48 | stack - 0x4c | stack - 0x50 | stack - 0x54 | stack - 0x58
+  int v5; // eax | ecx | stack - 0xa4 | stack - 0xd0
+  int v6; // eax | ecx | stack - 0xa0 | stack - 0xd0
+  int v7; // eax | edx | stack - 0x9c | stack - 0xcc
+  int v8; // eax | edx | stack - 0x98 | stack - 0xcc
+  int v9; // eax | edx | stack - 0x94 | stack - 0xcc
+  int v10; // eax | ecx | stack - 0x90 | stack - 0xd0
+  int v11; // eax | edx | stack - 0x8c | stack - 0xcc
+  int v12; // eax | ecx | stack - 0x88 | stack - 0xd0
+  int v13; // eax | edx | stack - 0x84 | stack - 0xcc
+  int v14; // eax | ecx | stack - 0x80 | stack - 0xd0
+  int v15; // eax | edx | stack - 0x7c | stack - 0xcc
+  int v16; // eax | ecx | stack - 0x78 | stack - 0xd0
+  int v17; // eax | stack - 0x74
+  
+  *a0 = 0;
+  a0[0x12] = 0;
+  builtin_memset((void *)((unsigned long)&a0[1] & 0xfffffffffffffff8),0,(unsigned long)(((int)a0 - (int)(void *)((unsigned long)&a0[1] & 0xfffffffffffffff8)) + 0x98U >> 3) * 8);
+  v5 = a3;
+  do {
+    v5 += 1;
+    v6 = a3;
+    if (8 <= v5) goto label_6631;
+    v1 = sub_58d4(a1,a2,v5,a5);
+  } while (v1 == ' ');
+  if (a4 != (int)sub_397a(v1)) {
+    if ((toupper(v1) != 0x51) && (toupper(v1) != 0x52)) {
+      if ((toupper(v1) == 0x4b) && (v5 == a3 + 1))
+        sub_8a92(a1,a0,a2,v5,0,(char)toupper(v1));
+    }
+    else {
+      sub_8a92(a1,a0,a2,v5,0,(char)toupper(v1));
+    }
+  }
+label_6631:
+  do {
+    v6 -= 1;
+    v7 = a2;
+    if (v6 <= -1) goto label_6777;
+    v1 = sub_58d4(a1,a2,v6,a5);
+  } while (v1 == ' ');
+  if (a4 != (int)sub_397a(v1)) {
+    if ((toupper(v1) != 0x51) && (toupper(v1) != 0x52)) {
+      if ((toupper(v1) == 0x4b) && (v6 == a3 + -1))
+        sub_8a92(a1,a0,a2,v6,0,(char)toupper(v1));
+    }
+    else {
+      sub_8a92(a1,a0,a2,v6,0,(char)toupper(v1));
+    }
+  }
+label_6777:
+  do {
+    v7 += 1;
+    v8 = a2;
+    if (8 <= v7) goto label_68bd;
+    v1 = sub_58d4(a1,v7,a3,a5);
+  } while (v1 == ' ');
+  if (a4 != (int)sub_397a(v1)) {
+    if ((toupper(v1) != 0x51) && (toupper(v1) != 0x52)) {
+      if ((toupper(v1) == 0x4b) && (v7 == a2 + 1))
+        sub_8a92(a1,a0,v7,a3,1,(char)toupper(v1));
+    }
+    else {
+      sub_8a92(a1,a0,v7,a3,1,(char)toupper(v1));
+    }
+  }
+label_68bd:
+  do {
+    v8 -= 1;
+    v9 = a2;
+    v10 = a3;
+    if (v8 <= -1) goto label_6aae;
+    v1 = sub_58d4(a1,v8,a3,a5);
+  } while (v1 == ' ');
+  if (a4 != (int)sub_397a(v1)) {
+    if ((toupper(v1) != 0x51) && (toupper(v1) != 0x52)) {
+      if ((toupper(v1) == 0x4b) && (v8 == a2 + -1))
+        sub_8a92(a1,a0,v8,a3,1,(char)toupper(v1));
+    }
+    else {
+      sub_8a92(a1,a0,v8,a3,1,(char)toupper(v1));
+    }
+  }
+label_6aae:
+  do {
+    v10 += 1;
+    v9 += 1;
+    v11 = a2;
+    v12 = a3;
+    if ((8 <= v9) || (8 <= v10)) goto label_6c8c;
+    v1 = sub_58d4(a1,v9,v10,a5);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a4 != v2) {
+    if ((((toupper(v1) != 0x50) || (v9 != a2 + 1)) || (v10 != a3 + 1)) || (v2 != 1)) {
+      if ((toupper(v1) != 0x51) && (toupper(v1) != 0x42)) {
+        if (((toupper(v1) == 0x4b) && (v9 == a2 + 1)) && (v10 == a3 + 1))
+          sub_8a92(a1,a0,v9,v10,2,(char)toupper(v1));
+      }
+      else {
+        sub_8a92(a1,a0,v9,v10,2,(char)toupper(v1));
+      }
+    }
+    else {
+      sub_8a92(a1,a0,v9,v10,2,(char)toupper(v1));
+    }
+  }
+label_6c8c:
+  do {
+    v12 -= 1;
+    v11 += 1;
+    v13 = a2;
+    v14 = a3;
+    if ((8 <= v11) || (v12 <= -1)) goto label_6e4f;
+    v1 = sub_58d4(a1,v11,v12,a5);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a4 != v2) {
+    if ((((toupper(v1) != 0x50) || (v11 != a2 + 1)) || (v12 != a3 + -1)) || (v2 != 1)) {
+      if ((toupper(v1) != 0x51) && (toupper(v1) != 0x42)) {
+        if (((toupper(v1) == 0x4b) && (v11 == a2 + 1)) && (v12 == a3 + -1))
+          sub_8a92(a1,a0,v11,v12,2,(char)toupper(v1));
+      }
+      else {
+        sub_8a92(a1,a0,v11,v12,2,(char)toupper(v1));
+      }
+    }
+    else {
+      sub_8a92(a1,a0,v11,v12,2,(char)toupper(v1));
+    }
+  }
+label_6e4f:
+  do {
+    v14 += 1;
+    v13 -= 1;
+    v15 = a2;
+    v16 = a3;
+    if ((v13 <= -1) || (8 <= v14)) goto label_700f;
+    v1 = sub_58d4(a1,v13,v14,a5);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a4 != v2) {
+    if ((((toupper(v1) != 0x50) || (v13 != a2 + -1)) || (v14 != a3 + 1)) || (v2)) {
+      if ((toupper(v1) != 0x51) && (toupper(v1) != 0x42)) {
+        if (((toupper(v1) == 0x4b) && (v13 == a2 + -1)) && (v14 == a3 + 1))
+          sub_8a92(a1,a0,v13,v14,2,(char)toupper(v1));
+      }
+      else {
+        sub_8a92(a1,a0,v13,v14,2,(char)toupper(v1));
+      }
+    }
+    else {
+      sub_8a92(a1,a0,v13,v14,2,(char)toupper(v1));
+    }
+  }
+label_700f:
+  do {
+    v16 -= 1;
+    v15 -= 1;
+    if ((v15 <= -1) || (v16 <= -1)) goto label_7022;
+    v1 = sub_58d4(a1,v15,v16,a5);
+  } while (v1 == ' ');
+  v2 = sub_397a(v1);
+  if (a4 != v2) {
+    if ((((toupper(v1) != 0x50) || (v15 != a2 + -1)) || (v16 != a3 + -1)) || (v2)) {
+      if ((toupper(v1) != 0x51) && (toupper(v1) != 0x42)) {
+        if (((toupper(v1) == 0x4b) && (v15 == a2 + -1)) && (v16 == a3 + -1))
+          sub_8a92(a1,a0,v15,v16,2,(char)toupper(v1));
+      }
+      else {
+        sub_8a92(a1,a0,v15,v16,2,(char)toupper(v1));
+      }
+    }
+    else {
+      sub_8a92(a1,a0,v15,v16,2,(char)toupper(v1));
+    }
+  }
+label_7022:
+  v4[0] = 1;
+  v4[1] = 0xfffffffe;
+  v4[2] = 2;
+  v4[3] = 0xffffffff;
+  v4[4] = 2;
+  v4[5] = 1;
+  v4[6] = 1;
+  v4[7] = 2;
+  v4[8] = 0xffffffff;
+  v4[9] = 0xfffffffe;
+  v4[10] = 0xfffffffe;
+  v4[0xb] = 0xffffffff;
+  v4[0xc] = 0xfffffffe;
+  v4[0xd] = 1;
+  v4[0xe] = 0xffffffff;
+  v4[0xf] = 2;
+  v17 = 0;
+  while( true ) {
+    if (8 <= v17)
+      return a0;
+    v2 = a2 + v4[v17 * 2L];
+    v3 = a3 + v4[v17 * 2L + 1];
+    if ((((0 <= v2) && (v2 <= 7)) && (0 <= v3)) && (v3 <= 7)) {
+      v1 = sub_58d4(a1,v2,v3,a5);
+      if ((v1 != ' ') && (a4 != (int)sub_397a(v1))) {
+        if (toupper(v1) == 0x4e) {
+          sub_8a92(a1,a0,v2,v3,3,(char)toupper(v1));
+          return a0;
+        }
+      }
+    }
+    v17 += 1;
+  }
+}
+
+// Function: sub_71b2 @ 0x71b2
+char sub_71b2(long a0,int a1,int a2,int a3) // ternary x2
+{
+  bool v1; // zf
+  char v2; // al | stack - 0x95 | stack - 0x96 | stack - 0x97 | stack - 0x98 | stack - 0x99 | stack - 0x9a | stack - 0x9b | stack - 0x9c | stack - 0x9d
+  int v3; // eax | ecx | stack - 0x60
+  int v4; // eax | stack - 0x5c
+  int v5 [18]; // stack - 0x1c | stack - 0x20 | stack - 0x24 | stack - 0x28 | stack - 0x2c | stack - 0x30 | stack - 0x34 | stack - 0x38 | stack - 0x3c | stack - 0x40 | stack - 0x44 | stack - 0x48 | stack - 0x4c | stack - 0x50 | stack - 0x54 | stack - 0x58
+  char v6; // al | stack - 0x9e
+  int v7; // eax | edx | stack - 0x94 | stack - 0xb8
+  int v8; // eax | edx | stack - 0x90 | stack - 0xb8
+  int v9; // eax | ecx | esi | stack - 0x8c | stack - 0xb4
+  int v10; // eax | ecx | esi | stack - 0x88 | stack - 0xb4
+  int v11; // eax | ecx | esi | stack - 0x84 | stack - 0xb4
+  int v12; // eax | edx | stack - 0x80 | stack - 0xb8
+  int v13; // eax | ecx | esi | stack - 0x7c | stack - 0xb4
+  int v14; // eax | edx | stack - 0x78 | stack - 0xb8
+  int v15; // eax | ecx | esi | stack - 0x74 | stack - 0xb4
+  int v16; // eax | edx | stack - 0x70 | stack - 0xb8
+  int v17; // eax | ecx | esi | stack - 0x6c | stack - 0xb4
+  int v18; // eax | edx | stack - 0x68 | stack - 0xb8
+  int v19; // eax | stack - 0x64
+  
+  v6 = 0;
+  v7 = a2;
+  do {
+    v7 += 1;
+    v8 = a2;
+    if (8 <= v7) goto label_731e;
+    v2 = sub_586a(a0,a1,v7);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x52))))
+    v6 = 1;
+label_731e:
+  do {
+    v8 -= 1;
+    v9 = a1;
+    if (v8 <= -1) goto label_7418;
+    v2 = sub_586a(a0,a1,v8);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x52))))
+    v6 = 1;
+label_7418:
+  do {
+    v9 += 1;
+    v10 = a1;
+    if (8 <= v9) goto label_7505;
+    v2 = sub_586a(a0,v9,a2);
+  } while (v2 == ' ');
+  if (a3 != (int)sub_397a(v2)) {
+    v1 = (((toupper(v2) != 0x50) || (sub_397a(v2) != 1)) || (v9 != a1 + 1)) ? 0 : 1;
+    if (v1)
+      v6 = 1;
+    else if ((toupper(v2) == 0x51) || (toupper(v2) == 0x52))
+      v6 = 1;
+  }
+label_7505:
+  do {
+    v10 -= 1;
+    v11 = a1;
+    v12 = a2;
+    if (v10 <= -1) goto label_75a5;
+    v2 = sub_586a(a0,v10,a2);
+  } while (v2 == ' ');
+  if (a3 != (int)sub_397a(v2)) {
+    v1 = (((toupper(v2) != 0x50) || (sub_397a(v2))) || (v10 != a1 + -1)) ? 0 : 1;
+    if (v1)
+      v6 = 1;
+    else if ((toupper(v2) == 0x51) || (toupper(v2) == 0x52))
+      v6 = 1;
+  }
+label_75a5:
+  do {
+    v12 += 1;
+    v11 += 1;
+    v13 = a1;
+    v14 = a2;
+    if ((8 <= v11) || (8 <= v12)) goto label_764b;
+    v2 = sub_586a(a0,v11,v12);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x42))))
+    v6 = 1;
+label_764b:
+  do {
+    v14 -= 1;
+    v13 += 1;
+    v15 = a1;
+    v16 = a2;
+    if ((8 <= v13) || (v14 <= -1)) goto label_76f1;
+    v2 = sub_586a(a0,v13,v14);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x42))))
+    v6 = 1;
+label_76f1:
+  do {
+    v16 += 1;
+    v15 -= 1;
+    v17 = a1;
+    v18 = a2;
+    if ((v15 <= -1) || (8 <= v16)) goto label_7797;
+    v2 = sub_586a(a0,v15,v16);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x42))))
+    v6 = 1;
+label_7797:
+  do {
+    v18 -= 1;
+    v17 -= 1;
+    if ((v17 <= -1) || (v18 <= -1)) goto label_77aa;
+    v2 = sub_586a(a0,v17,v18);
+  } while (v2 == ' ');
+  if ((a3 != (int)sub_397a(v2)) && ((toupper(v2) == 0x51 || (toupper(v2) == 0x42))))
+    v6 = 1;
+label_77aa:
+  v5[0] = 1;
+  v5[1] = 0xfffffffe;
+  v5[2] = 2;
+  v5[3] = 0xffffffff;
+  v5[4] = 2;
+  v5[5] = 1;
+  v5[6] = 1;
+  v5[7] = 2;
+  v5[8] = 0xffffffff;
+  v5[9] = 0xfffffffe;
+  v5[10] = 0xfffffffe;
+  v5[0xb] = 0xffffffff;
+  v5[0xc] = 0xfffffffe;
+  v5[0xd] = 1;
+  v5[0xe] = 0xffffffff;
+  v5[0xf] = 2;
+  v19 = 0;
+  while( true ) {
+    if (8 <= v19)
+      return v6;
+    v3 = a1 + v5[v19 * 2L];
+    v4 = a2 + v5[v19 * 2L + 1];
+    if ((((0 <= v3) && (v3 <= 7)) && (0 <= v4)) && (v4 <= 7)) {
+      v2 = sub_586a(a0,v3,v4);
+      if ((v2 != ' ') && (a3 != (int)sub_397a(v2))) {
+        if (toupper(v2) == 0x4e)
+          return 1;
+      }
+    }
+    v19 += 1;
+  }
+}
+
+// Function: sub_78f6 @ 0x78f6
+char sub_78f6(long a0,unsigned int a1,unsigned int a2)
+{
+  char v1; // al | stack - 0x9
+  
+  v1 = 0;
+  if (sub_586a(a0,a1,a2) != ' ')
+    v1 = 1;
+  return v1;
+}
+
+// Function: sub_7938 @ 0x7938
+char sub_7938(long a0,unsigned long a1,unsigned long a2,int a3) // ite-dedupe
+{
+  int v1; // eax | edx
+  unsigned long *v2; // rax
+  int v3; // eax | edx
+  int v4; // eax | edx | stack - 0x50
+  int v5; // eax | edx | stack - 0x4c
+  int v6; // eax | ecx | edx | stack - 0x1c | stack - 0x20 | stack - 0x48
+  int v7; // eax | edx | stack - 0x24 | stack - 0x28 | stack - 0x44
+  char v8; // al | stack - 0x29
+  int v9; // stack - 0x28
+  int v10; // stack - 0x24
+  int v11; // ecx | stack - 0x20
+  int v12; // ecx | stack - 0x1c
+  int v13; // eax | stack - 0x18
+  int v14; // eax | stack - 0x14
+  int v15; // eax | stack - 0x10
+  int v16; // stack - 0xc
+  
+  v8 = 0;
+  v6 = a1;
+  v4 = a2;
+  v5 = a2 >> 0x20;
+  v7 = a1 >> 0x20;
+  switch(a3) {
+    case 0:
+      if (v7 != v5) { // branch-flip
+        if (v5 <= v7) { // branch-flip
+          v8 = 1;
+          while (v10 = v7 + -1, v5 < v10) {
+            v7 = v10;
+            if (sub_78f6(a0,a1 & 0xffffffff,v10)) {
+              v8 = 0;
+              std::operator<<(_ZSt4cout,"Horizontal path to the left is not clear!\n");
+            }
+          }
+        }
+        else {
+          v8 = 1;
+          while (v9 = v7 + 1, v9 < v5) {
+            v7 = v9;
+            if (sub_78f6(a0,a1 & 0xffffffff,v9)) {
+              v8 = 0;
+              std::operator<<(_ZSt4cout,"Horizontal path to the right is not clear!\n");
+            }
+          }
+        }
+      }
+      else {
+        std::operator<<(_ZSt4cout,"Error. Movement is horizontal but column is the same\n");
+      }
+      break;
+    case 1:
+      if (v6 == v4) {
+        std::operator<<(_ZSt4cout,"Error. Movement is vertical but row is the same\n");
+        v2 = (unsigned long *)__cxa_allocate_exception(8);
+        *v2 = (unsigned long)"Error. Movement is vertical but row is the same";
+        __cxa_throw(v2,_ZTIPKc,0); // no-return
+      }
+      v8 = 1;
+      if (v4 <= v6) { // branch-flip
+        while (v12 = v6 + -1, v4 < v12) {
+          v6 = v12;
+          if (sub_78f6(a0,v12,v7)) {
+            v8 = 0;
+            std::operator<<(_ZSt4cout,"Vertical path down is not clear!\n");
+          }
+        }
+      }
+      else {
+        while (v11 = v6 + 1, v11 < v4) {
+          v6 = v11;
+          if (sub_78f6(a0,v11,v7)) {
+            v8 = 0;
+            std::operator<<(_ZSt4cout,"Vertical path up is not clear!\n");
+          }
+        }
+      }
+      break;
+    case 2:
+      if ((v4 <= v6) || (v5 <= v7)) {
+        if ((v4 <= v6) || (v7 <= v5)) {
+          if ((v6 <= v4) || (v5 <= v7)) {
+            if ((v6 <= v4) || (v7 <= v5)) {
+              v2 = (unsigned long *)__cxa_allocate_exception(8);
+              *v2 = (unsigned long)"Error. Diagonal move not allowed";
+              __cxa_throw(v2,_ZTIPKc,0); // no-return
+            }
+            v8 = 1;
+            v16 = 1;
+            while( true ) {
+              v3 = -(v4 - v6);
+              v1 = v4 - v6;
+              if (0 <= v3)
+                v1 = v3;
+              if (v1 <= v16) break;
+              if (sub_78f6(a0,v6 - v16,v7 - v16)) {
+                v8 = 0;
+                std::operator<<(_ZSt4cout,"Diagonal path down-left is not clear!\n");
+              }
+              v16 += 1;
+            }
+          }
+          else {
+            v8 = 1;
+            v15 = 1;
+            while( true ) {
+              v3 = -(v4 - v6);
+              v1 = v4 - v6;
+              if (0 <= v3)
+                v1 = v3;
+              if (v1 <= v15) break;
+              if (sub_78f6(a0,v6 - v15,v7 + v15)) {
+                v8 = 0;
+                std::operator<<(_ZSt4cout,"Diagonal path down-right is not clear!\n");
+              }
+              v15 += 1;
+            }
+          }
+        }
+        else {
+          v8 = 1;
+          v14 = 1;
+          while( true ) {
+            v3 = -(v4 - v6);
+            v1 = v4 - v6;
+            if (0 <= v3)
+              v1 = v3;
+            if (v1 <= v14) break;
+            if (sub_78f6(a0,v6 + v14,v7 - v14)) {
+              v8 = 0;
+              std::operator<<(_ZSt4cout,"Diagonal path up-left is not clear!\n");
+            }
+            v14 += 1;
+          }
+        }
+      }
+      else {
+        v8 = 1;
+        v13 = 1;
+        while( true ) {
+          v3 = -(v4 - v6);
+          v1 = v4 - v6;
+          if (0 <= v3)
+            v1 = v3;
+          if (v1 <= v13) break;
+          if (sub_78f6(a0,v6 + v13,v7 + v13)) {
+            v8 = 0;
+            std::operator<<(_ZSt4cout,"Diagonal path up-right is not clear!\n");
+          }
+          v13 += 1;
+        }
+      }
+    
+  }
+  return v8;
+}
+
+// Function: sub_7d82 @ 0x7d82
+char sub_7d82(unsigned long a0,unsigned long a1,unsigned long a2,int a3)
+{
+  unsigned int v1; // eax
+  int v2; // eax | edx
+  unsigned long *v3; // rax | rdi | rdx
+  long v4; // rcx
+  int v5; // eax | edx
+  unsigned long v6 [19]; // stack - 0xa8
+  int v7; // eax | edx | stack - 0xf0
+  int v8; // eax | edx | stack - 0xec
+  int v9; // eax | edx | esi | stack - 0xbc | stack - 0xc0 | stack - 0xe8
+  int v10; // eax | edx | stack - 0xc4 | stack - 0xc8 | stack - 0xe4
+  char v11; // al | stack - 0xc9
+  int v12; // stack - 0xc8
+  int v13; // stack - 0xc4
+  int v14; // stack - 0xc0
+  int v15; // stack - 0xbc
+  int v16; // eax | stack - 0xb8
+  int v17; // eax | stack - 0xb4
+  int v18; // eax | stack - 0xb0
+  int v19; // stack - 0xac
+  
+  v11 = 0;
+  v4 = 0x13;
+  v3 = v6;
+  while (v4) {
+    *v3 = 0;
+    v4 -= 1;
+    v3 = &v3[1];
+  }
+  v9 = a1;
+  v7 = a2;
+  v8 = a2 >> 0x20;
+  v10 = a1 >> 0x20;
+  switch(a3) {
+    case 0:
+      if (v10 != v8) { // branch-flip
+        if (v8 <= v10) { // branch-flip
+          while (v13 = v10 + -1, v8 < v13) {
+            v1 = sub_8bce(a0);
+            v10 = v13;
+            if (sub_71b2(a0,a1 & 0xffffffff,v13,v1) == '\x01')
+              v11 = 1;
+          }
+        }
+        else {
+          while (v12 = v10 + 1, v12 < v8) {
+            v1 = sub_8bce(a0);
+            v10 = v12;
+            if (sub_71b2(a0,a1 & 0xffffffff,v12,v1) == '\x01')
+              v11 = 1;
+          }
+        }
+      }
+      else {
+        std::operator<<(_ZSt4cout,"Error. Movement is horizontal but column is the same\n");
+      }
+      break;
+    case 1:
+      if (v9 == v7) {
+        std::operator<<(_ZSt4cout,"Error. Movement is vertical but row is the same\n");
+        v3 = (unsigned long *)__cxa_allocate_exception(8);
+        *v3 = (unsigned long)"Error. Movement is vertical but row is the same";
+        __cxa_throw(v3,_ZTIPKc,0); // no-return
+      }
+      if (v7 <= v9) { // branch-flip
+        while (v15 = v9 + -1, v7 < v15) {
+          v1 = sub_8bce(a0);
+          v9 = v15;
+          if (sub_71b2(a0,v15,v10,v1) == '\x01')
+            v11 = 1;
+        }
+      }
+      else {
+        while (v14 = v9 + 1, v14 < v7) {
+          v1 = sub_8bce(a0);
+          v9 = v14;
+          if (sub_71b2(a0,v14,v10,v1) == '\x01')
+            v11 = 1;
+        }
+      }
+      break;
+    case 2:
+      if ((v7 <= v9) || (v8 <= v10)) {
+        if ((v7 <= v9) || (v10 <= v8)) {
+          if ((v9 <= v7) || (v8 <= v10)) {
+            if ((v9 <= v7) || (v10 <= v8)) {
+              std::operator<<(_ZSt4cout,"Error. Diagonal move not allowed\n");
+              v3 = (unsigned long *)__cxa_allocate_exception(8);
+              *v3 = (unsigned long)"Error. Diagonal move not allowed";
+              __cxa_throw(v3,_ZTIPKc,0); // no-return
+            }
+            v19 = 1;
+            while( true ) {
+              v5 = -(v7 - v9);
+              v2 = v7 - v9;
+              if (0 <= v5)
+                v2 = v5;
+              if (v2 <= v19) break;
+              v1 = sub_8bce(a0);
+              if (sub_71b2(a0,v9 - v19,v10 - v19,v1) == '\x01')
+                v11 = 1;
+              v19 += 1;
+            }
+          }
+          else {
+            v18 = 1;
+            while( true ) {
+              v5 = -(v7 - v9);
+              v2 = v7 - v9;
+              if (0 <= v5)
+                v2 = v5;
+              if (v2 <= v18) break;
+              v1 = sub_8bce(a0);
+              if (sub_71b2(a0,v9 - v18,v10 + v18,v1) == '\x01')
+                v11 = 1;
+              v18 += 1;
+            }
+          }
+        }
+        else {
+          v17 = 1;
+          while( true ) {
+            v5 = -(v7 - v9);
+            v2 = v7 - v9;
+            if (0 <= v5)
+              v2 = v5;
+            if (v2 <= v17) break;
+            v1 = sub_8bce(a0);
+            if (sub_71b2(a0,v9 + v17,v10 - v17,v1) == '\x01')
+              v11 = 1;
+            v17 += 1;
+          }
+        }
+      }
+      else {
+        v16 = 1;
+        while( true ) {
+          v5 = -(v7 - v9);
+          v2 = v7 - v9;
+          if (0 <= v5)
+            v2 = v5;
+          if (v2 <= v16) break;
+          v1 = sub_8bce(a0);
+          if (sub_71b2(a0,v9 + v16,v10 + v16,v1) == '\x01')
+            v11 = 1;
+          v16 += 1;
+        }
+      }
+    
+  }
+  return v11;
+}
+
+// Function: sub_8398 @ 0x8398
+unsigned long sub_8398(long a0) // ternary x2
+{
+  char v1; // al | bl
+  unsigned int v2; // eax
+  bool v3; // tmp
+  unsigned long v4; // rax | stack - 0x150
+  unsigned long v5; // rax | rbx | rdx
+  char v6 [32]; // stack - 0x138
+  char v7 [32]; // stack - 0x118
+  char v8 [32]; // stack - 0xf8
+  char v9 [152]; // stack - 0xb8
+  char v10 [32]; // stack - 0xd8
+  
+  v4 = sub_98ee(a0 + 0x40);
+  std::__cxx11::basic_string::basic_string(v7,0x11412,v6);
+  sub_9ad4(v6);
+  v1 = *(char *)std::__cxx11::basic_string::operator[](a0 + (v4 + 0x2d) * 0x20,0);
+  std::__cxx11::basic_string::operator+=(v7,(int)(char)toupper(v1));
+  std::__cxx11::basic_string::basic_string(v8,0x11412,v6);
+  sub_9ad4(v6);
+  v1 = *(char *)std::__cxx11::basic_string::operator[](a0 + (v4 + 0x2d) * 0x20,1);
+  std::__cxx11::basic_string::operator+=(v8,(int)(char)toupper(v1));
+  std::__cxx11::basic_string::operator+=(v8,(int)(char)((char)((*(char *)std::__cxx11::basic_string::operator[](a0 + (v4 + 0x2d) * 0x20,2) + -0x2e) % 8) + '1'));
+  sub_93d2(v9,sub_991c(a0 + 0x40,v4 - 1));
+  std::__cxx11::basic_string::basic_string(v10,v9);
+  v5 = std::operator<<(_ZSt4cout,"***{{{");
+  v5 = std::operator<<(std::ostream::operator<<(v5,v4),"|");
+  v5 = std::operator<<(std::ostream::operator<<(v5,0x28),"|");
+  v2 = *(unsigned int *)&((char *)0x102c)[a0];
+  std::operator<<(std::ostream::operator<<(v5,v2),"}}}***\n");
+  fflush(stdout);
+  if ((0x28 <= v4) && (*(int *)&((char *)0x102c)[a0] == 1))
+    v5 = 1;
+  else if (*(int *)&((char *)0x102c)[a0] != 1) { // branch-flip
+    v3 = ((std::__cxx11::basic_string::find(v10,v8,0) != -1) && (v1 = *(char *)std::__cxx11::basic_string::operator[](v10,0), v1 == *(char *)std::__cxx11::basic_string::operator[](v7,0))) ? 1 : 0;
+    v5 = (v3) ? 0 : 1;
+  }
+  else {
+    v5 = 0;
+  }
+  std::__cxx11::basic_string::~basic_string(v10);
+  sub_943c(v9);
+  std::__cxx11::basic_string::~basic_string(v8);
+  std::__cxx11::basic_string::~basic_string(v7);
+  return v5;
+}
+
+// Function: sub_882a @ 0x882a
+char sub_882a(long a0,unsigned int a1,struct_11 *a2)
+{
+  char v1; // al
+  int v2; // eax
+  int v3; // register 0x4
+  char v4 [152]; // al | stack - 0xa8
+  char v5; // al | stack - 0xb1
+  int v6; // eax | stack - 0xb0
+  int v7; // eax | register 0x4 | stack - 0xac
+  
+  v5 = 0;
+  if ((a2 != NULL) && (v1 = a2->field_0x0, toupper(v1) == 0x4b)) {
+    v6 = a2->field_0xc;
+    v7 = a2->field_0x10;
+  }
+  else {
+    sub_89e8(a0,a1);
+    v6 = v2;
+    v7 = v3;
+  }
+  sub_632e(v4,a0,v6,v7,a1,a2);
+  if (v4[0] == '\x01')
+    v5 = 1;
+  return v5;
+}
+
+// Function: sub_893a @ 0x893a
+char sub_893a(unsigned long a0,struct_11 *a1)
+{
+  unsigned int v1; // eax | ecx
+  
+  v1 = sub_8bb6(a0);
+  return sub_882a(a0,v1,a1);
+}
+
+// Function: sub_8970 @ 0x8970
+char sub_8970(unsigned long a0,char a1,unsigned long a2,unsigned long a3)
+{
+  char v1 [4]; // al | sil | stack - 0x28 | stack - 0x34
+  unsigned int v2; // eax | stack - 0x44
+  unsigned int v3; // eax | stack - 0x40
+  unsigned int v4; // eax | stack - 0x3c
+  unsigned int v5; // eax | stack - 0x38
+  unsigned int v6; // eax | stack - 0x24 | stack - 0x3c
+  unsigned int v7; // eax | stack - 0x20 | stack - 0x38
+  unsigned int v8; // eax | stack - 0x1c | stack - 0x44
+  unsigned int v9; // eax | stack - 0x18 | stack - 0x40
+  
+  v4 = (unsigned int)a2;
+  v6 = v4;
+  v5 = (unsigned int)(a2 >> 0x20);
+  v7 = v5;
+  v2 = (unsigned int)a3;
+  v8 = v2;
+  v3 = (unsigned int)(a3 >> 0x20);
+  v9 = v3;
+  v1[0] = a1;
+  return sub_893a(a0,v1);
+}
+
+// Function: sub_89e8 @ 0x89e8
+unsigned long sub_89e8(long a0,int a1) // ternary
+{
+  char v1; // al | stack - 0x21
+  int v2; // eax | ecx | stack - 0x18 | stack - 0x20
+  int v3; // eax | stack - 0x14 | stack - 0x1c
+  unsigned long v4; // stack - 0x18
+  
+  v1 = (a1) ? 'k' : 'K'; // branch-flip
+  v4 = 0;
+  for (v2 = 0; v2 <= 7; v2 = v2 + 1) {
+    for (v3 = 0; v3 <= 7; v3 = v3 + 1) {
+      if (v1 == sub_586a(a0,v2,v3))
+        v4 = CONCAT44(v3,v2);
+    }
+  }
+  return v4;
+}
+
+// Function: sub_8a92 @ 0x8a92
+void sub_8a92(unsigned long a0,char *a1,unsigned int a2,unsigned int a3,unsigned int a4,char a5)
+{
+  int v1; // eax | ecx
+  
+  *a1 = 1;
+  *(int *)&a1[4] = *(int *)&a1[4] + 1;
+  *(unsigned int *)&a1[(*(int *)&a1[4] + -1) * 0x10L + 8] = a2;
+  *(unsigned int *)&a1[(*(int *)&a1[4] + -1) * 0x10L + 0xc] = a3;
+  *(unsigned int *)&a1[(*(int *)&a1[4] + -1) * 0x10L + 0x10] = a4;
+  v1 = toupper(a5);
+  a1[(*(int *)&a1[4] + -1) * 0x10L + 0x14] = v1;
+}
+
+// Function: sub_8b60 @ 0x8b60
+void sub_8b60(struct_0 *a0)
+{
+  if (a0->field_0x102c) // branch-flip
+    a0->field_0x102c = 0;
+  else {
+    a0->field_0x102c = 1;
+  }
+}
+
+// Function: sub_8b9c @ 0x8b9c
+char sub_8b9c(void *a0)
+{
+  return ((char *)a0)[0x1030];
+}
+
+// Function: sub_8bb6 @ 0x8bb6
+unsigned int sub_8bb6(struct_0 *a0)
+{
+  return a0->field_0x102c;
+}
+
+// Function: sub_8bce @ 0x8bce
+unsigned int sub_8bce(struct_0 *a0)
+{
+  unsigned int v1; // eax | stack - 0xc
+  
+  if (sub_8bb6(a0)) // branch-flip
+    v1 = 0;
+  else {
+    v1 = 1;
+  }
+  return v1;
+}
+
+// Function: sub_8c08 @ 0x8c08
+void sub_8c08(unsigned long a0,void *a1,int *a2,int *a3,char *a4)
+{
+  a2[1] = (int)*(char *)std::__cxx11::basic_string::operator[](a1,0);
+  *a2 = (int)*(char *)std::__cxx11::basic_string::operator[](a1,1);
+  a3[1] = (int)*(char *)std::__cxx11::basic_string::operator[](a1,3);
+  *a3 = (int)*(char *)std::__cxx11::basic_string::operator[](a1,4);
+  a2[1] = a2[1] + -0x41;
+  a3[1] = a3[1] + -0x41;
+  *a2 = *a2 + -0x31;
+  *a3 = *a3 + -0x31;
+  if (a4) {
+    if (*(char *)std::__cxx11::basic_string::operator[](a1,5) != '=') // branch-flip
+      *a4 = 0x20;
+    else {
+      *a4 = *(char *)std::__cxx11::basic_string::operator[](a1,6);
+    }
+  }
+}
+
+// Function: sub_8d28 @ 0x8d28
+void sub_8d28(struct_0 *a0,void *a1)
+{
+  long v1; // rax
+  char v2 [32]; // stack - 0x68
+  char v3 [40]; // stack - 0x48
+  
+  if (std::__cxx11::basic_string::length(a1) == 5)
+    std::__cxx11::basic_string::operator+=(a1,"  ");
+  if (sub_8bb6(a0)) { // branch-flip
+    v1 = sub_98ee(&a0->field_0x0[0x40]);
+    sub_93d2(v2,sub_991c(&a0->field_0x0[0x40],v1 + -1));
+    std::__cxx11::basic_string::operator=(v3,a1);
+    sub_9a4a(&a0->field_0x0[0x40]);
+    sub_994a(&a0->field_0x0[0x40],v2);
+    sub_943c(v2);
+  }
+  else {
+    sub_946c(v2);
+    std::__cxx11::basic_string::operator=(v2,a1);
+    std::__cxx11::basic_string::operator=(v3,0x11412);
+    sub_994a(&a0->field_0x0[0x40],v2);
+    sub_943c(v2);
+  }
+}
+
+// Function: sub_8ef2 @ 0x8ef2
+void * sub_8ef2(void *a0,struct_0 *a1)
+{
+  long v1; // rax
+  
+  std::__cxx11::basic_string::basic_string(a0);
+  if (sub_8bb6(a1) != 1) { // branch-flip
+    v1 = sub_98ee(&a1->field_0x0[0x40]);
+    std::__cxx11::basic_string::operator=(a0,sub_991c(&a1->field_0x0[0x40],v1 + -1) + 0x20);
+  }
+  else {
+    v1 = sub_98ee(&a1->field_0x0[0x40]);
+    std::__cxx11::basic_string::operator=(a0,sub_991c(&a1->field_0x0[0x40],v1 + -1));
+  }
+  return a0;
+}
+
+// Function: sub_8fc8 @ 0x8fc8
+void sub_8fc8(struct_0 *a0)
+{
+  long v1; // rax
+  char v2 [32]; // stack - 0x68
+  char v3 [40]; // stack - 0x48
+  
+  if (sub_8bb6(a0)) { // branch-flip
+    v1 = sub_98ee(&a0->field_0x0[0x40]);
+    sub_93d2(v2,sub_991c(&a0->field_0x0[0x40],v1 + -1));
+    std::__cxx11::basic_string::operator=(v3,0x11412);
+    sub_9a4a(&a0->field_0x0[0x40]);
+    sub_994a(&a0->field_0x0[0x40],v2);
+    sub_943c(v2);
+  }
+  else {
+    sub_9a4a(&a0->field_0x0[0x40]);
+  }
+}
+
+// Function: sub_90e6 @ 0x90e6
+unsigned long sub_90e6(unsigned long a0,unsigned long a1)
+{
+  return a1;
+}
+
+// Function: sub_90fc @ 0x90fc
+void sub_90fc(void)
+{
+  return;
+}
+
+// Function: sub_910f @ 0x910f
+unsigned long sub_910f(unsigned long a0) // return-dupe
+{
+  char v1 [16]; // rdi | stack - 0x10
+  
+  if (a0 > 0x1ff)
+    return 1;
+  *(unsigned long *)&v1[8] = 0;
+  *(unsigned long *)v1 = a0;
+  return SUB168((ZEXT816(0) << 0x40 | ZEXT816(0x200)) / *(unsigned __int128 *)v1,0);
+}
+
+// Function: sub_913c @ 0x913c
+void sub_913c(char *a0)
+{
+  *a0 = 0x4b;
+  a0[1] = 0x20;
+  a0[2] = 0x20;
+  a0[3] = 0x20;
+  a0[4] = 0x20;
+  a0[5] = 0x20;
+  a0[6] = 0x20;
+  a0[7] = 0x50;
+  a0[8] = 0x20;
+  a0[9] = 0x20;
+  a0[10] = 0x20;
+  a0[0xb] = 0x20;
+  a0[0xc] = 0x20;
+  a0[0xd] = 0x20;
+  a0[0xe] = 0x20;
+  a0[0xf] = 0x20;
+  a0[0x10] = 0x70;
+  a0[0x11] = 0x70;
+  a0[0x12] = 0x70;
+  a0[0x13] = 0x70;
+  a0[0x14] = 0x70;
+  a0[0x15] = 0x70;
+  a0[0x16] = 0x70;
+  a0[0x17] = 0x70;
+  a0[0x18] = 0x70;
+  a0[0x19] = 0x70;
+  a0[0x1a] = 0x70;
+  a0[0x1b] = 0x70;
+  a0[0x1c] = 0x70;
+  a0[0x1d] = 0x70;
+  a0[0x1e] = 0x70;
+  a0[0x1f] = 0x70;
+  a0[0x20] = 0x6e;
+  a0[0x21] = 0x6e;
+  a0[0x22] = 0x6e;
+  a0[0x23] = 0x6e;
+  a0[0x24] = 0x6e;
+  a0[0x25] = 0x6e;
+  a0[0x26] = 0x6e;
+  a0[0x27] = 0x6e;
+  a0[0x28] = 0x62;
+  a0[0x29] = 0x62;
+  a0[0x2a] = 0x62;
+  a0[0x2b] = 0x62;
+  a0[0x2c] = 0x62;
+  a0[0x2d] = 0x62;
+  a0[0x2e] = 0x62;
+  a0[0x2f] = 0x62;
+  a0[0x30] = 0x72;
+  a0[0x31] = 0x72;
+  a0[0x32] = 0x72;
+  a0[0x33] = 0x72;
+  a0[0x34] = 0x72;
+  a0[0x35] = 0x72;
+  a0[0x36] = 0x72;
+  a0[0x37] = 0x72;
+  a0[0x38] = 0x71;
+  a0[0x39] = 0x71;
+  a0[0x3a] = 0x71;
+  a0[0x3b] = 0x71;
+  a0[0x3c] = 0x6b;
+  a0[0x3d] = 0x71;
+  a0[0x3e] = 0x71;
+  a0[0x3f] = 0x71;
+}
+
+// Function: sub_934a @ 0x934a
+void sub_934a(struct_5 *a0)
+{
+  sub_94c4(a0);
+}
+
+// Function: sub_936a @ 0x936a
+void sub_936a(struct_9 *a0)
+{
+  sub_9ad4(a0);
+}
+
+// Function: sub_9392 @ 0x9392
+void sub_9392(unsigned long *a0)
+{
+  sub_9618(a0);
+}
+
+// Function: sub_93b2 @ 0x93b2
+void sub_93b2(unsigned long *a0)
+{
+  sub_9392(a0);
+}
+
+// Function: sub_93d2 @ 0x93d2
+void sub_93d2(long a0,long a1)
+{
+  std::__cxx11::basic_string::basic_string(a0,a1);
+  std::__cxx11::basic_string::basic_string(a0 + 0x20,a1 + 0x20);
+}
+
+// Function: sub_943c @ 0x943c
+void sub_943c(long a0)
+{
+  std::__cxx11::basic_string::~basic_string(a0 + 0x20);
+  std::__cxx11::basic_string::~basic_string(a0);
+}
+
+// Function: sub_946c @ 0x946c
+void sub_946c(void *a0)
+{
+  std::__cxx11::basic_string::basic_string(a0);
+  std::__cxx11::basic_string::basic_string((long)a0 + 0x20);
+}
+
+// Function: sub_949c @ 0x949c
+void sub_949c(struct_6 *a0)
+{
+  sub_a9ec(a0);
+}
+
+// Function: sub_94c4 @ 0x94c4
+void sub_94c4(struct_5 *a0)
+{
+  sub_9ae4(a0);
+  sub_9b16(a0,0);
+}
+
+// Function: sub_9518 @ 0x9518
+void sub_9518(struct_6 *a0)
+{
+  if (a0->field_0x0) {
+    sub_9d1c(a0,a0->field_0x28,(unsigned long *)(a0->field_0x48 + 8));
+    sub_9d68(a0,(void *)a0->field_0x0,a0->field_0x8);
+  }
+  sub_949c(a0);
+}
+
+// Function: sub_9584 @ 0x9584
+void sub_9584(unsigned long a0)
+{
+  unsigned long v1; // rax | rbx
+  char v2 [40]; // stack - 0x48
+  char v3 [32]; // stack - 0x68
+  
+  v1 = sub_9e52(a0);
+  sub_9e20(v2,a0);
+  sub_9dee(v3,a0);
+  sub_9eb6(a0,v3,v2,v1);
+  sub_9518(a0);
+}
+
+// Function: sub_9618 @ 0x9618
+void sub_9618(unsigned long *a0)
+{
+  sub_9f36(a0);
+}
+
+// Function: sub_964a @ 0x964a
+void sub_964a(struct_9 *a0)
+{
+  sub_9f68(a0,(void *)a0->field_0x0,a0->field_0x10 - a0->field_0x0);
+  sub_936a(a0);
+}
+
+// Function: sub_9692 @ 0x9692
+void sub_9692(struct_4 *a0)
+{
+  sub_9fba(a0);
+  sub_ade9(a0->field_0x0,a0->field_0x8);
+  sub_964a(a0);
+}
+
+// Function: sub_96ec @ 0x96ec
+void sub_96ec(long *a0)
+{
+  sub_9fcc(a0,*a0);
+}
+
+// Function: sub_9716 @ 0x9716
+void sub_9716(long a0)
+{
+  char v1 [40]; // stack - 0x38
+  
+  sub_9dee(v1,a0);
+  sub_a03e(a0,v1);
+}
+
+// Function: sub_9772 @ 0x9772
+void sub_9772(void *a0,void *a1)
+{
+  unsigned long v1; // rax | rdx | stack - 0x28 | stack - 0x40
+  unsigned long v2; // rax | stack - 0x20
+  char *v3; // rax | rbx
+  
+  if (((long *)a0)[1] != ((long *)a0)[2]) { // branch-flip
+    v1 = ((unsigned long *)a0)[1];
+    v2 = sub_ae13(a1);
+    v3 = (char *)sub_90e6(1,v1);
+    *v3 = *(char *)sub_ae13(v2);
+    ((long *)a0)[1] = ((long *)a0)[1] + 1;
+  }
+  else {
+    sub_a1ae(a0,sub_a118(a0),a1);
+  }
+}
+
+// Function: sub_983e @ 0x983e
+unsigned long sub_983e(long a0)
+{
+  unsigned long v1; // rax | stack - 0x20
+  unsigned long v2; // rax | stack - 0x18
+  
+  v1 = sub_a118(a0);
+  v2 = sub_a616(&v1,1);
+  return sub_a67c(&v2);
+}
+
+// Function: sub_98a4 @ 0x98a4
+void sub_98a4(struct_16 *a0)
+{
+  a0->field_0x8 = a0->field_0x8 + -1;
+}
+
+// Function: sub_98ee @ 0x98ee
+long sub_98ee(long a0)
+{
+  return sub_a691((struct_1 *)(a0 + 0x30),(struct_2 *)(a0 + 0x10));
+}
+
+// Function: sub_991c @ 0x991c
+unsigned long sub_991c(long a0,long a1)
+{
+  return sub_a71e((unsigned long *)(a0 + 0x10),a1);
+}
+
+// Function: sub_994a @ 0x994a
+void sub_994a(void *a0,void *a1) // return-dupe
+{
+  unsigned long v1; // rax | rbx | rdx | stack - 0x38 | stack - 0x50
+  unsigned long v2; // rax | stack - 0x30
+  long v3; // r12 | rax
+  
+  if (((long *)a0)[6] != ((long *)a0)[8] + -0x40) {
+    v1 = ((unsigned long *)a0)[6];
+    v2 = sub_b135(a1);
+    v3 = sub_90e6(0x40,v1);
+    sub_93d2(v3,sub_b135(v2));
+    ((long *)a0)[6] = ((long *)a0)[6] + 0x40;
+    return;
+  }
+  sub_a77a(a0,a1);
+}
+
+// Function: sub_9a4a @ 0x9a4a
+void sub_9a4a(void *a0)
+{
+  long v1; // rax | rbx | stack - 0x20 | stack - 0x30
+  
+  if (((long *)a0)[6] != ((long *)a0)[7]) { // branch-flip
+    ((long *)a0)[6] = ((long *)a0)[6] + -0x40;
+    v1 = ((long *)a0)[6];
+    sub_9e52(a0);
+    sub_943c(v1);
+  }
+  else {
+    sub_a906(a0);
+  }
+}
+
+// Function: sub_9ad4 @ 0x9ad4
+void sub_9ad4(void)
+{
+  return;
+}
+
+// Function: sub_9ae4 @ 0x9ae4
+void sub_9ae4(struct_4 *a0)
+{
+  sub_a9a2(a0);
+}
+
+// Function: sub_9b16 @ 0x9b16
+void sub_9b16(struct_5 *a0,unsigned long a1)
+{
+  long v1; // rbx
+  unsigned long v2; // rax | rdx
+  long v3; // rax | stack - 0x40
+  unsigned long v4; // stack - 0x48
+  long v5; // rax | stack - 0x38
+  unsigned long *v6; // rax | rcx | stack - 0x30
+  unsigned long *v7; // rax | rdx | stack - 0x28
+  
+  v2 = a1 / (unsigned long)sub_910f(0x40);
+  v5 = v2 + 1;
+  v3 = v2 + 3;
+  v4 = 8;
+  a0->field_0x8 = *sub_a9fb(&v4,&v3);
+  v2 = a0->field_0x8;
+  a0->field_0x0 = (long)sub_aa2a(a0,v2);
+  v6 = (unsigned long *)(((unsigned long)(a0->field_0x8 - v5) >> 1) * 8 + a0->field_0x0);
+  v7 = &v6[v5];
+  sub_aae6(a0,v6,v7);
+  sub_ab72(&a0->field_0x10,v6);
+  sub_ab72(&a0->field_0x30,&v7[-1]);
+  a0->field_0x10 = a0->field_0x18;
+  v1 = a0->field_0x38;
+  a0->field_0x30 = v1 + (a1 % (unsigned long)sub_910f(0x40)) * 0x40;
+}
+
+// Function: sub_9d1c @ 0x9d1c
+void sub_9d1c(unsigned long a0,unsigned long *a1,unsigned long *a2)
+{
+  unsigned long *v1; // rax | rsi | stack - 0x10 | stack - 0x28
+  
+  for (v1 = a1; v1 < a2; v1 = &v1[1]) {
+    sub_abc6(a0,(void *)*v1);
+  }
+}
+
+// Function: sub_9d68 @ 0x9d68
+void sub_9d68(void *a0,void *a1,unsigned long a2)
+{
+  char v1; // stack - 0x21
+  void *v2; // rax | rcx | rsi | stack - 0x20 | stack - 0x38
+  unsigned long v3; // rax | rdx | stack - 0x18 | stack - 0x40
+  
+  sub_ac14(&v1,a0);
+  v2 = a1;
+  v3 = a2;
+  sub_b276(&v1,a1,a2);
+  sub_b266(&v1);
+}
+
+// Function: sub_9dee @ 0x9dee
+unsigned long * sub_9dee(unsigned long *a0,long a1)
+{
+  sub_9e64(a0,(unsigned long *)(a1 + 0x10));
+  return a0;
+}
+
+// Function: sub_9e20 @ 0x9e20
+unsigned long * sub_9e20(unsigned long *a0,long a1)
+{
+  sub_9e64(a0,(unsigned long *)(a1 + 0x30));
+  return a0;
+}
+
+// Function: sub_9e52 @ 0x9e52
+unsigned long sub_9e52(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_9e64 @ 0x9e64
+void sub_9e64(unsigned long *a0,unsigned long *a1)
+{
+  *a0 = *a1;
+  a0[1] = a1[1];
+  a0[2] = a1[2];
+  a0[3] = a1[3];
+}
+
+// Function: sub_9eb6 @ 0x9eb6
+void sub_9eb6(unsigned long a0,unsigned long *a1,unsigned long *a2)
+{
+  char v1 [40]; // stack - 0x38
+  char v2 [32]; // stack - 0x58
+  
+  sub_9e64(v1,a2);
+  sub_9e64(v2,a1);
+  sub_ac52(a0,v2,v1);
+}
+
+// Function: sub_9f36 @ 0x9f36
+void sub_9f36(unsigned long *a0)
+{
+  *a0 = 0;
+  a0[1] = 0;
+  a0[2] = 0;
+}
+
+// Function: sub_9f68 @ 0x9f68
+void sub_9f68(void *a0,void *a1,unsigned long a2)
+{
+  if (a1)
+    sub_b2b2(a0,a1,a2);
+}
+
+// Function: sub_9fba @ 0x9fba
+unsigned long sub_9fba(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_9fcc @ 0x9fcc
+void sub_9fcc(struct_10 *a0,long a1)
+{
+  if (a0->field_0x8 != a1) {
+    sub_9fba(a0);
+    sub_ade9(a1,a0->field_0x8);
+    a0->field_0x8 = a1;
+  }
+}
+
+// Function: sub_a03e @ 0xa03e
+void sub_a03e(long a0,unsigned long *a1)
+{
+  unsigned long v1; // rax | rbx | rdx
+  char v2 [32]; // stack - 0x68
+  char v3 [40]; // stack - 0x48
+  
+  v1 = sub_9e52(a0);
+  sub_9e20(v2,a0);
+  sub_9e64(v3,a1);
+  sub_9eb6(a0,v3,v2,v1);
+  sub_9d1c(a0,(unsigned long *)(a1[3] + 8),(unsigned long *)(*(long *)(a0 + 0x48) + 8));
+  v1 = a1[1];
+  *(unsigned long *)(a0 + 0x30) = *a1;
+  *(unsigned long *)(a0 + 0x38) = v1;
+  v1 = a1[3];
+  *(unsigned long *)(a0 + 0x40) = a1[2];
+  *(unsigned long *)(a0 + 0x48) = v1;
+}
+
+// Function: sub_a118 @ 0xa118
+unsigned long sub_a118(long a0)
+{
+  unsigned long v1; // stack - 0x18
+  
+  sub_ae26(&v1,(unsigned long *)(a0 + 8));
+  return v1;
+}
+
+// Function: sub_a168 @ 0xa168
+unsigned long sub_a168(void)
+{
+  return sub_a19e();
+}
+
+// Function: sub_a19e @ 0xa19e
+unsigned long sub_a19e(void)
+{
+  return 1;
+}
+
+// Function: sub_a1ae @ 0xa1ae
+void sub_a1ae(long *a0,unsigned long a1,unsigned long a2)
+{
+  unsigned long v1; // rax | rsi
+  char *v2; // rax | rbx
+  char *v3; // rax
+  unsigned long v4; // rax | rbx
+  unsigned long v5; // rax | stack - 0xd8
+  unsigned long v6; // rsi | stack - 0xe8
+  long *v7; // rax | rdi | rdx | stack - 0xe0
+  long v8; // rax | rdx | stack - 0xa8 | stack - 0xd0
+  unsigned long v9; // rax | rdx | stack - 0xc8
+  long v10; // rax | rcx | rdx | stack - 0x70 | stack - 0xc0
+  long v11; // rax | rdx | rsi | stack - 0x68 | stack - 0xb8
+  long v12; // rax | rdx | stack - 0xb0
+  long v13; // rax | rcx | rdx | stack - 0xa8
+  long *v14; // rdx | stack - 0xa0 | stack - 0xe0
+  long v15; // rax | rcx | rdx | stack - 0x80 | stack - 0x98
+  unsigned long v16; // rax | stack - 0x90
+  long *v17; // rdx | stack - 0x88 | stack - 0xa0
+  long v18; // rax | rdx | stack - 0x80 | stack - 0x98
+  unsigned long v19; // rax | stack - 0x78
+  long v20; // rax | rdx | stack - 0x70 | stack - 0xc0
+  long v21; // rdx | stack - 0x68 | stack - 0xb8
+  unsigned long v22; // rax | stack - 0x60
+  
+  v6 = a1;
+  v7 = a0;
+  v9 = sub_ae48(a0,1,"vector::_M_realloc_insert");
+  v10 = *v7;
+  v11 = v7[1];
+  v5 = sub_af4c(v7);
+  v12 = sub_af98(&v6,&v5);
+  v13 = (long)sub_afda(v7,v9);
+  v8 = v13;
+  v16 = sub_ae13(a2);
+  v15 = v13 + v12;
+  v14 = v7;
+  v19 = sub_ae13(v16);
+  v17 = v14;
+  v18 = v15;
+  v2 = (char *)sub_90e6(1,v15);
+  v3 = (char *)sub_ae13(v19);
+  *v2 = *v3;
+  v8 = 0;
+  if (sub_a168()) { // branch-flip
+    v4 = sub_9fba(v7);
+    v1 = *(unsigned long *)sub_b05e(&v6);
+    v8 = sub_b027(v10,v1,v13,v4) + 1;
+    v4 = sub_9fba(v7);
+    v1 = *(unsigned long *)sub_b05e(&v6);
+    v8 = sub_b027(v1,v11,v8,v4);
+  }
+  else {
+    v4 = sub_9fba(v7);
+    v1 = *(unsigned long *)sub_b05e(&v6);
+    v8 = sub_b070(v10,v1,v13,v4) + 1;
+    v4 = sub_9fba(v7);
+    v1 = *(unsigned long *)sub_b05e(&v6);
+    v8 = sub_b070(v1,v11,v8,v4);
+  }
+  if (sub_a168() != '\x01') {
+    v22 = sub_9fba(v7);
+    v20 = v10;
+    v21 = v11;
+    sub_ade9(v10,v11);
+  }
+  sub_9f68(v7,v10,v7[2] - v10);
+  *v7 = v13;
+  v7[1] = v8;
+  v7[2] = v13 + v9;
+}
+
+// Function: sub_a616 @ 0xa616
+unsigned long sub_a616(long *a0,long a1)
+{
+  long v1; // rax | stack - 0x20
+  unsigned long v2; // stack - 0x18
+  
+  v1 = *a0 - a1;
+  sub_ae26(&v2,&v1);
+  return v2;
+}
+
+// Function: sub_a67c @ 0xa67c
+unsigned long sub_a67c(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_a691 @ 0xa691
+long sub_a691(struct_1 *a0,struct_2 *a1)
+{
+  long v1; // rax | rcx
+  
+  v1 = sub_b0c7();
+  return (a1->field_0x10 - a1->field_0x0 >> 6) + ((a0->field_0x18 - a1->field_0x18 >> 3) - (unsigned long)(a0->field_0x18 != 0)) * v1 + (a0->field_0x0 - a0->field_0x8 >> 6);
+}
+
+// Function: sub_a71e @ 0xa71e
+unsigned long sub_a71e(unsigned long *a0,long a1)
+{
+  char v1 [40]; // stack - 0x38
+  
+  sub_b0db(v1,a0,a1);
+  return sub_b120(v1);
+}
+
+// Function: sub_a77a @ 0xa77a
+void sub_a77a(void *a0,void *a1)
+{
+  unsigned long v1; // rbx | rdx | stack - 0x38 | stack - 0x50
+  unsigned long v2; // rax | rbx
+  unsigned long v3; // rax | stack - 0x30 | stack - 0x48
+  long v4; // r12 | rax | rdx
+  
+  v2 = sub_98ee(a0);
+  if (v2 == sub_b148(a0))
+    std::__throw_length_error("cannot create std::deque larger than max_size()"); // no-return
+  sub_b16e(a0,1);
+  v4 = ((long *)a0)[9];
+  *(void **)(v4 + 8) = sub_b1d4(a0);
+  v3 = sub_b135(a1);
+  v1 = ((unsigned long *)a0)[6];
+  v3 = sub_b135(v3);
+  v4 = sub_90e6(0x40,v1);
+  sub_93d2(v4,sub_b135(v3));
+  sub_ab72((void *)((long)a0 + 0x30),(unsigned long *)(((long *)a0)[9] + 8));
+  ((unsigned long *)a0)[6] = ((unsigned long *)a0)[7];
+}
+
+// Function: sub_a906 @ 0xa906
+void sub_a906(void *a0)
+{
+  long v1; // rax | rbx | stack - 0x20 | stack - 0x30
+  
+  sub_abc6(a0,((void **)a0)[7]);
+  sub_ab72((void *)((long)a0 + 0x30),(unsigned long *)(((long *)a0)[9] + -8));
+  ((long *)a0)[6] = ((long *)a0)[8] + -0x40;
+  v1 = ((long *)a0)[6];
+  sub_9e52(a0);
+  sub_943c(v1);
+}
+
+// Function: sub_a9a2 @ 0xa9a2
+void sub_a9a2(struct_4 *a0)
+{
+  a0->field_0x0 = 0;
+  a0->field_0x8 = 0;
+  sub_b216(&a0[1]);
+  sub_b216(&a0[3]);
+}
+
+// Function: sub_a9ec @ 0xa9ec
+void sub_a9ec(void)
+{
+  return;
+}
+
+// Function: sub_a9fb @ 0xa9fb
+unsigned long * sub_a9fb(unsigned long *a0,unsigned long *a1) // return-dupe
+{
+  if (*a0 < *a1)
+    return a1;
+  return a0;
+}
+
+// Function: sub_aa2a @ 0xaa2a
+void * sub_aa2a(void *a0,unsigned long a1)
+{
+  void *v1; // rax | rbx
+  char v2; // stack - 0x29
+  unsigned long v3; // rax | rcx | rsi | stack - 0x28 | stack - 0x48
+  
+  sub_ac14(&v2,a0);
+  v3 = a1;
+  v1 = sub_b7a2(&v2,a1,0);
+  sub_b266(&v2);
+  return v1;
+}
+
+// Function: sub_aae6 @ 0xaae6
+void sub_aae6(struct_5 *a0,unsigned long *a1,unsigned long *a2)
+{
+  unsigned long *v1; // rax | rdx | rsi | stack - 0x20 | stack - 0x38
+  
+  for (v1 = a1; v1 < a2; v1 = &v1[1]) {
+    *v1 = (unsigned long)sub_b1d4(a0);
+  }
+}
+
+// Function: sub_ab72 @ 0xab72
+void sub_ab72(void *a0,unsigned long *a1)
+{
+  long v1; // rbx
+  
+  ((unsigned long **)a0)[3] = a1;
+  ((unsigned long *)a0)[1] = *a1;
+  v1 = ((long *)a0)[1];
+  ((long *)a0)[2] = v1 + sub_b0c7() * 0x40;
+}
+
+// Function: sub_abc6 @ 0xabc6
+void sub_abc6(unsigned long a0,void *a1)
+{
+  sub_b80c(a0,a1,sub_910f(0x40));
+}
+
+// Function: sub_ac14 @ 0xac14
+void * sub_ac14(void *a0,void *a1)
+{
+  sub_b254(a1);
+  return a0;
+}
+
+// Function: sub_ac52 @ 0xac52
+void sub_ac52(unsigned long a0,struct_7 *a1,struct_8 *a2)
+{
+  long v1; // r12
+  long *v2; // rax | stack - 0x80
+  
+  v2 = a1->field_0x18;
+  while (v2 = &v2[1], v2 < a2->field_0x18) {
+    sub_9e52(a0);
+    v1 = *v2;
+    sub_b833(*v2,v1 + sub_b29d() * 0x40);
+  }
+  if (a1->field_0x18 != a2->field_0x18) { // branch-flip
+    sub_9e52(a0);
+    sub_b833(a1->field_0x0,a1->field_0x10);
+    sub_9e52(a0);
+    sub_b833(a2->field_0x8,a2->field_0x0);
+  }
+  else {
+    sub_9e52(a0);
+    sub_b833(a1->field_0x0,a2->field_0x0);
+  }
+}
+
+// Function: sub_ade9 @ 0xade9
+void sub_ade9(unsigned long a0,unsigned long a1)
+{
+  sub_b2d9(a0,a1);
+}
+
+// Function: sub_ae13 @ 0xae13
+unsigned long sub_ae13(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_ae26 @ 0xae26
+void sub_ae26(unsigned long *a0,unsigned long *a1)
+{
+  *a0 = *a1;
+}
+
+// Function: sub_ae48 @ 0xae48
+unsigned long sub_ae48(struct_3 *a0,unsigned long a1,char *a2) // return-dupe
+{
+  unsigned long v1; // rax | rbx
+  unsigned long v2; // rax | rbx
+  unsigned long v3; // rax | rsi | stack - 0x48
+  unsigned long v4; // rax | stack - 0x30
+  struct_3 *v5; // rax | rdi | stack - 0x40
+  unsigned long v6; // rax | stack - 0x28
+  
+  v3 = a1;
+  v5 = a0;
+  v1 = sub_b2ec(a0);
+  v2 = sub_b312(v5);
+  if (v1 - v2 < v3)
+    std::__throw_length_error(a2); // no-return
+  v2 = sub_b312(v5);
+  v4 = sub_b312(v5);
+  v6 = *sub_a9fb(&v4,&v3) + v2;
+  v1 = sub_b312(v5);
+  if ((v6 < v1) || (v1 = sub_b2ec(v5), v1 < v6))
+    return sub_b2ec(v5);
+  return v6;
+}
+
+// Function: sub_af4c @ 0xaf4c
+unsigned long sub_af4c(unsigned long *a0)
+{
+  unsigned long v1; // stack - 0x18
+  
+  sub_ae26(&v1,a0);
+  return v1;
+}
+
+// Function: sub_af98 @ 0xaf98
+long sub_af98(void *a0,void *a1)
+{
+  long v1; // rbx | rdx
+  
+  v1 = *(long *)sub_b05e(a0);
+  return v1 - *(long *)sub_b05e(a1);
+}
+
+// Function: sub_afda @ 0xafda
+void * sub_afda(void *a0,unsigned long a1) // return-dupe
+{
+  if (a1)
+    return sub_b8f0(a0,a1,0);
+  return NULL;
+}
+
+// Function: sub_b027 @ 0xb027
+long sub_b027(unsigned long a0,unsigned long a1,unsigned long a2,unsigned long a3)
+{
+  return sub_b335(a0,a1,a2,a3);
+}
+
+// Function: sub_b05e @ 0xb05e
+void * sub_b05e(void *a0)
+{
+  return a0;
+}
+
+// Function: sub_b070 @ 0xb070
+unsigned long sub_b070(unsigned long a0,unsigned long a1,unsigned long a2,unsigned long a3)
+{
+  unsigned long v1; // rax | rbx
+  unsigned long v2; // rax
+  
+  v1 = sub_b36b(a1);
+  v2 = sub_b36b(a0);
+  return sub_b3b7(v2,v1,a2,a3);
+}
+
+// Function: sub_b0c7 @ 0xb0c7
+unsigned long sub_b0c7(void)
+{
+  return sub_910f(0x40);
+}
+
+// Function: sub_b0db @ 0xb0db
+struct_1 * sub_b0db(struct_1 *a0,unsigned long *a1,long a2)
+{
+  sub_9e64(a0,a1);
+  sub_b3ec(a0,a2);
+  return a0;
+}
+
+// Function: sub_b120 @ 0xb120
+unsigned long sub_b120(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_b135 @ 0xb135
+unsigned long sub_b135(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_b148 @ 0xb148
+unsigned long sub_b148(void *a0)
+{
+  unsigned long v1; // rax
+  
+  v1 = sub_b254(a0);
+  return sub_b4fd(v1);
+}
+
+// Function: sub_b16e @ 0xb16e
+void sub_b16e(struct_6 *a0,long a1)
+{
+  if ((unsigned long)(a0->field_0x8 - (a0->field_0x48 - a0->field_0x0 >> 3)) < a1 + 1U)
+    sub_b57e(a0,a1,0);
+}
+
+// Function: sub_b1d4 @ 0xb1d4
+void * sub_b1d4(void *a0)
+{
+  unsigned long v1; // rax | rcx | stack - 0x10
+  
+  v1 = sub_910f(0x40);
+  return sub_badc(a0,v1,0);
+}
+
+// Function: sub_b216 @ 0xb216
+void sub_b216(unsigned long *a0)
+{
+  *a0 = 0;
+  a0[1] = 0;
+  a0[2] = 0;
+  a0[3] = 0;
+}
+
+// Function: sub_b254 @ 0xb254
+void * sub_b254(void *a0)
+{
+  return a0;
+}
+
+// Function: sub_b266 @ 0xb266
+void sub_b266(void)
+{
+  return;
+}
+
+// Function: sub_b276 @ 0xb276
+void sub_b276(unsigned long a0,void *a1)
+{
+  operator delete(a1);
+}
+
+// Function: sub_b29d @ 0xb29d
+unsigned long sub_b29d(void)
+{
+  return sub_910f(0x40);
+}
+
+// Function: sub_b2b2 @ 0xb2b2
+void sub_b2b2(unsigned long a0,void *a1)
+{
+  operator delete(a1);
+}
+
+// Function: sub_b2d9 @ 0xb2d9
+void sub_b2d9(void)
+{
+  return;
+}
+
+// Function: sub_b2ec @ 0xb2ec
+unsigned long sub_b2ec(struct_3 *a0)
+{
+  unsigned long v1; // rax
+  
+  v1 = sub_b8de(a0);
+  return sub_b85d(v1);
+}
+
+// Function: sub_b312 @ 0xb312
+long sub_b312(struct_3 *a0)
+{
+  return a0->field_0x8 - a0->field_0x0;
+}
+
+// Function: sub_b335 @ 0xb335
+long sub_b335(unsigned long a0,unsigned long a1,unsigned long a2,unsigned long a3)
+{
+  return sub_b941(a0,a1,a2,a3);
+}
+
+// Function: sub_b36b @ 0xb36b
+unsigned long sub_b36b(unsigned long a0)
+{
+  unsigned long v1; // stack - 0x18
+  
+  sub_b9a8(&v1,a0);
+  return v1;
+}
+
+// Function: sub_b3b7 @ 0xb3b7
+unsigned long sub_b3b7(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  return sub_b9d5(a0,a1,a2);
+}
+
+// Function: sub_b3ec @ 0xb3ec
+struct_1 * sub_b3ec(struct_1 *a0,long a1) // ternary x2
+{
+  long v1; // rbx
+  bool v2; // tmp
+  unsigned long v3; // rax | rdx | stack - 0x28
+  unsigned long v4; // rax | rdx | stack - 0x20
+  
+  v3 = a1 + (a0->field_0x0 - a0->field_0x8 >> 6);
+  v2 = ((0 <= (long)v3) && ((long)v3 < (long)sub_b0c7())) ? 1 : 0;
+  if (v2)
+    a0->field_0x0 = a1 * 0x40 + a0->field_0x0;
+  else {
+    v4 = (1 <= (long)v3) ? (long)v3 / (long)sub_b0c7() : ~(~v3 / (unsigned long)sub_b0c7()); // branch-flip
+    sub_ab72(a0,(unsigned long *)(v4 * 8 + a0->field_0x18));
+    v1 = a0->field_0x8;
+    a0->field_0x0 = v1 + (v3 - sub_b0c7() * v4) * 0x40;
+  }
+  return a0;
+}
+
+// Function: sub_b4fd @ 0xb4fd
+unsigned long sub_b4fd(unsigned long a0)
+{
+  unsigned long v1; // stack - 0x30
+  unsigned long v2; // stack - 0x38
+  unsigned long v3; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  unsigned long v4; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  unsigned long v5; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  
+  v2 = 0x7fffffffffffffff;
+  v1 = 0x1ffffffffffffff;
+  v3 = a0;
+  v4 = a0;
+  v5 = a0;
+  return *sub_ba0e(&v2,&v1);
+}
+
+// Function: sub_b57e @ 0xb57e
+void sub_b57e(long *a0,long a1,bool a2) // ternary x2
+{
+  long v1; // rax | rbx
+  long v2; // rax | rdx | rsi | stack - 0x58
+  long *v3; // rax | rcx | rdi | rdx | stack - 0x50
+  unsigned long *v4; // rax | rdx | stack - 0x40
+  long v5; // rax | rdx | stack - 0x38
+  long v6; // rax | rdx | stack - 0x30
+  unsigned long v7; // rax | rdx | stack - 0x28
+  long v8; // rax | rdx | stack - 0x20
+  
+  v5 = (a0[9] - a0[5] >> 3) + 1;
+  v6 = v5 + a1;
+  v2 = a1;
+  v3 = a0;
+  if ((unsigned long)a0[1] <= (unsigned long)(v6 * 2)) { // branch-flip
+    v1 = a0[1];
+    v7 = *sub_a9fb(&a0[1],&v2) + v1 + 2;
+    v8 = (long)sub_aa2a(v3,v7);
+    v1 = (a2) ? v2 << 3 : 0; // branch-flip
+    v4 = (unsigned long *)(v8 + (v7 - v6 >> 1) * 8 + v1);
+    sub_ba3d(v3[5],v3[9] + 8,v4);
+    sub_9d68(v3,(void *)*v3,v3[1]);
+    *v3 = v8;
+    v3[1] = v7;
+  }
+  else {
+    a1 = (a2) ? a1 << 3 : 0; // branch-flip
+    v4 = (unsigned long *)(a1 + ((unsigned long)(a0[1] - v6) >> 1) * 8 + *a0);
+    if ((unsigned long *)a0[5] <= v4) // branch-flip
+      sub_ba8c(a0[5],a0[9] + 8,&v4[v5]);
+    else {
+      sub_ba3d(a0[5],a0[9] + 8,v4);
+    }
+  }
+  sub_ab72(&v3[2],v4);
+  sub_ab72(&v3[6],&v4[v5 + -1]);
+}
+
+// Function: sub_b7a2 @ 0xb7a2
+void * sub_b7a2(unsigned long a0,unsigned long a1)
+{
+  if (a1 <= 0xfffffffffffffff)
+    return operator new(a1 << 3);
+  if (0x2000000000000000 <= a1)
+    std::__throw_bad_array_new_length(); // no-return
+  std::__throw_bad_alloc(); // no-return
+}
+
+// Function: sub_b80c @ 0xb80c
+void sub_b80c(unsigned long a0,void *a1)
+{
+  operator delete(a1);
+}
+
+// Function: sub_b833 @ 0xb833
+void sub_b833(long a0,long a1)
+{
+  sub_bb46(a0,a1);
+}
+
+// Function: sub_b85d @ 0xb85d
+unsigned long sub_b85d(unsigned long a0)
+{
+  unsigned long v1; // stack - 0x30
+  unsigned long v2; // stack - 0x38
+  unsigned long v3; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  unsigned long v4; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  unsigned long v5; // rax | rdi | stack - 0x18 | stack - 0x20 | stack - 0x28 | stack - 0x40
+  
+  v2 = 0x7fffffffffffffff;
+  v1 = 0x7fffffffffffffff;
+  v3 = a0;
+  v4 = a0;
+  v5 = a0;
+  return *sub_ba0e(&v2,&v1);
+}
+
+// Function: sub_b8de @ 0xb8de
+struct_3 * sub_b8de(struct_3 *a0)
+{
+  return a0;
+}
+
+// Function: sub_b8f0 @ 0xb8f0
+void * sub_b8f0(unsigned long a0,unsigned long a1)
+{
+  if (0x8000000000000000 <= a1)
+    std::__throw_bad_alloc(); // no-return
+  return operator new(a1);
+}
+
+// Function: sub_b941 @ 0xb941
+long sub_b941(unsigned long a0,unsigned long a1,unsigned long a2,unsigned long a3)
+{
+  void *v1; // r12 | rax
+  long v2; // rax | rbx
+  void *v3; // rax
+  
+  v1 = (void *)sub_bb83(a2);
+  v2 = sub_bb83(a1);
+  v3 = (void *)sub_bb83(a0);
+  return sub_bb95(v3,v2,v1,a3);
+}
+
+// Function: sub_b9a8 @ 0xb9a8
+void sub_b9a8(unsigned long *a0,unsigned long a1)
+{
+  unsigned long v1; // rsi | stack - 0x18
+  unsigned long *v2; // rax | rdi | stack - 0x10
+  
+  v1 = a1;
+  v2 = a0;
+  *v2 = *(unsigned long *)sub_bbe8(&v1);
+}
+
+// Function: sub_b9d5 @ 0xb9d5
+unsigned long sub_b9d5(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  return sub_bbfa(a0,a1,a2);
+}
+
+// Function: sub_ba0e @ 0xba0e
+unsigned long * sub_ba0e(unsigned long *a0,unsigned long *a1) // return-dupe
+{
+  if (*a1 < *a0)
+    return a1;
+  return a0;
+}
+
+// Function: sub_ba3d @ 0xba3d
+unsigned long sub_ba3d(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  unsigned long v1; // rax | rbx
+  unsigned long v2; // rax | rcx
+  
+  v1 = sub_bc2b(a1);
+  v2 = sub_bc2b(a0);
+  return sub_bc3d(v2,v1,a2);
+}
+
+// Function: sub_ba8c @ 0xba8c
+unsigned long sub_ba8c(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  unsigned long v1; // rax | rbx
+  unsigned long v2; // rax | rcx
+  
+  v1 = sub_bc2b(a1);
+  v2 = sub_bc2b(a0);
+  return sub_bcab(v2,v1,a2);
+}
+
+// Function: sub_badc @ 0xbadc
+void * sub_badc(unsigned long a0,unsigned long a1)
+{
+  if (a1 <= 0x1ffffffffffffff)
+    return operator new(a1 << 6);
+  if (0x400000000000000 <= a1)
+    std::__throw_bad_array_new_length(); // no-return
+  std::__throw_bad_alloc(); // no-return
+}
+
+// Function: sub_bb46 @ 0xbb46
+void sub_bb46(long a0,long a1)
+{
+  long v1; // rax | rdi | stack - 0x10
+  
+  for (v1 = a0; v1 != a1; v1 = v1 + 0x40) {
+    sub_bd2b(sub_bd19(v1));
+  }
+}
+
+// Function: sub_bb83 @ 0xbb83
+unsigned long sub_bb83(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_bb95 @ 0xbb95
+long sub_bb95(void *a0,long a1,void *a2)
+{
+  long n; // rax | rdx | stack - 0x10
+  
+  n = a1 - (long)a0;
+  if (1 <= n)
+    memmove(a2,a0,n);
+  return (long)a2 + n;
+}
+
+// Function: sub_bbe8 @ 0xbbe8
+void * sub_bbe8(void *a0)
+{
+  return a0;
+}
+
+// Function: sub_bbfa @ 0xbbfa
+unsigned long sub_bbfa(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  return sub_bd4a(a0,a1,a2);
+}
+
+// Function: sub_bc2b @ 0xbc2b
+unsigned long sub_bc2b(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_bc3d @ 0xbc3d
+unsigned long sub_bc3d(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  unsigned long *v1; // r12 | rax | rdx
+  long v2; // rax | rbx
+  unsigned long v3; // rax | rdx | stack - 0x30
+  unsigned long v4; // rax | rsi | stack - 0x28
+  unsigned long v5; // rax | rdi | stack - 0x20
+  
+  v3 = a2;
+  v4 = a1;
+  v5 = a0;
+  v1 = (unsigned long *)sub_bd99(a2);
+  v2 = sub_bd99(v4);
+  v1 = sub_bdab((void *)sub_bd99(v5),v2,v1);
+  return sub_bddc(&v3,v1);
+}
+
+// Function: sub_bcab @ 0xbcab
+unsigned long sub_bcab(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  long v1; // r12 | rax | rdx
+  long v2; // rax | rbx
+  unsigned long v3; // rax | rdx | stack - 0x30
+  unsigned long v4; // rax | rsi | stack - 0x28
+  unsigned long v5; // rax | rdi | stack - 0x20
+  
+  v3 = a2;
+  v4 = a1;
+  v5 = a0;
+  v1 = sub_bd99(a2);
+  v2 = sub_bd99(v4);
+  v1 = sub_bdf2((void *)sub_bd99(v5),v2,v1);
+  return sub_bddc(&v3,v1);
+}
+
+// Function: sub_bd19 @ 0xbd19
+unsigned long sub_bd19(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_bd2b @ 0xbd2b
+void sub_bd2b(long a0)
+{
+  sub_943c(a0);
+}
+
+// Function: sub_bd4a @ 0xbd4a
+unsigned long sub_bd4a(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  unsigned long v1; // rax | rbx
+  unsigned long v2; // rax | rcx
+  
+  v1 = sub_be23(a1);
+  v2 = sub_be23(a0);
+  return sub_be49(v2,v1,a2);
+}
+
+// Function: sub_bd99 @ 0xbd99
+unsigned long sub_bd99(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_bdab @ 0xbdab
+unsigned long * sub_bdab(void *a0,long a1,unsigned long *a2)
+{
+  return sub_beb7(a0,a1,a2);
+}
+
+// Function: sub_bddc @ 0xbddc
+unsigned long sub_bddc(unsigned long a0,unsigned long a1)
+{
+  return a1;
+}
+
+// Function: sub_bdf2 @ 0xbdf2
+long sub_bdf2(void *a0,long a1,long a2)
+{
+  return sub_bee8(a0,a1,a2);
+}
+
+// Function: sub_be23 @ 0xbe23
+unsigned long sub_be23(unsigned long a0)
+{
+  unsigned long v1; // rax
+  unsigned long v2; // rdi | stack - 0x10
+  
+  v2 = a0;
+  v1 = sub_bf1a(&v2);
+  return sub_bf2f(v1);
+}
+
+// Function: sub_be49 @ 0xbe49
+unsigned long sub_be49(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  char *v1; // r12 | rax | rdx
+  long v2; // rax | rbx
+  unsigned long v3; // rax | rdx | stack - 0x30
+  unsigned long v4; // rax | rsi | stack - 0x28
+  unsigned long v5; // rax | rdi | stack - 0x20
+  
+  v3 = a2;
+  v4 = a1;
+  v5 = a0;
+  v1 = (char *)sub_bb83(a2);
+  v2 = sub_bb83(v4);
+  v1 = sub_bf41((void *)sub_bb83(v5),v2,v1);
+  return sub_bf72(&v3,v1);
+}
+
+// Function: sub_beb7 @ 0xbeb7
+unsigned long * sub_beb7(void *a0,long a1,unsigned long *a2)
+{
+  return sub_bf88(a0,a1,a2);
+}
+
+// Function: sub_bee8 @ 0xbee8
+long sub_bee8(void *a0,long a1,long a2)
+{
+  return sub_c010(a0,a1,a2);
+}
+
+// Function: sub_bf1a @ 0xbf1a
+unsigned long sub_bf1a(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_bf2f @ 0xbf2f
+unsigned long sub_bf2f(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_bf41 @ 0xbf41
+char * sub_bf41(void *a0,long a1,char *a2)
+{
+  return sub_c0af(a0,a1,a2);
+}
+
+// Function: sub_bf72 @ 0xbf72
+unsigned long sub_bf72(unsigned long a0,unsigned long a1)
+{
+  return a1;
+}
+
+// Function: sub_bf88 @ 0xbf88
+unsigned long * sub_bf88(void *a0,long a1,unsigned long *a2)
+{
+  long v1; // rax | stack - 0x10
+  
+  v1 = a1 - (long)a0 >> 3;
+  if (2 <= v1) // branch-flip
+    memmove(a2,a0,v1 * 8);
+  else if (v1 == 1)
+    sub_c0e0(a2,a0);
+  return &a2[v1];
+}
+
+// Function: sub_c010 @ 0xc010
+long sub_c010(void *a0,long a1,long a2)
+{
+  long v1; // rax | stack - 0x10
+  
+  v1 = a1 - (long)a0 >> 3;
+  if (2 <= v1) // branch-flip
+    memmove((void *)(v1 * -8 + a2),a0,v1 * 8);
+  else if (v1 == 1)
+    sub_c0e0((unsigned long *)(a2 + -8),a0);
+  return a2 + v1 * -8;
+}
+
+// Function: sub_c0af @ 0xc0af
+char * sub_c0af(void *a0,long a1,char *a2)
+{
+  return sub_c101(a0,a1,a2);
+}
+
+// Function: sub_c0e0 @ 0xc0e0
+void sub_c0e0(unsigned long *a0,unsigned long *a1)
+{
+  *a0 = *a1;
+}
+
+// Function: sub_c101 @ 0xc101
+char * sub_c101(void *a0,long a1,char *a2)
+{
+  long n; // rax | rdx | stack - 0x10
+  
+  n = a1 - (long)a0;
+  if (2 <= n) // branch-flip
+    memmove(a2,a0,n);
+  else if (n == 1)
+    sub_c175(a2,a0);
+  return &a2[n];
+}
+
+// Function: sub_c175 @ 0xc175
+void sub_c175(char *a0,void *a1)
+{
+  *a0 = *(char *)sub_c1a1(a1);
+}
+
+// Function: sub_c1a1 @ 0xc1a1
+void * sub_c1a1(void *a0)
+{
+  return a0;
+}
+
+// Function: sub_c1b3 @ 0xc1b3
+void sub_c1b3(void *a0)
+{
+  std::__cxx11::basic_string::operator=(0x163e0,a0);
+}
+
+// Function: sub_c1dc @ 0xc1dc
+void sub_c1dc(unsigned long a0)
+{
+  std::__cxx11::basic_string::operator+=(0x163e0,a0);
+}
+
+// Function: sub_c205 @ 0xc205
+void sub_c205(void)
+{
+  system("clear");
+}
+
+// Function: sub_c21f @ 0xc21f
+void sub_c21f(void)
+{
+  std::operator<<(_ZSt4cout,"======================================================================================================================\n");
+  std::operator<<(_ZSt4cout,"||******************************************************************************************************************||\n");
+  std::operator<<(_ZSt4cout,"======================================================================================================================\n");
+  std::operator<<(_ZSt4cout,"||                                                                                                                  ||\n");
+  std::operator<<(_ZSt4cout,"||     _____    __          __  _       ____            _    _____ _                     ____        _   _          ||\n");
+  std::operator<<(_ZSt4cout,"||    |  __ \\   \\ \\        / / | |     |  _ \\          | |  / ____| |                   |  _ \\      | | | |         ||\n");
+  std::operator<<(_ZSt4cout,"||    | |  | |_ _\\ \\  /\\  / /__| |__   | |_) | __ _  __| | | |    | |__   ___  ___ ___  | |_) | ___ | |_| |         ||\n");
+  std::operator<<(_ZSt4cout,"||    | |  | | \'__\\ \\/  \\/ / _ \\ \'_ \\  |  _ < / _` |/ _` | | |    | \'_ \\ / _ \\/ __/ __| |  _ < / _ \\| __| |         ||\n");
+  std::operator<<(_ZSt4cout,"||    | |__| | |   \\  /\\  /  __/ |_) | | |_) | (_| | (_| | | |____| | | |  __/\\__ \\__ \\ | |_) | (_) | |_|_|         ||\n");
+  std::operator<<(_ZSt4cout,"||    |_____/|_|    \\/  \\/ \\___|_.__/  |____/ \\__,_|\\__,_|  \\_____|_| |_|\\___||___/___/ |____/ \\___/ \\__(_)         ||\n");
+  std::operator<<(_ZSt4cout,"||                                                                                                                  ||\n");
+  std::operator<<(_ZSt4cout,"======================================================================================================================\n");
+  std::operator<<(_ZSt4cout,"||******************************************************************************************************************||\n");
+  std::operator<<(_ZSt4cout,"======================================================================================================================\n");
+  std::operator<<(_ZSt4cout,"\n");
+}
+
+// Function: sub_c3a1 @ 0xc3a1
+void sub_c3a1(char a0)
+{
+  switch(a0) {
+    case 0x42:
+      fflush(stdout);
+      system("echo -n ♝");
+      break;
+    case 0x4b:
+      fflush(stdout);
+      system("echo -n ♚");
+      break;
+    case 0x4e:
+      fflush(stdout);
+      system("echo -n ♞");
+      break;
+    case 0x50:
+      fflush(stdout);
+      system("echo -n ♟");
+      break;
+    case 0x51:
+      fflush(stdout);
+      system("echo -n ♛");
+      break;
+    case 0x52:
+      fflush(stdout);
+      system("echo -n ♜");
+      break;
+    case 0x62:
+      fflush(stdout);
+      system("echo -n ♗");
+      break;
+    case 0x6b:
+      fflush(stdout);
+      system("echo -n ♔");
+      break;
+    case 0x6e:
+      fflush(stdout);
+      system("echo -n ♘");
+      break;
+    case 0x70:
+      fflush(stdout);
+      system("echo -n ♙");
+      break;
+    case 0x71:
+      fflush(stdout);
+      system("echo -n ♕");
+      break;
+    case 0x72:
+      fflush(stdout);
+      system("echo -n ♖");
+    
+  }
+}
+
+// Function: sub_c57c @ 0xc57c
+void sub_c57c(void)
+{
+  std::operator<<(_ZSt4cout,"Commands: (N)ew game\t(M)ove \t(Q)uit \n");
+}
+
+// Function: sub_c5a0 @ 0xc5a0
+void sub_c5a0(void)
+{
+  std::ostream::operator<<(std::operator<<(_ZSt4cout,0x163e0),dat_15fd0);
+  std::__cxx11::basic_string::operator=(0x163e0,0x11a36);
+}
+
+// Function: sub_c5ef @ 0xc5ef
+void sub_c5ef(int a0,long a1,long a2,long a3)
+{
+  bool v1; // tmp
+  int v2; // stack - 0x1c
+  int v3; // eax | stack - 0x18
+  int v4; // eax | stack - 0x14
+  int v5; // eax | stack - 0x10
+  
+  for (v2 = 0; v2 < 3; v2 = v2 + 1) {
+    for (v3 = 0; v3 <= 3; v3 = v3 + 1) {
+      v1 = 0;
+      for (v4 = 0; v4 < 6; v4 = v4 + 1) {
+        if ((v2 != 1) || (v4 != 2)) {
+          if ((v2 == 1) && v4 == 3 && (v1) && (a1 == 0x11a37))
+            std::operator<<(_ZSt4cout,a2);
+          else {
+            std::operator<<(_ZSt4cout,a1);
+          }
+        }
+        else if (sub_586a(a3,a0,v3 * 2) != ' ') { // branch-flip
+          sub_c3a1(sub_586a(a3,a0,v3 * 2));
+          v1 = 1;
+        }
+        else {
+          std::operator<<(_ZSt4cout,a1);
+        }
+      }
+      v1 = 0;
+      for (v5 = 0; v5 < 6; v5 = v5 + 1) {
+        if ((v2 != 1) || (v5 != 2)) {
+          if (((v2 == 1) && v5 == 3 && (v1)) && (a2 == 0x11a37))
+            std::operator<<(_ZSt4cout,a1);
+          else {
+            std::operator<<(_ZSt4cout,a2);
+          }
+        }
+        else if (sub_586a(a3,a0,v3 * 2 + 1) != ' ') { // branch-flip
+          sub_c3a1(sub_586a(a3,a0,v3 * 2 + 1));
+          v1 = 1;
+        }
+        else {
+          std::operator<<(_ZSt4cout,a2);
+        }
+      }
+    }
+    if (v2 == 1)
+      std::ostream::operator<<(std::operator<<(_ZSt4cout,"   "),a0 + 1);
+    std::operator<<(_ZSt4cout,"\n");
+  }
+}
+
+// Function: sub_c853 @ 0xc853
+void sub_c853(struct_0 *a0) // ternary x2
+{
+  long v1; // rdx
+  char v2; // al
+  bool v3; // zf
+  unsigned long v4; // rax
+  unsigned long v5; // rax | rbx | rdx
+  char *v6; // rax
+  unsigned long v7; // rbx | rdx | stack - 0x58
+  long v8; // stack - 0x69
+  char v9 [40]; // stack - 0x48
+  unsigned int v10; // eax | ebx | stack - 0x68
+  unsigned int v11; // eax | ebx | stack - 0x64
+  unsigned long v12; // rax | stack - 0x60
+  unsigned long v13; // rax | rdx | stack - 0x58 | stack - 0x60
+  char *v14; // rax | stack - 0x50
+  
+  if (sub_98ee(&a0->field_0x0[0x40])) {
+    std::operator<<(_ZSt4cout,"Last moves:\n");
+    v13 = sub_98ee(&a0->field_0x0[0x40]);
+    v12 = v13;
+    if (6 <= v13)
+      v13 = 5;
+    v14 = &v8;
+    std::__cxx11::basic_string::basic_string(v9,0x11a36,&v8);
+    sub_9ad4(&v8);
+    while (v7 = v13 - 1, v13) {
+      v13 = v7;
+      if (v12 <= 9)
+        std::__cxx11::basic_string::operator=(v9," ");
+      v5 = std::operator<<(_ZSt4cout,v9);
+      v5 = std::operator<<(std::ostream::operator<<(v5,v12)," ..... ");
+      v1 = v12 - 1;
+      v4 = std::__cxx11::basic_string::c_str(sub_991c(&a0->field_0x0[0x40],v1));
+      v5 = std::operator<<(std::operator<<(v5,v4)," | ");
+      v1 = v12 - 1;
+      v4 = std::__cxx11::basic_string::c_str(sub_991c(&a0->field_0x0[0x40],v1) + 0x20);
+      std::operator<<(std::operator<<(v5,v4),"\n");
+      v12 -= 1;
+    }
+    v13 = v7;
+    std::operator<<(_ZSt4cout,"\n");
+    std::__cxx11::basic_string::~basic_string(v9);
+  }
+  v3 = ((sub_b312((struct_3 *)&a0->field_0x0[0x90])) || (sub_b312((struct_3 *)&a0->field_0x0[0xa8]))) ? 1 : 0;
+  if (v3) {
+    std::operator<<(_ZSt4cout,"---------------------------------------------\n");
+    std::operator<<(_ZSt4cout,"WHITE captured: ");
+    for (v10 = 0; v7 = v10, v7 < (unsigned long)sub_b312((struct_3 *)&a0->field_0x0[0x90]); v10 = v10 + 1) {
+      v2 = *(char *)sub_cdbc(&a0->field_0x0[0x90],v10);
+      std::operator<<(std::operator<<(_ZSt4cout,(int)v2)," ");
+    }
+    std::operator<<(_ZSt4cout,"\n");
+    std::operator<<(_ZSt4cout,"black captured: ");
+    for (v11 = 0; v7 = v11, v7 < (unsigned long)sub_b312((struct_3 *)&a0->field_0x0[0xa8]); v11 = v11 + 1) {
+      v2 = *(char *)sub_cdbc(&a0->field_0x0[0xa8],v11);
+      std::operator<<(std::operator<<(_ZSt4cout,(int)v2)," ");
+    }
+    std::operator<<(_ZSt4cout,"\n");
+    std::operator<<(_ZSt4cout,"---------------------------------------------\n");
+  }
+  v5 = std::operator<<(_ZSt4cout,"Current turn: ");
+  v6 = (sub_8bb6(a0)) ? "BLACK (lower case)" : "WHITE (upper case)"; // branch-flip
+  std::operator<<(std::operator<<(v5,v6),"\n\n");
+}
+
+// Function: sub_ccce @ 0xccce
+unsigned long sub_ccce(long a0)
+{
+  unsigned int v1; // eax | stack - 0xc
+  
+  std::operator<<(_ZSt4cout,"   A     B     C     D     E     F     G     H\n\n");
+  for (v1 = 7; 0 <= (int)v1; v1 = v1 - 1) {
+    if (v1 & 1) // branch-flip
+      sub_c5ef(v1," ",0x11a37,a0);
+    else {
+      sub_c5ef(v1,0x11a37," ",a0);
+    }
+  }
+  return std::operator<<(_ZSt4cout,"\n   A     B     C     D     E     F     G     H\n");
+}
+
+// Function: sub_cd70 @ 0xcd70
+void sub_cd70(void)
+{
+  std::__cxx11::basic_string::basic_string(0x163e0);
+  __cxa_atexit(dat_15fd8,0x163e0,0x16008);
+}
+
+// Function: _INIT_1 @ 0xcdad
+void _INIT_1(void)
+{
+  sub_cd70();
+}
+
+// Function: sub_cdbc @ 0xcdbc
+long sub_cdbc(long *a0,long a1)
+{
+  return a1 + *a0;
+}
+
+// Function: sub_cddc @ 0xcddc
+unsigned int sub_cddc(unsigned long a0,unsigned long a1,struct_12 *a2,struct_11 *a3,char *a4)
+{
+  bool v1; // zf
+  char v2; // al | stack - 0xfb
+  char v3; // al | stack - 0xfa
+  char v4; // al | stack - 0xf9
+  int v5; // eax | ebx | ecx | edx
+  unsigned int v6; // eax | esi
+  unsigned long v7; // r12 | ram 0x16400 | rax | rbx | rdx
+  int v8; // eax | edx
+  int v9; // eax | edx
+  unsigned int v10; // ebx
+  unsigned int v11; // eax | ebx
+  char v12 [32]; // stack - 0xd8
+  char v13 [152]; // al | stack - 0xb8
+  int v14; // eax | ecx | edx | stack - 0xe0
+  int v15; // edx | stack - 0xe8
+  int v16; // eax | ecx | edx | stack - 0x118
+  int v17; // eax | edx | stack - 0x114
+  int v18; // eax | ecx | edx | stack - 0x110
+  int v19; // eax | edx | stack - 0x10c
+  bool v20; // al | bl | stack - 0xfc
+  int v21; // eax | stack - 0xe4
+  unsigned int v22; // edx | stack - 0xdc
+  
+  v20 = 0;
+  v19 = a0 >> 0x20;
+  v18 = a0;
+  v2 = sub_586a(dat_16400,a0 & 0xffffffff,v19);
+  v5 = toupper(v2);
+  v16 = a1;
+  v17 = a1 >> 0x20;
+  switch(v5) {
+    case 0x42:
+      v8 = -(v16 - v18);
+      v5 = v16 - v18;
+      if (0 <= v8)
+        v5 = v8;
+      v9 = -(v17 - v19);
+      v8 = v17 - v19;
+      if (0 <= v9)
+        v8 = v9;
+      if ((v5 == v8) && (v3 = sub_7938(dat_16400,a0,a1,2), v3))
+        v20 = 1;
+      break;
+    case 0x4b:
+      if (v16 != v18) { // branch-flip
+label_d6a0:
+        if (v17 == v19) {
+          v8 = -(v16 - v18);
+          v5 = v16 - v18;
+          if (0 <= v8)
+            v5 = v8;
+          if (v5 == 1) goto label_da4c;
+        }
+        v8 = -(v16 - v18);
+        v5 = v16 - v18;
+        if (0 <= v8)
+          v5 = v8;
+        if (v5 == 1) {
+          v8 = -(v17 - v19);
+          v5 = v17 - v19;
+          if (0 <= v8)
+            v5 = v8;
+          if (v5 == 1) goto label_da4c;
+        }
+        if (v16 == v18) {
+          v8 = -(v17 - v19);
+          v5 = v17 - v19;
+          if (0 <= v8)
+            v5 = v8;
+          if (v5 == 2) {
+            v3 = sub_893a(dat_16400,NULL);
+            if (v3 == '\x01')
+              return 0;
+            v3 = sub_7938(dat_16400,a0,a1,0);
+            v7 = dat_16400;
+            if (!v3)
+              return 0;
+            if (v17 <= v19) { // branch-flip
+              v3 = sub_582c(v7,2,sub_397a(v2));
+              v7 = dat_16400;
+              if (!v3) {
+                std::__cxx11::basic_string::basic_string(v13,"Castling to the queen side is not allowed.\n",&v14);
+                sub_c1b3(v13);
+                std::__cxx11::basic_string::~basic_string(v13);
+                sub_9ad4(&v14);
+                return 0;
+              }
+              v6 = sub_8bb6(dat_16400);
+              sub_632e(v13,v7,a0 & 0xffffffff,v19 + -1,v6,NULL);
+              if (!v13[0]) {
+                a3->field_0x0 = 1;
+                a3->field_0x4 = v18;
+                a3->field_0x8 = v19 + -4;
+                a3->field_0xc = v16;
+                a3->field_0x10 = v19 + -1;
+                v20 = 1;
+              }
+            }
+            else {
+              v3 = sub_582c(v7,3,sub_397a(v2));
+              v7 = dat_16400;
+              if (!v3) {
+                std::__cxx11::basic_string::basic_string(v13,"Castling to the king side is not allowed.\n",&v14);
+                sub_c1b3(v13);
+                std::__cxx11::basic_string::~basic_string(v13);
+                sub_9ad4(&v14);
+                return 0;
+              }
+              v6 = sub_8bb6(dat_16400);
+              sub_632e(v13,v7,a0 & 0xffffffff,v19 + 1,v6,NULL);
+              if (!v13[0]) {
+                a3->field_0x0 = 1;
+                a3->field_0x4 = v18;
+                a3->field_0x8 = v19 + 3;
+                a3->field_0xc = v16;
+                a3->field_0x10 = v19 + 1;
+                v20 = 1;
+              }
+            }
+          }
+        }
+      }
+      else {
+        v8 = -(v17 - v19);
+        v5 = v17 - v19;
+        if (0 <= v8)
+          v5 = v8;
+        if (v5 != 1) goto label_d6a0;
+label_da4c:
+        v20 = 1;
+      }
+      break;
+    case 0x4e:
+      v8 = -(v16 - v18);
+      v5 = v16 - v18;
+      if (0 <= v8)
+        v5 = v8;
+      if (v5 == 2) {
+        v8 = -(v17 - v19);
+        v5 = v17 - v19;
+        if (0 <= v8)
+          v5 = v8;
+        if (v5 == 1) {
+          v20 = 1;
+          break;
+        }
+      }
+      v8 = -(v16 - v18);
+      v5 = v16 - v18;
+      if (0 <= v8)
+        v5 = v8;
+      if (v5 == 1) {
+        v8 = -(v17 - v19);
+        v5 = v17 - v19;
+        if (0 <= v8)
+          v5 = v8;
+        if (v5 == 2)
+          v20 = 1;
+      }
+      break;
+    case 0x50:
+      if (v17 != v19) { // branch-flip
+        if (((sub_39a8(v2)) && (v18 == 4)) && (v16 == 5)) {
+          v8 = -(v17 - v19);
+          v5 = v17 - v19;
+          if (0 <= v8)
+            v5 = v8;
+          if (v5 != 1) goto label_d0c7;
+label_d109:
+          v1 = 1;
+        }
+        else {
+label_d0c7:
+          if (((sub_39cc(v2)) && (v18 == 3)) && (v16 == 2)) {
+            v8 = -(v17 - v19);
+            v5 = v17 - v19;
+            if (0 <= v8)
+              v5 = v8;
+            if (v5 == 1) goto label_d109;
+          }
+          v1 = 0;
+        }
+        if (v1) {
+          sub_8ef2(v12,dat_16400);
+          v7 = dat_16400;
+          std::__cxx11::basic_string::basic_string(v13,v12);
+          sub_8c08(v7,v13,&v15,&v14,NULL);
+          std::__cxx11::basic_string::~basic_string(v13);
+          v3 = sub_586a(dat_16400,v14,v22);
+          if (toupper(v3) != 0x50) { // branch-flip
+            v10 = 0;
+            v1 = 0;
+          }
+          else {
+            v8 = -(v14 - v15);
+            v5 = v14 - v15;
+            if (0 <= v8)
+              v5 = v8;
+            if (v5 == 2) {
+              v8 = -(v21 - v19);
+              v5 = v21 - v19;
+              if (0 <= v8)
+                v5 = v8;
+              if (v5 == 1) {
+                std::operator<<(_ZSt4cout,"En passant move!\n");
+                v20 = 1;
+                a2->field_0x0 = 1;
+                a2->field_0x4 = v14;
+                a2->field_0x8 = v22;
+              }
+            }
+            v1 = 1;
+          }
+          std::__cxx11::basic_string::~basic_string(v12);
+          if (!v1)
+            return v10;
+        }
+        else {
+          v8 = -(v17 - v19);
+          v5 = v17 - v19;
+          if (0 <= v8)
+            v5 = v8;
+          if (v5 != 1)
+            return 0;
+          if (((sub_39a8(v2)) && (v16 == v18 + 1)) || ((sub_39cc(v2) && (v16 == v18 + -1))))
+            v1 = 1;
+          else {
+            v1 = 0;
+          }
+          if ((v1) && (v3 = sub_586a(dat_16400,a1 & 0xffffffff,v17), v3 != ' ')) {
+            v20 = 1;
+            std::operator<<(_ZSt4cout,"Pawn captured a piece!\n");
+          }
+        }
+      }
+      else {
+        if (((sub_39a8(v2)) && (v16 == v18 + 1)) || ((sub_39cc(v2) && (v16 == v18 + -1))))
+          v1 = 1;
+        else {
+          v1 = 0;
+        }
+        if (v1) {
+          v3 = sub_586a(dat_16400,a1 & 0xffffffff,v17);
+          if (v3 == ' ')
+            v20 = 1;
+        }
+        else {
+          if (((sub_39a8(v2)) && (v16 == v18 + 2)) || ((sub_39cc(v2) && (v16 == v18 + -2))))
+            v1 = 1;
+          else {
+            v1 = 0;
+          }
+          if (!v1)
+            return 0;
+          if (sub_39a8(v2)) { // branch-flip
+            v3 = sub_586a(dat_16400,v16 + -1,v17);
+            if (((v3 != ' ') || (v3 = sub_586a(dat_16400,a1 & 0xffffffff,v17), v3 != ' ')) || (v18 != 1))
+              v1 = 0;
+            else {
+              v1 = 1;
+            }
+            if (v1)
+              v20 = 1;
+          }
+          else {
+            v3 = sub_586a(dat_16400,v16 + 1,v17);
+            if (((v3 != ' ') || (v3 = sub_586a(dat_16400,a1 & 0xffffffff,v17), v3 != ' ')) || (v18 != 6))
+              v1 = 0;
+            else {
+              v1 = 1;
+            }
+            if (v1)
+              v20 = 1;
+          }
+        }
+      }
+      if (((sub_39a8(v2)) && (v16 == 7)) || ((sub_39cc(v2) && (!v16))))
+        v1 = 1;
+      else {
+        v1 = 0;
+      }
+      if (v1) {
+        std::operator<<(_ZSt4cout,"Pawn must be promoted!\n");
+        *a4 = 1;
+      }
+      break;
+    case 0x51:
+      if ((v16 != v18) || (v17 == v19)) {
+        if ((v16 != v18) && (v17 == v19)) {
+          v3 = sub_7938(dat_16400,a0,a1,1);
+          if (v3)
+            v20 = 1;
+        }
+        else {
+          v8 = -(v16 - v18);
+          v5 = v16 - v18;
+          if (0 <= v8)
+            v5 = v8;
+          v9 = -(v17 - v19);
+          v8 = v17 - v19;
+          if (0 <= v9)
+            v8 = v9;
+          if ((v5 == v8) && (v3 = sub_7938(dat_16400,a0,a1,2), v3))
+            v20 = 1;
+        }
+      }
+      else {
+        v3 = sub_7938(dat_16400,a0,a1,0);
+        if (v3)
+          v20 = 1;
+      }
+      break;
+    case 0x52:
+      if ((v16 != v18) || (v17 == v19)) {
+        if ((v16 != v18) && v17 == v19 && (v3 = sub_7938(dat_16400,a0,a1,1), v3))
+          v20 = 1;
+      }
+      else {
+        v3 = sub_7938(dat_16400,a0,a1,0);
+        if (v3)
+          v20 = 1;
+      }
+      break;
+    default:
+      v7 = std::operator<<(_ZSt4cout,"!!!!Should not reach here. Invalid piece: ");
+      std::operator<<(std::operator<<(v7,(int)v2),"\n\n\n");
+    
+  }
+  if (v20) { // branch-flip
+    v3 = sub_78f6(dat_16400,a1 & 0xffffffff,v17);
+    if (v3) {
+      v4 = sub_586a(dat_16400,a1 & 0xffffffff,v17);
+      v5 = sub_397a(v2);
+      if (v5 == (int)sub_397a(v4)) {
+        std::operator<<(_ZSt4cout,"Position is already taken by a piece of the same color\n");
+        return 0;
+      }
+    }
+    v2 = sub_8970(dat_16400,v2,a0,a1,a2);
+    if (v2 != '\x01') // branch-flip
+      v11 = v20;
+    else {
+      std::operator<<(_ZSt4cout,"Move would put player\'s king in check\n");
+      v11 = 0;
+    }
+  }
+  else {
+    std::operator<<(_ZSt4cout,"Piece is not allowed to move to that square\n");
+    v11 = 0;
+  }
+  return v11;
+}
+
+// Function: sub_dcd1 @ 0xdcd1
+void sub_dcd1(unsigned long a0,unsigned long a1,struct_14 *a2,struct_13 *a3,struct_15 *a4,char a5)
+{
+  char v1; // al
+  int v2; // eax | ebx
+  int v3; // eax
+  unsigned long *v4; // rax
+  char v5 [32]; // stack - 0x68
+  char v6 [40]; // stack - 0x48
+  long v7; // stack - 0x7b
+  unsigned int v8; // stack - 0x94
+  unsigned int v9; // stack - 0x8c
+  char v10; // al | stack - 0x7a
+  char v11; // al | dl | stack - 0x79
+  char *v12; // rax | stack - 0x78
+  char *v13; // rax | stack - 0x70
+  
+  if (a5 != '\x01') {
+    v9 = (unsigned int)(a0 >> 0x20);
+    v10 = sub_586a(dat_16400,a0 & 0xffffffff,v9);
+    v8 = (unsigned int)(a1 >> 0x20);
+    v1 = sub_78f6(dat_16400,a1 & 0xffffffff,v8);
+    if (v1) { // branch-flip
+      v11 = sub_586a(dat_16400,a1 & 0xffffffff,v8);
+      v2 = sub_397a(v10);
+      v3 = sub_397a(v11);
+      if (v2 == v3) {
+        std::operator<<(_ZSt4cout,"Error. We should not be making this move\n");
+        v4 = (unsigned long *)__cxa_allocate_exception(8);
+        *v4 = (unsigned long)"Error. We should not be making this move";
+        __cxa_throw(v4,_ZTIPKc,0); // no-return
+      }
+      sub_39f0(v5,v11);
+      sub_10bcf(v6,v5," captured!\n");
+      sub_c1b3(v6);
+      std::__cxx11::basic_string::~basic_string(v6);
+      std::__cxx11::basic_string::~basic_string(v5);
+    }
+    else if (a2->field_0x0 == '\x01') {
+      v12 = &v7;
+      std::__cxx11::basic_string::basic_string(v6,"Pawn captured by \"en passant\" move!\n",&v7);
+      sub_c1b3(v6);
+      std::__cxx11::basic_string::~basic_string(v6);
+      sub_9ad4(&v7);
+    }
+    if (a3->field_0x0 == '\x01') {
+      v13 = &v7;
+      std::__cxx11::basic_string::basic_string(v6,"Castling applied!\n",&v7);
+      sub_c1b3(v6);
+      std::__cxx11::basic_string::~basic_string(v6);
+      sub_9ad4(&v7);
+    }
+  }
+  sub_4f58(dat_16400,a0,a1,a2,a3,a4);
+}
+
+// Function: sub_e04a @ 0xe04a
+void sub_e04a(void)
+{
+  void *v1; // ram 0x16400 | rax | rbx
+  
+  v1 = dat_16400;
+  if ((dat_16400) && (dat_16400)) {
+    sub_4dea(dat_16400);
+    operator delete(v1);
+  }
+  v1 = operator new((unsigned long)0x1038);
+  sub_3b42(v1);
+  dat_16400 = v1;
+}
+
+// Function: sub_e0d1 @ 0xe0d1
+void sub_e0d1(void) // return-dupe
+{
+  char v1; // al
+  char v2; // stack - 0x59
+  char v3 [40]; // stack - 0x48
+  char *v4; // rax | stack - 0x58
+  char *v5; // rax | stack - 0x50
+  
+  v1 = sub_5812(dat_16400);
+  if (!v1) {
+    v4 = &v2;
+    std::__cxx11::basic_string::basic_string(v3,"Undo is not possible now!\n",&v2);
+    sub_c1b3(v3);
+    std::__cxx11::basic_string::~basic_string(v3);
+    sub_9ad4(&v2);
+    return;
+  }
+  sub_53c2(dat_16400);
+  v5 = &v2;
+  std::__cxx11::basic_string::basic_string(v3,"Last move was undone\n",&v2);
+  sub_c1b3(v3);
+  std::__cxx11::basic_string::~basic_string(v3);
+  sub_9ad4(&v2);
+}
+
+// Function: sub_e25e @ 0xe25e
+void sub_e25e(unsigned long a0)
+{
+  bool v1; // zf
+  unsigned long v2; // rax
+  unsigned long v3; // rsi
+  char v4; // al
+  char v5; // al | stack - 0x1a2
+  int v6; // eax
+  long v7; // rax | rdx
+  char v8 [32]; // stack - 0xe8
+  char v9 [32]; // stack - 0xc8
+  char v10 [16]; // stack - 0x108
+  char v11 [40]; // stack - 0x48
+  char v12 [32]; // stack - 0xa8
+  char v13 [32]; // stack - 0x88
+  unsigned short v14; // al | stack - 0x1a3
+  unsigned long v15; // stack - 0x114
+  long v16; // stack - 0x1a7
+  char v17 [32]; // stack - 0x68
+  char v18; // al | r8b | stack - 0x1a6
+  char v19; // al | stack - 0x1a5
+  char v20; // al | stack - 0x1a4
+  char v21; // al | stack - 0x1a1
+  long v22; // rax | rdx | stack - 0x1a0
+  char *v23; // rax | stack - 0x198
+  char *v24; // rax | stack - 0x190
+  char *v25; // rax | stack - 0x188
+  char *v26; // rax | stack - 0x180
+  char *v27; // rax | stack - 0x178
+  char *v28; // rax | stack - 0x170
+  char *v29; // rax | stack - 0x168
+  char *v30; // rax | stack - 0x160
+  char *v31; // rax | stack - 0x158
+  char *v32; // rax | stack - 0x150
+  char *v33; // rax | stack - 0x148
+  char *v34; // rax | stack - 0x140
+  char *v35; // rax | stack - 0x138
+  char *v36; // rax | stack - 0x130
+  int v37; // eax | ecx | stack - 0x124
+  int v38; // eax | edx | stack - 0x120
+  int v39; // eax | edx | stack - 0x11c
+  int v40; // eax | edx | stack - 0x118
+  unsigned int v41; // stack - 0x10c
+  unsigned int v42; // stack - 0xf8
+  
+  std::__cxx11::basic_string::basic_string(v8);
+  std::operator<<(_ZSt4cout,"Choose piece to be moved. (example: A1 or b2): ");
+  std::__cxx11::basic_string::basic_string(v9);
+  if (std::__cxx11::basic_string::length(a0)) { // branch-flip
+    std::__cxx11::basic_string::operator+=(v9,(int)*(char *)std::__cxx11::basic_string::operator[](a0,0));
+    std::__cxx11::basic_string::operator+=(v9,(int)*(char *)std::__cxx11::basic_string::operator[](a0,1));
+  }
+  else {
+    std::getline(_ZSt3cin,v9);
+  }
+  if (3 <= (unsigned long)std::__cxx11::basic_string::length(v9)) {
+    v23 = v10;
+    std::__cxx11::basic_string::basic_string(v11,"You should type only two characters (column and row)\n",v10);
+    sub_c1b3(v11);
+    std::__cxx11::basic_string::~basic_string(v11);
+    sub_9ad4(v10);
+    std::__cxx11::basic_string::~basic_string(v9); // return-dupe
+    std::__cxx11::basic_string::~basic_string(v8);
+    return;
+  }
+  v38 = *(char *)std::__cxx11::basic_string::operator[](v9,0);
+  v37 = *(char *)std::__cxx11::basic_string::operator[](v9,1);
+  v38 = toupper(v38);
+  if ((v38 <= 0x40) || (0x49 <= v38)) {
+    v24 = v10;
+    std::__cxx11::basic_string::basic_string(v11,"Invalid column.\n",v10);
+    sub_c1b3(v11);
+    std::__cxx11::basic_string::~basic_string(v11);
+    sub_9ad4(v10);
+    std::__cxx11::basic_string::~basic_string(v9);
+    std::__cxx11::basic_string::~basic_string(v8);
+    return;
+  }
+  if ((v37 <= 0x2f) || (0x39 <= v37)) {
+    v25 = v10;
+    std::__cxx11::basic_string::basic_string(v11,"Invalid row.\n",v10);
+    sub_c1b3(v11);
+    std::__cxx11::basic_string::~basic_string(v11);
+    sub_9ad4(v10);
+    std::__cxx11::basic_string::~basic_string(v9);
+    std::__cxx11::basic_string::~basic_string(v8);
+    return;
+  }
+  v19 = sub_586a(dat_16400,v37 + -0x31,v38 + -0x41);
+  std::operator<<(_ZSt4cout,"Piece is ");
+  sub_c3a1(v19);
+  std::operator<<(_ZSt4cout,"\n");
+  std::__cxx11::basic_string::operator+=(v8,(int)v19);
+  std::__cxx11::basic_string::operator+=(v8,(int)(char)v38);
+  std::__cxx11::basic_string::operator+=(v8,(int)(char)v37);
+  std::__cxx11::basic_string::operator+=(v8,"-");
+  v38 -= 0x41;
+  v37 -= 0x31;
+  if (v19 == ' ') {
+    v26 = v10;
+    std::__cxx11::basic_string::basic_string(v11,"You picked an EMPTY square.\n",v10);
+    sub_c1b3(v11);
+    std::__cxx11::basic_string::~basic_string(v11);
+    sub_9ad4(v10);
+    std::__cxx11::basic_string::~basic_string(v9);
+    std::__cxx11::basic_string::~basic_string(v8);
+    return;
+  }
+  v6 = sub_8bb6(dat_16400);
+  if (v6) { // branch-flip
+    v4 = sub_39cc(v19);
+    if (!v4) {
+      v28 = v10;
+      std::__cxx11::basic_string::basic_string(v11,"It is BLACK\'s turn and you picked a WHITE piece\n",v10);
+      sub_c1b3(v11);
+      std::__cxx11::basic_string::~basic_string(v11);
+      sub_9ad4(v10);
+      std::__cxx11::basic_string::~basic_string(v9);
+      std::__cxx11::basic_string::~basic_string(v8);
+      return;
+    }
+  }
+  else {
+    v4 = sub_39a8(v19);
+    if (!v4) {
+      v27 = v10;
+      std::__cxx11::basic_string::basic_string(v11,"It is WHITE\'s turn and you picked a BLACK piece\n",v10);
+      sub_c1b3(v11);
+      std::__cxx11::basic_string::~basic_string(v11);
+      sub_9ad4(v10);
+      std::__cxx11::basic_string::~basic_string(v9);
+      std::__cxx11::basic_string::~basic_string(v8);
+      return;
+    }
+  }
+  std::operator<<(_ZSt4cout,"Move to: ");
+  std::__cxx11::basic_string::basic_string(v12);
+  if (std::__cxx11::basic_string::length(a0)) { // branch-flip
+    std::__cxx11::basic_string::operator+=(v12,(int)*(char *)std::__cxx11::basic_string::operator[](a0,2));
+    std::__cxx11::basic_string::operator+=(v12,(int)*(char *)std::__cxx11::basic_string::operator[](a0,3));
+  }
+  else {
+    std::getline(_ZSt3cin,v12);
+  }
+  if (3 <= (unsigned long)std::__cxx11::basic_string::length(v12)) { // branch-flip
+    v29 = v10;
+    std::__cxx11::basic_string::basic_string(v11,"You should type only two characters (column and row)\n",v10);
+    sub_c1b3(v11);
+    std::__cxx11::basic_string::~basic_string(v11);
+    sub_9ad4(v10);
+  }
+  else {
+    v40 = *(char *)std::__cxx11::basic_string::operator[](v12,0);
+    v39 = *(char *)std::__cxx11::basic_string::operator[](v12,1);
+    v40 = toupper(v40);
+    v7 = dat_16400 + 0x40;
+    v22 = sub_98ee(v7);
+    v30 = v10;
+    std::__cxx11::basic_string::basic_string(v13,0x11f0b,v10);
+    sub_9ad4(v10);
+    v6 = v19;
+    std::__cxx11::basic_string::operator+=(v13,(int)(char)tolower(v6));
+    std::__cxx11::basic_string::operator+=(v13,(int)*(char *)std::__cxx11::basic_string::operator[](v12,0));
+    std::__cxx11::basic_string::operator+=(v13,(int)(char)((char)((*(char *)std::__cxx11::basic_string::operator[](v12,1) + -0x2c) % 8) + '1'));
+    v18 = '\0';
+    v7 = (v22 + 0x2e) * 0x20 + dat_16400;
+    if (sub_10c1a(v7,v13))
+      v18 = '\x01';
+    if ((0x41 <= v40) && (v40 <= 0x48)) {
+      if ((0x30 <= v39) && (v39 <= 0x38)) {
+        std::__cxx11::basic_string::operator+=(v8,(int)(char)v40);
+        std::__cxx11::basic_string::operator+=(v8,(int)(char)v39);
+        v40 -= 0x41;
+        v39 -= 0x31;
+        if ((v39 != v37) || (v40 != v38)) {
+          v15 = 0;
+          v41 = 0;
+          memset(&v10,0,0x10);
+          v42 = 0;
+          v14 = 0;
+          v21 = 0;
+          if ((v18 != '\x01') && (v3 = CONCAT44(v40,v39), v2 = CONCAT44(v38,v37), !sub_cddc(v2,v3,&v15,v10,(char *)&v14))) {
+            v34 = &v16;
+            std::__cxx11::basic_string::basic_string(v11,"[Invalid] Piece can not move to that square!\n",&v16);
+            sub_c1b3(v11);
+            std::__cxx11::basic_string::~basic_string(v11);
+            sub_9ad4(&v16);
+          }
+          else {
+            if ((char)v14 == '\x01') {
+              std::operator<<(_ZSt4cout,"Promote to (Q, R, N, B): ");
+              std::__cxx11::basic_string::basic_string(v17);
+              std::getline(_ZSt3cin,v17);
+              if (2 <= (unsigned long)std::__cxx11::basic_string::length(v17)) { // branch-flip
+                v35 = &v16;
+                std::__cxx11::basic_string::basic_string(v11,"You should type only one character (Q, R, N or B)\n",&v16);
+                sub_c1b3(v11);
+                std::__cxx11::basic_string::~basic_string(v11);
+                sub_9ad4(&v16);
+                v1 = 0;
+              }
+              else {
+                v4 = *(char *)std::__cxx11::basic_string::operator[](v17,0);
+                v20 = (char)toupper(v4);
+                if ((((v20 != 'Q') && (v20 != 'R')) && (v20 != 'N')) && (v20 != 'B')) {
+                  v36 = &v16;
+                  std::__cxx11::basic_string::basic_string(v11,"Invalid character.\n",&v16);
+                  sub_c1b3(v11);
+                  std::__cxx11::basic_string::~basic_string(v11);
+                  sub_9ad4(&v16);
+                  v1 = 0;
+                }
+                else {
+                  v5 = sub_586a(dat_16400,v37,v38);
+                  v14 = CONCAT11(v5,(char)v14);
+                  v6 = sub_8bb6(dat_16400);
+                  if (v6) { // branch-flip
+                    v6 = v20;
+                    v21 = (char)tolower(v6);
+                  }
+                  else {
+                    v6 = v20;
+                    v21 = (char)toupper(v6);
+                  }
+                  std::__cxx11::basic_string::operator+=(v8,0x3d);
+                  v6 = v20;
+                  std::__cxx11::basic_string::operator+=(v8,(int)(char)toupper(v6));
+                  v1 = 1;
+                }
+              }
+              std::__cxx11::basic_string::~basic_string(v17);
+              if (!v1) goto label_ef87;
+            }
+            sub_8d28(dat_16400,v8);
+            sub_dcd1(CONCAT44(v38,v37),CONCAT44(v40,v39),&v15,v10,&v14,(unsigned char)v18);
+            v4 = sub_893a(dat_16400,NULL);
+            if (v4 == '\x01') {
+              v6 = sub_8bb6(dat_16400);
+              if (v6) // branch-flip
+                std::operator<<(_ZSt4cout,"Black king is in check! (but who cares)\n");
+              else {
+                std::operator<<(_ZSt4cout,"White king is in check! (but who cares)\n");
+              }
+            }
+            v4 = sub_8398(dat_16400);
+            if (v4 == '\x01') {
+              v6 = sub_8bb6(dat_16400);
+              if (v6) { // branch-flip
+                dat_16408 = 1;
+                dat_16409 = 1;
+              }
+              else {
+                dat_16408 = 1;
+              }
+            }
+          }
+        }
+        else {
+          v33 = v10;
+          std::__cxx11::basic_string::basic_string(v11,"[Invalid] You picked the same square!\n",v10);
+          sub_c1b3(v11);
+          std::__cxx11::basic_string::~basic_string(v11);
+          sub_9ad4(v10);
+        }
+      }
+      else {
+        v32 = v10;
+        std::__cxx11::basic_string::basic_string(v11,"Invalid row.\n",v10);
+        sub_c1b3(v11);
+        std::__cxx11::basic_string::~basic_string(v11);
+        sub_9ad4(v10);
+      }
+    }
+    else {
+      v31 = v10;
+      std::__cxx11::basic_string::basic_string(v11,"Invalid column.\n",v10);
+      sub_c1b3(v11);
+      std::__cxx11::basic_string::~basic_string(v11);
+      sub_9ad4(v10);
+    }
+label_ef87:
+    std::__cxx11::basic_string::~basic_string(v13);
+  }
+  std::__cxx11::basic_string::~basic_string(v12);
+  std::__cxx11::basic_string::~basic_string(v9);
+  std::__cxx11::basic_string::~basic_string(v8);
+  return;
+}
+
+// Function: sub_f302 @ 0xf302
+void sub_f302(void)
+{
+  int c; // eax | edx | stack - 0xc0
+  int c_2; // eax | stack - 0xb8
+  char v1; // al | stack - 0xd4
+  int v2; // eax
+  char v3 [32]; // stack - 0x88
+  char v4 [32]; // stack - 0x68
+  char v5 [40]; // stack - 0x48
+  unsigned short v6; // stack - 0xd3
+  char v7 [16]; // stack - 0xa8
+  unsigned long v8; // stack - 0xb4
+  char v9; // stack - 0xd1
+  long v10; // rax | rdx | stack - 0xd0
+  int v11; // eax | ecx | stack - 0xc4
+  int v13; // eax | stack - 0xbc
+  unsigned int v15; // stack - 0xac
+  unsigned int v16; // stack - 0x98
+  
+  std::__cxx11::basic_string::basic_string(v3);
+  v10 = sub_98ee(dat_16400 + 0x40);
+  v8 = 0;
+  v15 = 0;
+  memset(&v7,0,0x10);
+  v16 = 0;
+  v6 = 0;
+  v9 = 0;
+  std::__cxx11::basic_string::basic_string(v4,(v10 + 5) * 0x20 + dat_16400);
+  std::__cxx11::basic_string::basic_string(v5,(v10 + 0x55) * 0x20 + dat_16400);
+  c = *(char *)std::__cxx11::basic_string::operator[](v4,1);
+  v11 = *(char *)std::__cxx11::basic_string::operator[](v4,2);
+  c_2 = *(char *)std::__cxx11::basic_string::operator[](v5,1);
+  v13 = *(char *)std::__cxx11::basic_string::operator[](v5,2);
+  c = toupper(c);
+  v1 = sub_586a(dat_16400,v11 + -0x31,c + -0x41);
+  std::__cxx11::basic_string::operator+=(v3,(int)v1);
+  std::__cxx11::basic_string::operator+=(v3,(int)(char)c);
+  std::__cxx11::basic_string::operator+=(v3,(int)(char)v11);
+  std::__cxx11::basic_string::operator+=(v3,"-");
+  c -= 0x41;
+  v11 -= 0x31;
+  c_2 = toupper(c_2);
+  std::__cxx11::basic_string::operator+=(v3,(int)(char)c_2);
+  std::__cxx11::basic_string::operator+=(v3,(int)(char)v13);
+  c_2 -= 0x41;
+  v13 -= 0x31;
+  sub_8d28(dat_16400,v3);
+  sub_dcd1(CONCAT44(c,v11),CONCAT44(c_2,v13),&v8,v7,&v6,1);
+  v1 = sub_893a(dat_16400,NULL);
+  if (v1 == '\x01') {
+    v2 = sub_8bb6(dat_16400);
+    if (v2) // branch-flip
+      std::operator<<(_ZSt4cout,"Black king is in check! (but who cares)\n");
+    else {
+      std::operator<<(_ZSt4cout,"White king is in check! (but who cares)\n");
+    }
+  }
+  v1 = sub_8398(dat_16400);
+  if (v1 == '\x01') {
+    v2 = sub_8bb6(dat_16400);
+    if (v2) { // branch-flip
+      dat_16408 = 1;
+      dat_16409 = 1;
+    }
+    else {
+      dat_16408 = 1;
+    }
+  }
+  std::__cxx11::basic_string::~basic_string(v5);
+  std::__cxx11::basic_string::~basic_string(v4);
+  std::__cxx11::basic_string::~basic_string(v3);
+}
+
+// Function: sub_f6fb @ 0xf6fb
+void sub_f6fb(void)
+{
+  unsigned long timer; // rax | stack - 0x290
+  unsigned long v1; // rax | rbx | rdx
+  unsigned long v2; // rax
+  long v3; // rax | rdx
+  char v4 [32]; // stack - 0x288
+  char v5 [520]; // stack - 0x228
+  unsigned long v6; // rax | stack - 0x298
+  char v8 [32]; // stack - 0x268
+  char v9 [32]; // stack - 0x248
+  unsigned int v10; // eax | ebx | stack - 0x29c
+  
+  std::__cxx11::basic_string::basic_string(v4);
+  std::operator<<(_ZSt4cout,"Type file name to be saved (no extension): ");
+  std::getline(_ZSt3cin,v4);
+  std::__cxx11::basic_string::operator+=(v4,".dat");
+  std::basic_ofstream::basic_ofstream(v5,v4,0x10);
+  if (std::basic_ofstream::is_open(v5)) { // branch-flip
+    v6 = std::chrono::_V2::system_clock::now();
+    timer = sub_10b03(&v6);
+    v1 = std::operator<<(v5,"[Chess console] Saved at: ");
+    std::operator<<(v1,ctime(&timer));
+    for (v10 = 0; v3 = dat_16400 + 0x40, (unsigned long)v10 < (unsigned long)sub_98ee(v3); v10 = v10 + 1) {
+      v3 = dat_16400 + 0x40;
+      v1 = std::__cxx11::basic_string::c_str(sub_991c(v3,v10));
+      v1 = std::operator<<(std::operator<<(v5,v1)," | ");
+      v3 = dat_16400 + 0x40;
+      v2 = std::__cxx11::basic_string::c_str(sub_991c(v3,v10) + 0x20);
+      std::operator<<(std::operator<<(v1,v2),"\n");
+    }
+    std::basic_ofstream::close(v5);
+    std::operator+(v8,"Game saved as ",v4);
+    sub_10bcf(v9,v8,"\n");
+    sub_c1b3(v9);
+    std::__cxx11::basic_string::~basic_string(v9);
+    std::__cxx11::basic_string::~basic_string(v8);
+  }
+  else {
+    std::operator<<(_ZSt4cout,"Error creating file! Save failed\n");
+  }
+  std::basic_ofstream::~basic_ofstream(v5);
+  std::__cxx11::basic_string::~basic_string(v4);
+}
+
+// Function: sub_fa2b @ 0xfa2b
+void sub_fa2b(void)
+{
+  bool v1; // zf
+  unsigned long v2; // rax
+  unsigned long v3; // rsi
+  char v4; // al
+  char v5; // al | stack - 0x346
+  int v6; // eax
+  void *v7; // ram 0x16400 | rax | rbx
+  long *v8; // rax
+  long v9; // rbx | rdx
+  char *v10; // r12 | rax | rbx
+  char v11 [32]; // stack - 0x2d8
+  char v12 [256]; // stack - 0x238
+  char v13 [264]; // stack - 0x138
+  char v14 [32]; // stack - 0x2b8
+  char v15 [32]; // stack - 0x278
+  char v16 [32]; // stack - 0x298
+  char v17 [32]; // stack - 0x258
+  char v18; // al | stack - 0x349
+  int v19; // eax | stack - 0x30c
+  int v20; // eax | ecx | stack - 0x314
+  char v21 [16]; // stack - 0x2f8
+  unsigned short v22; // al | stack - 0x347
+  unsigned long v23; // stack - 0x304
+  long v24; // stack - 0x348
+  char v25; // al | stack - 0x345
+  int v26; // ecx | edx | stack - 0x344
+  unsigned long v27; // rax | rdx | stack - 0x340
+  char *v28; // rax | stack - 0x330
+  char *v29; // rax | stack - 0x328
+  char *v30; // rax | stack - 0x320
+  int v31; // eax | stack - 0x310
+  int v32; // eax | stack - 0x308
+  unsigned int v33; // stack - 0x2fc
+  unsigned int v34; // stack - 0x2e8
+  
+  std::__cxx11::basic_string::basic_string(v11);
+  std::operator<<(_ZSt4cout,"Type file name to be loaded (no extension): ");
+  std::getline(_ZSt3cin,v11);
+  std::__cxx11::basic_string::operator+=(v11,".dat");
+  std::basic_ifstream::basic_ifstream(v12,v11,8);
+  v4 = std::basic_ios::operator bool(v13);
+  v7 = dat_16400;
+  if (v4) { // branch-flip
+    if ((dat_16400) && (dat_16400)) {
+      sub_4dea(dat_16400);
+      operator delete(v7);
+    }
+    v7 = operator new((unsigned long)0x1038);
+    sub_3b42(v7);
+    dat_16400 = v7;
+    std::__cxx11::basic_string::basic_string(v14);
+    do {
+      do {
+        v8 = (long *)std::getline(v12,v14);
+        v9 = *(long *)(*v8 + -0x18);
+        if (!std::basic_ios::operator bool((long)v8 + v9)) {
+          std::operator+(v16,"Game loaded from ",v11);
+          sub_10bcf(v15,v16,"\n");
+          sub_c1b3(v15);
+          std::__cxx11::basic_string::~basic_string(v15);
+          std::__cxx11::basic_string::~basic_string(v16);
+          goto label_101a0;
+        }
+      } while (!std::__cxx11::basic_string::compare(v14,0,1,"["));
+      v10 = v15;
+      for (v9 = 1; 0 <= v9; v9 = v9 + -1) {
+        std::__cxx11::basic_string::basic_string(v10);
+        v10 = &v10[0x20];
+      }
+      v27 = std::__cxx11::basic_string::find(v14," |",0);
+      std::__cxx11::basic_string::substr(v16,v14,0,v27);
+      std::__cxx11::basic_string::operator=(v15,v16);
+      std::__cxx11::basic_string::~basic_string(v16);
+      std::__cxx11::basic_string::substr(v16,v14,std::__cxx11::basic_string::find(v14,"|",0) + 2,0xffffffffffffffff);
+      std::__cxx11::basic_string::operator=(v17,v16);
+      std::__cxx11::basic_string::~basic_string(v16);
+      v26 = 0;
+      while( true ) {
+        if ((2 <= v26) || (v9 = v26, !sub_10d8d(&v15[v9 * 0x20],"")))
+          v1 = 0;
+        else {
+          v1 = 1;
+        }
+        v7 = dat_16400;
+        if (!v1) {
+          v1 = 1;
+          goto label_100ca;
+        }
+        v18 = '\0';
+        std::__cxx11::basic_string::basic_string(v16,&v15[v26 * 0x20L]);
+        sub_8c08(v7,v16,&v20,&v19,&v18);
+        std::__cxx11::basic_string::~basic_string(v16);
+        if ((((v31 < 0) || (7 < v31)) || (v20 < 0)) || 7 < v20 || (v32 < 0) || 7 < v32 || v19 < 0 || (8 <= v19)) {
+          v28 = v21;
+          std::__cxx11::basic_string::basic_string(v16,"[Invalid] Can\'t load this game because there are invalid lines!\n",v21);
+          sub_c1b3(v16);
+          std::__cxx11::basic_string::~basic_string(v16);
+          sub_9ad4(v21);
+          v7 = operator new((unsigned long)0x1038);
+          sub_3b42(v7);
+          dat_16400 = v7;
+          goto label_10072;
+        }
+        v23 = 0;
+        v33 = 0;
+        memset(&v21,0,0x10);
+        v34 = 0;
+        v22 = 0;
+        v25 = 0;
+        v3 = CONCAT44(v32,v19);
+        v2 = CONCAT44(v31,v20);
+        if (!sub_cddc(v2,v3,&v23,v21,(char *)&v22)) break;
+        if ((char)v22 == '\x01') {
+          if ((((v18 != 'Q') && (v18 != 'R')) && (v18 != 'N')) && (v18 != 'B')) {
+            v30 = &v24;
+            std::__cxx11::basic_string::basic_string(v16,"[Invalid] Can\'t load this game because there is an invalid promotion!\n",&v24);
+            sub_c1b3(v16);
+            std::__cxx11::basic_string::~basic_string(v16);
+            sub_9ad4(&v24);
+            v7 = operator new((unsigned long)0x1038);
+            sub_3b42(v7);
+            dat_16400 = v7;
+            goto label_10072;
+          }
+          v5 = sub_586a(dat_16400,v20,v31);
+          v22 = CONCAT11(v5,(char)v22);
+          v6 = sub_8bb6(dat_16400);
+          if (v6) { // branch-flip
+            v6 = v18;
+            v25 = (char)tolower(v6);
+          }
+          else {
+            v6 = v18;
+            v25 = (char)toupper(v6);
+          }
+        }
+        sub_8d28(dat_16400,&v15[v26 * 0x20L]);
+        sub_dcd1(CONCAT44(v31,v20),CONCAT44(v32,v19),&v23,v21,&v22,0);
+        v26 += 1;
+      }
+      v29 = &v24;
+      std::__cxx11::basic_string::basic_string(v16,"[Invalid] Can\'t load this game because there are invalid moves!\n",&v24);
+      sub_c1b3(v16);
+      std::__cxx11::basic_string::~basic_string(v16);
+      sub_9ad4(&v24);
+      v7 = operator new((unsigned long)0x1038);
+      sub_3b42(v7);
+      dat_16400 = v7;
+label_10072:
+      v1 = 0;
+label_100ca:
+      v10 = v12;
+      while (v10 != v15) {
+        v10 = &v10[-0x20];
+        std::__cxx11::basic_string::~basic_string(v10);
+      }
+    } while (v1);
+label_101a0:
+    std::__cxx11::basic_string::~basic_string(v14);
+  }
+  else {
+    std::operator+(v16,"Error loading ",v11);
+    sub_10bcf(v15,v16,". Creating a new game instead\n");
+    sub_c1b3(v15);
+    std::__cxx11::basic_string::~basic_string(v15);
+    std::__cxx11::basic_string::~basic_string(v16);
+    v7 = operator new((unsigned long)0x1038);
+    sub_3b42(v7);
+    dat_16400 = v7;
+  }
+  std::basic_ifstream::~basic_ifstream(v12);
+  std::__cxx11::basic_string::~basic_string(v11);
+}
+
+// Function: main @ 0x105fc
+int main(int argc,char **argv,char **envp)
+{
+  char v1; // al
+  unsigned int v2; // eax | ecx
+  unsigned long v3; // rax | rdx
+  long v4; // stack - 0x82
+  char v5 [32]; // stack - 0x68
+  char v6 [40]; // stack - 0x48
+  unsigned int v7; // rdi
+  char v8; // stack - 0x81
+  char *v9; // rax | stack - 0x78
+  char *v10; // rax | stack - 0x70
+  
+  v8 = '\x01';
+  sub_c205(CONCAT44(v7,argc));
+  sub_c21f();
+  v9 = &v4;
+  std::__cxx11::basic_string::basic_string(v5,0x11f0b,&v4);
+  sub_9ad4(&v4);
+  do {
+    while( true ) {
+      if (!v8) {
+        std::__cxx11::basic_string::~basic_string(v5); // return-dupe
+        return 0;
+      }
+      if (dat_16408) {
+        if (dat_16409 != '\x01') { // branch-flip
+          std::operator<<(std::operator<<(_ZSt4cout,"\n"),"Checkmate! (Maybe...) But black surely wins the game!\n");
+          fflush(stdout);
+        }
+        else {
+          std::operator<<(std::operator<<(_ZSt4cout,"\n"),"Checkmate! White wins the game! (Now you only need to ... It was in every soviet ...!)\n");
+          fflush(stdout);
+        }
+        exit(0); // no-return
+      }
+      sub_c5a0();
+      sub_c57c();
+      std::operator<<(_ZSt4cout,"Type here: ");
+      std::getline(_ZSt3cin,v5);
+      if (std::__cxx11::basic_string::length(v5) == 1) break;
+      std::operator<<(_ZSt4cout,"Invalid option. Type one letter only\n\n");
+    }
+    v2 = (int)*(char *)std::__cxx11::basic_string::operator[](v5,0) - 0x4d;
+    if (0x25 <= v2) { // branch-flip
+label_10957:
+      std::operator<<(_ZSt4cout,"Option does not exist\n\n");
+    }
+    else {
+      v3 = 1UL << ((unsigned char)v2 & 0x3f);
+      if (v3 & 0x1000000010) // branch-flip
+        v8 = '\0';
+      else if (v3 & 0x100000001) { // branch-flip
+        if (dat_16400) { // branch-flip
+          v1 = sub_8b9c(dat_16400);
+          if (v1) // branch-flip
+            std::operator<<(_ZSt4cout,"This game has already finished!\n");
+          else {
+            v10 = &v4;
+            std::__cxx11::basic_string::basic_string(v6,0x11f0b,&v4);
+            sub_e25e(v6);
+            std::__cxx11::basic_string::~basic_string(v6);
+            sub_9ad4(&v4);
+            sub_c205();
+            sub_c21f();
+            sub_c853(dat_16400);
+            sub_ccce(dat_16400);
+            std::operator<<(_ZSt4cout,"BOT IS THINKING HEAVILY!!!!!!!!!!!");
+            fflush(stdout);
+            usleep(3000000);
+            sub_f302();
+            sub_c205();
+            sub_c21f();
+            sub_c853(dat_16400);
+            sub_ccce(dat_16400);
+          }
+        }
+        else {
+          std::operator<<(_ZSt4cout,"No game running!\n");
+        }
+      }
+      else {
+        if (!(v3 & 0x200000002)) goto label_10957;
+        sub_e04a();
+        sub_c205();
+        sub_c21f();
+        sub_c853(dat_16400);
+        sub_ccce(dat_16400);
+      }
+    }
+    v1 = sub_8b9c(dat_16400);
+  } while (!v1);
+  std::__cxx11::basic_string::~basic_string(v5);
+  return 0;
+}
+
+// Function: sub_10a8f @ 0x10a8f
+int sub_10a8f(void *a0,void *a1,unsigned long a2) // return-dupe
+{
+  if (!a2)
+    return 0;
+  return memcmp(a0,a1,a2);
+}
+
+// Function: sub_10acf @ 0x10acf
+unsigned long sub_10acf(char *a0)
+{
+  return strlen(a0);
+}
+
+// Function: sub_10aee @ 0x10aee
+unsigned long sub_10aee(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_10b03 @ 0x10b03
+unsigned long sub_10b03(unsigned long *a0)
+{
+  unsigned long v1; // rax | stack - 0x20
+  unsigned long v2; // rax | stack - 0x18
+  
+  v1 = sub_10b64(a0);
+  v2 = sub_10b79(&v1);
+  return sub_10b98(&v2);
+}
+
+// Function: sub_10b64 @ 0x10b64
+unsigned long sub_10b64(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_10b79 @ 0x10b79
+unsigned long sub_10b79(unsigned long *a0)
+{
+  return sub_10eed(a0);
+}
+
+// Function: sub_10b98 @ 0x10b98
+unsigned long sub_10b98(unsigned long *a0)
+{
+  return *a0;
+}
+
+// Function: sub_10bae @ 0x10bae
+void sub_10bae(unsigned long *a0,unsigned long *a1)
+{
+  *a0 = *a1;
+}
+
+// Function: sub_10bcf @ 0x10bcf
+void * sub_10bcf(void *a0,void *a1,char *a2)
+{
+  unsigned long v1; // rax
+  
+  v1 = std::__cxx11::basic_string::append(a1,a2);
+  std::__cxx11::basic_string::basic_string(a0,sub_10edb(v1));
+  return a0;
+}
+
+// Function: sub_10c1a @ 0x10c1a
+unsigned long sub_10c1a(unsigned long a0,void *a1) // return-dupe
+{
+  long v1; // rax | rbx
+  unsigned long v2; // r12 | rax
+  void *v3; // rax | rbx
+  void *v4; // rax
+  
+  v1 = std::__cxx11::basic_string::size(a0);
+  if (v1 != std::__cxx11::basic_string::size(a1))
+    return 0;
+  v2 = std::__cxx11::basic_string::size(a0);
+  v3 = (void *)std::__cxx11::basic_string::data(a1);
+  v4 = (void *)std::__cxx11::basic_string::data(a0);
+  if (sub_10a8f(v4,v3,v2))
+    return 0;
+  return 1;
+}
+
+// Function: std::operator+ @ 0x10ca2
+unsigned long std::operator+(unsigned long a0,char *a1,unsigned long a2)
+{
+  long v1; // r12 | rax
+  unsigned long v2; // rax | rbx
+  char v3; // stack - 0x21
+  
+  std::__cxx11::basic_string::get_allocator(&v3,a2);
+  v1 = std::__cxx11::basic_string::size(a2);
+  v2 = std::__cxx11::basic_string::c_str(a2);
+  sub_10db9(a0,a1,sub_10acf(a1),v2,v1,&v3);
+  sub_9ad4(&v3);
+  return a0;
+}
+
+// Function: sub_10d8d @ 0x10d8d
+unsigned int sub_10d8d(void *a0,char *a1)
+{
+  return sub_10f6d(a0,a1) ^ 1;
+}
+
+// Function: sub_10db9 @ 0x10db9
+unsigned long sub_10db9(unsigned long a0,char *a1,long a2,unsigned long a3,long a4,void *a5)
+{
+  char v1; // stack - 0x51
+  void *v2; // r9 | rax | rdx | stack - 0x28 | stack - 0x38 | stack - 0x48 | stack - 0x50 | stack - 0x88
+  void *v3; // r9 | rax | rdx | stack - 0x28 | stack - 0x38 | stack - 0x48 | stack - 0x50 | stack - 0x88
+  char *v4; // rax | stack - 0x30 | stack - 0x40
+  void *v5; // r9 | rax | rdx | stack - 0x28 | stack - 0x38 | stack - 0x48 | stack - 0x50 | stack - 0x88
+  char *v6; // rax | stack - 0x30 | stack - 0x40
+  void *v7; // r9 | rax | rdx | stack - 0x28 | stack - 0x38 | stack - 0x48 | stack - 0x50 | stack - 0x88
+  
+  v4 = &v1;
+  v2 = a5;
+  v3 = a5;
+  v5 = a5;
+  v6 = v4;
+  v7 = a5;
+  std::__cxx11::basic_string::basic_string(a0,&v1);
+  sub_9ad4(&v1);
+  std::__cxx11::basic_string::reserve(a0,a2 + a4);
+  std::__cxx11::basic_string::append(a0,a1,a2);
+  std::__cxx11::basic_string::append(a0,a3,a4);
+  return a0;
+}
+
+// Function: sub_10edb @ 0x10edb
+unsigned long sub_10edb(unsigned long a0)
+{
+  return a0;
+}
+
+// Function: sub_10eed @ 0x10eed
+unsigned long sub_10eed(unsigned long *a0)
+{
+  long v1; // rax | stack - 0x20
+  unsigned long v2; // stack - 0x18
+  
+  v1 = (long)sub_10aee(a0) / 1000000000;
+  sub_10bae(&v2,&v1);
+  return v2;
+}
+
+// Function: sub_10f6d @ 0x10f6d
+unsigned long sub_10f6d(void *a0,char *a1)
+{
+  unsigned long v1; // rax | rbx
+  void *v2; // rax | rcx
+  
+  v1 = std::__cxx11::basic_string::size(a0);
+  if (v1 == sub_10acf(a1)) {
+    v1 = std::__cxx11::basic_string::size(a0);
+    v2 = (void *)std::__cxx11::basic_string::data(a0);
+    if (!sub_10a8f(v2,a1,v1))
+      return 1;
+  }
+  return 0;
+}
+
+// Function: _DT_FINI @ 0x10fe8
+void _DT_FINI(void)
+{
+  return;
+}
+

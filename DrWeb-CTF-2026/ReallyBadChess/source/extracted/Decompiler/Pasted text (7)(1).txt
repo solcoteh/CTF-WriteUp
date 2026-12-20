@@ -1,0 +1,2839 @@
+// VA=0x302c
+void __cdecl func_0x302C( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x303e
+void __cdecl func_0x303E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x304e
+void __cdecl func_0x304E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x305e
+void __cdecl func_0x305E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x306e
+void __cdecl func_0x306E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x307e
+void __cdecl func_0x307E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x308e
+void __cdecl func_0x308E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x309e
+void __cdecl func_0x309E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30ae
+void __cdecl func_0x30AE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30be
+void __cdecl func_0x30BE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30ce
+void __cdecl func_0x30CE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30de
+void __cdecl func_0x30DE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30ee
+void __cdecl func_0x30EE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x30fe
+void __cdecl func_0x30FE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x310e
+void __cdecl func_0x310E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x311e
+void __cdecl func_0x311E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x312e
+void __cdecl func_0x312E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x313e
+void __cdecl func_0x313E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x314e
+void __cdecl func_0x314E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x315e
+void __cdecl func_0x315E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x316e
+void __cdecl func_0x316E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x317e
+void __cdecl func_0x317E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x318e
+void __cdecl func_0x318E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x319e
+void __cdecl func_0x319E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31ae
+void __cdecl func_0x31AE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31be
+void __cdecl func_0x31BE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31ce
+void __cdecl func_0x31CE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31de
+void __cdecl func_0x31DE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31ee
+void __cdecl func_0x31EE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x31fe
+void __cdecl func_0x31FE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x320e
+void __cdecl func_0x320E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x321e
+void __cdecl func_0x321E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x322e
+void __cdecl func_0x322E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x323e
+void __cdecl func_0x323E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x324e
+void __cdecl func_0x324E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x325e
+void __cdecl func_0x325E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x326e
+void __cdecl func_0x326E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x327e
+void __cdecl func_0x327E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x328e
+void __cdecl func_0x328E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x329e
+void __cdecl func_0x329E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32ae
+void __cdecl func_0x32AE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32be
+void __cdecl func_0x32BE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32ce
+void __cdecl func_0x32CE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32de
+void __cdecl func_0x32DE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32ee
+void __cdecl func_0x32EE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x32fe
+void __cdecl func_0x32FE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x330e
+void __cdecl func_0x330E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x331e
+void __cdecl func_0x331E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x332e
+void __cdecl func_0x332E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x333e
+void __cdecl func_0x333E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x334e
+void __cdecl func_0x334E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x335e
+void __cdecl func_0x335E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x336e
+void __cdecl func_0x336E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x337e
+void __cdecl func_0x337E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x338e
+void __cdecl func_0x338E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x339e
+void __cdecl func_0x339E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33ae
+void __cdecl func_0x33AE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33be
+void __cdecl func_0x33BE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33ce
+void __cdecl func_0x33CE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33de
+void __cdecl func_0x33DE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33ee
+void __cdecl func_0x33EE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x33fe
+void __cdecl func_0x33FE( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x340e
+void __cdecl func_0x340E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x341e
+void __cdecl func_0x341E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x342e
+void __cdecl func_0x342E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x343e
+void __cdecl func_0x343E( void )
+{
+    goto data_0x15DB0;
+}
+
+// VA=0x3450
+void __cdecl __cxa_finalize_2( int64_t p1 )
+{
+    goto __cxa_finalize;
+}
+
+// VA=0x3460
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_2( int64_t p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string;
+}
+
+// VA=0x3470
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_6( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=;
+}
+
+// VA=0x347a
+void __unknown std::chrono::_V2::system_clock::now_2( void )
+{
+    goto std::chrono::_V2::system_clock::now;
+}
+
+// VA=0x3490
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_4( char * p1, unsigned long p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append;
+}
+
+// VA=0x349a
+std::basic_istream<char, std::char_traits<char> > & __cdecl std::getline<char, std::char_traits<char>, std::allocator<char> >_2( std::basic_istream<char, std::char_traits<char> > & p1, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p2 )
+{
+    goto std::getline<char, std::char_traits<char>, std::allocator<char> >;
+}
+
+// VA=0x34aa
+void __cdecl std::ostream::operator<<_7( unsigned long p1 )
+{
+    goto std::ostream::operator<<;
+}
+
+// VA=0x34ba
+void __unknown std::basic_ifstream<char, std::char_traits<char> >::~basic_ifstream_2( void )
+{
+    goto std::basic_ifstream<char, std::char_traits<char> >::~basic_ifstream;
+}
+
+// VA=0x34d0
+void __cdecl std::__throw_bad_alloc_2( void )
+{
+    goto std::__throw_bad_alloc;
+}
+
+// VA=0x34e0
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::get_allocator_2( int64_t p1, int64_t p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::get_allocator;
+}
+
+// VA=0x34ea
+char * __cdecl ctime_2( long * __timer )
+{
+    goto ctime_1;
+}
+
+// VA=0x3500
+void __cdecl __cxa_begin_catch_2( int64_t p1 )
+{
+    goto __cxa_begin_catch;
+}
+
+// VA=0x3510
+int64_t __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str_2( int64_t p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str;
+}
+
+// VA=0x3520
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_11( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string;
+}
+
+// VA=0x3530
+unsigned long __cdecl strlen_2( char * __s )
+{
+    goto strlen_1;
+}
+
+// VA=0x3540
+int __cdecl memcmp_2( void * __s1, void * __s2, unsigned long __n )
+{
+    goto memcmp_1;
+}
+
+// VA=0x355a
+void __cdecl std::__throw_length_error_2( char * p1 )
+{
+    goto std::__throw_length_error;
+}
+
+// VA=0x356a
+void * __cdecl memset_2( void * __s, int __c, unsigned long __n )
+{
+    goto memset_1;
+}
+
+// VA=0x357a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_10( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > && p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_1;
+}
+
+// VA=0x358a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_6( char p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=;
+}
+
+// VA=0x35a0
+int64_t __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_2( int64_t p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size;
+}
+
+// VA=0x35b0
+int __cdecl isupper_2( int p0 )
+{
+    goto isupper_1;
+}
+
+// VA=0x35ba
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::is_open_2( void )
+{
+    goto std::basic_ofstream<char, std::char_traits<char> >::is_open;
+}
+
+// VA=0x35d0
+void __cdecl std::__throw_bad_array_new_length_2( void )
+{
+    goto std::__throw_bad_array_new_length;
+}
+
+// VA=0x35da
+void * __cdecl memcpy_2( void * __dest, void * __src, unsigned long __n )
+{
+    goto memcpy_1;
+}
+
+// VA=0x35f0
+int __cdecl system_2( char * __command )
+{
+    goto system_1;
+}
+
+// VA=0x3600
+void __cdecl __cxa_atexit_2( int64_t p1, int64_t p2, int64_t p3 )
+{
+    goto __cxa_atexit;
+}
+
+// VA=0x3610
+std::basic_ostream<char, std::char_traits<char> > & __cdecl std::operator<<<char, std::char_traits<char>, std::allocator<char> >_2( std::basic_ostream<char, std::char_traits<char> > & p1, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p2 )
+{
+    goto std::operator<<<char, std::char_traits<char>, std::allocator<char> >;
+}
+
+// VA=0x3620
+void __cdecl delete_2( void * p1 )
+{
+    goto delete;
+}
+
+// VA=0x3630
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( char * p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_1;
+}
+
+// VA=0x3640
+std::basic_ostream<char, std::char_traits<char> > & __cdecl std::operator<<<std::char_traits<char> >_5( std::basic_ostream<char, std::char_traits<char> > & p1, char * p2 )
+{
+    goto std::operator<<<std::char_traits<char> >;
+}
+
+// VA=0x3650
+void __cdecl new_2( unsigned long p1 )
+{
+    goto new;
+}
+
+// VA=0x365a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr_2( unsigned long p1, unsigned long p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr;
+}
+
+// VA=0x3670
+void __cdecl std::ostream::operator<<_8( std::ostream & (__cdecl * p1)( std::ostream & p1 ) )
+{
+    goto std::ostream::operator<<_1;
+}
+
+// VA=0x367a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_4( unsigned long p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[];
+}
+
+// VA=0x3690
+noreturn void __cdecl __stack_chk_fail_2( void )
+{
+    goto __stack_chk_fail_1;
+}
+
+// VA=0x369a
+std::basic_ostream<char, std::char_traits<char> > & __cdecl std::operator<<<std::char_traits<char> >_4( std::basic_ostream<char, std::char_traits<char> > & p1, char p2 )
+{
+    goto std::operator<<<std::char_traits<char> >_1;
+}
+
+// VA=0x36b0
+int __cdecl fflush_2( struct _IO_FILE * __stream )
+{
+    goto fflush_1;
+}
+
+// VA=0x36ba
+noreturn void __cdecl exit_2( int __status )
+{
+    goto exit_1;
+}
+
+// VA=0x36ca
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_7( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > && p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_1;
+}
+
+// VA=0x36da
+bool __cdecl std::basic_ios<char, std::char_traits<char> >::operator bool() const_2( void )
+{
+    goto std::basic_ios<char, std::char_traits<char> >::operator bool() const;
+}
+
+// VA=0x36f0
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_8( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_2;
+}
+
+// VA=0x3700
+int64_t __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data_2( int64_t p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data;
+}
+
+// VA=0x370a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare_2( unsigned long p1, unsigned long p2, char * p3 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare;
+}
+
+// VA=0x3720
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_8( char * p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_2;
+}
+
+// VA=0x372a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_13( char * p1, std::allocator<char> & p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_2;
+}
+
+// VA=0x3740
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_14( int64_t p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_3;
+}
+
+// VA=0x374a
+int __cdecl usleep_2( unsigned int __useconds )
+{
+    goto usleep;
+}
+
+// VA=0x375a
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::close_2( void )
+{
+    goto std::basic_ofstream<char, std::char_traits<char> >::close;
+}
+
+// VA=0x376a
+int __cdecl tolower_2( int __c )
+{
+    goto tolower_1;
+}
+
+// VA=0x3780
+int64_t __cdecl __cxa_rethrow_2( void )
+{
+    goto __cxa_rethrow;
+}
+
+// VA=0x378a
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::~basic_ofstream_2( void )
+{
+    goto std::basic_ofstream<char, std::char_traits<char> >::~basic_ofstream;
+}
+
+// VA=0x379a
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length_2( void )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length;
+}
+
+// VA=0x37b0
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve_2( unsigned long p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve;
+}
+
+// VA=0x37ba
+void __cdecl std::basic_ifstream<char, std::char_traits<char> >::basic_ifstream_2( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1, uint64_t p2 )
+{
+    goto std::basic_ifstream<char, std::char_traits<char> >::basic_ifstream;
+}
+
+// VA=0x37d0
+void * __cdecl memmove_2( void * __dest, void * __src, unsigned long __n )
+{
+    goto memmove_1;
+}
+
+// VA=0x37e0
+void __cdecl __cxa_end_catch_2( void )
+{
+    goto __cxa_end_catch;
+}
+
+// VA=0x3800
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_12( std::allocator<char> & p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_4;
+}
+
+// VA=0x3810
+void __cdecl std::ostream::operator<<_6( int p1 )
+{
+    goto std::ostream::operator<<_2;
+}
+
+// VA=0x3820
+void __cdecl _Unwind_Resume_2( int64_t p1 )
+{
+    goto _Unwind_Resume;
+}
+
+// VA=0x3830
+int __cdecl toupper_2( int __c )
+{
+    goto toupper_1;
+}
+
+// VA=0x383a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_5( char * p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_1;
+}
+
+// VA=0x384a
+void __cdecl std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream_2( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1, uint64_t p2 )
+{
+    goto std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream;
+}
+
+// VA=0x385a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_5( char * p1, unsigned long p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find;
+}
+
+// VA=0x386a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_5( unsigned long p1 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_1;
+}
+
+// VA=0x387a
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_4( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p1, unsigned long p2 )
+{
+    goto std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_1;
+}
+
+// VA=0x3890
+noreturn void __cdecl func_0x3890( void )
+{
+    int64_t return_address; // [rsp+0]
+     stack_0x8; // [rsp+8]
+    int64_t rax; // rax
+    int64_t rdx; // rdx
+
+    __libc_start_main( &data_0x105FC, return_address, &stack_0x8, 0, 0, rdx, (&stack_0x8 & 0xFFFFFFFFFFFFFFF0) - 8, rax );
+    __asm.hlt();
+    // Note: Program behavior is undefined if control flow reaches this location.
+}
+
+// VA=0x38c0
+void __cdecl func_0x38C0( void )
+{
+}
+
+// VA=0x38f0
+void __cdecl func_0x38F0( void )
+{
+}
+
+// VA=0x3930
+void __cdecl func_0x3930( void )
+{
+    if( data_0x163D0 == 0 ) {
+        if( __cxa_finalize != 0 ) {
+            __cxa_finalize_2( data_0x16008 );
+        }
+        func_0x38C0();
+        data_0x163D0 = 1;
+        return;
+    }
+}
+
+// VA=0x3970
+void __cdecl func_0x3970( void )
+{
+    func_0x38F0();
+}
+
+// VA=0x397a
+int32_t __cdecl func_0x397A( int32_t p1 )
+{
+    int v1; // rax
+    int32_t v2; // rax
+
+    v1 = isupper_2( (uint32_t)(int8_t)p1 );
+    if( (uint32_t)v1 == 0 ) {
+        v2 = 1;
+    } else {
+        v2 = 0;
+    }
+    return v2;
+}
+
+// VA=0x39a8
+int8_t __cdecl func_0x39A8( int32_t p1 )
+{
+    int32_t v1; // rax
+
+    v1 = func_0x397A( (uint32_t)(int8_t)p1 );
+    return v1 & 0xFFFFFFFFFFFFFF00 | (uint8_t)(uint32_t)v1 == 0;
+}
+
+// VA=0x39cb
+void __cdecl func_0x39CB( int32_t p1 )
+{
+    func_0x397A( (uint32_t)(int8_t)p1 );
+}
+
+// VA=0x39f0
+int64_t __cdecl func_0x39F0( int64_t p1, int32_t p2 )
+{
+    int8_t v1; // rax
+    int v2; // rax
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_14( p1 );
+    v1 = func_0x39A8( (uint32_t)(int8_t)p2 );
+    if( (uint8_t)v1 == 0 ) {
+        std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( p1 );
+    } else {
+        std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( p1 );
+    }
+    v2 = toupper_2( (uint32_t)(int8_t)p2 );
+    if( v2 < 83 ) {
+        goto (int32_t)*(&data_0x11044 + (v2 - 66) * 4) + &data_0x11044;
+    } else {
+        std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( p1 );
+        return p1;
+    }
+}
+
+// VA=0x3a89
+int64_t __cdecl func_0x3A89( void )
+{
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x3aa1
+int64_t __cdecl func_0x3AA1( void )
+{
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x3ab9
+int64_t __cdecl func_0x3AB9( void )
+{
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x3ad1
+int64_t __cdecl func_0x3AD1( void )
+{
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x3ae9
+int64_t __cdecl func_0x3AE9( void )
+{
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_7( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x3b1a
+int64_t __cdecl func_0x3B1A( void )
+{
+    int64_t rax; // rax
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_2( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    _Unwind_Resume_2( rax );
+    return *((uint8_t *)rbp + (uint8_t)18446744073709551592);
+}
+
+// VA=0x586a
+inline int32_t __cdecl func_0x586A( int64_t p1, int32_t p2, int32_t p3 )
+{
+    return (uint32_t)*(p3 + p1 + p2 * 8 + 4032);
+}
+
+// VA=0x58a0
+inline int32_t __cdecl func_0x58A0( int64_t p1, int64_t p2 )
+{
+    uint32_t local_0x14; // [rsp-20]
+
+    return (uint32_t)*((int32_t)local_0x14 + p1 + (int32_t)p2 * 8 + 4032);
+}
+
+// VA=0x58d4
+int32_t __cdecl func_0x58D4( int64_t p1, int32_t p2, int32_t p3, int64_t p4 )
+{
+    uint8_t local_0x9; // [rsp-9]
+
+    if( p4 == 0 ) {
+        local_0x9 = *(p3 + p1 + p2 * 8 + 4032);
+    } else if( (*(p4 + 4) != (uint32_t)p2 || *(p4 + 8) != (uint32_t)p3) && (*(p4 + 12) != (uint32_t)p2 || *(p4 + 16) != (uint32_t)p3) ) {
+        local_0x9 = *(p3 + p1 + p2 * 8 + 4032);
+    }
+    return (uint32_t)local_0x9;
+}
+
+// VA=0x910f
+int32_t __cdecl func_0x910F( int64_t p1 )
+{
+    int32_t v1; // rax
+
+    if( p1 < 512 ) {
+        v1 = 512 / p1;
+    } else {
+        v1 = 1;
+    }
+    return v1;
+}
+
+// VA=0x913c
+inline void __cdecl func_0x913C( int64_t p1 )
+{
+    *p1 = 75;
+    *(p1 + 1) = 32;
+    *(p1 + 2) = 32;
+    *(p1 + 3) = 32;
+    *(p1 + 4) = 32;
+    *(p1 + 5) = 32;
+    *(p1 + 6) = 32;
+    *(p1 + 7) = 80;
+    *(p1 + 8) = 32;
+    *(p1 + 9) = 32;
+    *(p1 + 10) = 32;
+    *(p1 + 11) = 32;
+    *(p1 + 12) = 32;
+    *(p1 + 13) = 32;
+    *(p1 + 14) = 32;
+    *(p1 + 15) = 32;
+    *(p1 + 16) = 112;
+    *(p1 + 17) = 112;
+    *(p1 + 18) = 112;
+    *(p1 + 19) = 112;
+    *(p1 + 20) = 112;
+    *(p1 + 21) = 112;
+    *(p1 + 22) = 112;
+    *(p1 + 23) = 112;
+    *(p1 + 24) = 112;
+    *(p1 + 25) = 112;
+    *(p1 + 26) = 112;
+    *(p1 + 27) = 112;
+    *(p1 + 28) = 112;
+    *(p1 + 29) = 112;
+    *(p1 + 30) = 112;
+    *(p1 + 31) = 112;
+    *(p1 + 32) = 110;
+    *(p1 + 33) = 110;
+    *(p1 + 34) = 110;
+    *(p1 + 35) = 110;
+    *(p1 + 36) = 110;
+    *(p1 + 37) = 110;
+    *(p1 + 38) = 110;
+    *(p1 + 39) = 110;
+    *(p1 + 40) = 98;
+    *(p1 + 41) = 98;
+    *(p1 + 42) = 98;
+    *(p1 + 43) = 98;
+    *(p1 + 44) = 98;
+    *(p1 + 45) = 98;
+    *(p1 + 46) = 98;
+    *(p1 + 47) = 98;
+    *(p1 + 48) = 114;
+    *(p1 + 49) = 114;
+    *(p1 + 50) = 114;
+    *(p1 + 51) = 114;
+    *(p1 + 52) = 114;
+    *(p1 + 53) = 114;
+    *(p1 + 54) = 114;
+    *(p1 + 55) = 114;
+    *(p1 + 56) = 113;
+    *(p1 + 57) = 113;
+    *(p1 + 58) = 113;
+    *(p1 + 59) = 113;
+    *(p1 + 60) = 107;
+    *(p1 + 61) = 113;
+    *(p1 + 62) = 113;
+    *(p1 + 63) = 113;
+}
+
+// VA=0x934a
+void __cdecl func_0x934A( int64_t p1 )
+{
+    func_0x94C4( p1 );
+}
+
+// VA=0x936a
+void __cdecl func_0x936A( int64_t p1 )
+{
+}
+
+// VA=0x9392
+void __cdecl func_0x9392( int64_t p1 )
+{
+    func_0x9618( p1 );
+}
+
+// VA=0x93b1
+void __cdecl func_0x93B1( int64_t p1 )
+{
+    func_0x9392( p1 );
+}
+
+// VA=0x93d1
+void __cdecl func_0x93D1( int64_t p1, int64_t p2 )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_11( p1 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_11( p1 + 32 );
+}
+
+// VA=0x9417
+void __cdecl func_0x9417( void )
+{
+    int64_t rax; // rax
+    void * rbp; // rbp
+
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_2( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    _Unwind_Resume_2( rax );
+}
+
+// VA=0x943c
+void __cdecl func_0x943C( int64_t p1 )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_2( p1 + 32 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_2( p1 );
+}
+
+// VA=0x946b
+void __cdecl func_0x946B( int64_t p1 )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_14( p1 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_14( p1 + 32 );
+}
+
+// VA=0x949c
+void __cdecl func_0x949C( int64_t p1 )
+{
+}
+
+// VA=0x94c4
+void __cdecl func_0x94C4( int64_t p1 )
+{
+    func_0x9AE4( p1 );
+    func_0x9B16( p1, 0 );
+}
+
+// VA=0x94f4
+void __cdecl func_0x94F4( void )
+{
+    int64_t rax; // rax
+    void * rbp; // rbp
+
+    func_0x949C( *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    _Unwind_Resume_2( rax );
+}
+
+// VA=0x9518
+void __cdecl func_0x9518( int64_t p1 )
+{
+    if( *p1 != 0 ) {
+        func_0x9D1C( p1, *(p1 + 40), *(p1 + 72) + 8 );
+        func_0x9D68( p1, *p1, *(p1 + 8) );
+    }
+    func_0x949C( p1 );
+}
+
+// VA=0x9618
+void __cdecl func_0x9618( int64_t p1 )
+{
+    *p1 = 0;
+    *(p1 + 8) = 0;
+    *(p1 + 16) = 0;
+}
+
+// VA=0x964a
+void __cdecl func_0x964A( int64_t p1 )
+{
+    func_0x9F68( p1, *p1, *(p1 + 16) - *p1 );
+    func_0x936A( p1 );
+}
+
+// VA=0x9691
+void __cdecl func_0x9691( int64_t p1 )
+{
+    func_0xADE9( *p1, *(p1 + 8) );
+    func_0x964A( p1 );
+}
+
+// VA=0x96ec
+void __cdecl func_0x96EC( int64_t p1 )
+{
+    func_0x9FCC( p1, *p1 );
+}
+
+// VA=0x9ad4
+inline void __cdecl func_0x9AD4( int64_t p1 )
+{
+}
+
+// VA=0x9ae4
+void __cdecl func_0x9AE4( int64_t p1 )
+{
+    func_0xA9A2( p1 );
+}
+
+// VA=0x9b16
+int64_t __cdecl func_0x9B16( int64_t p1, int64_t p2 )
+{
+    int64_t v4;
+    int64_t v5;
+    uint64_t local_0x48; // [rsp-72]
+    uint64_t local_0x40; // [rsp-64]
+    uint64_t local_0x38; // [rsp-56]
+    uint64_t local_0x20; // [rsp-32]
+    void * fs; // fs
+    int32_t v1; // rax
+    int64_t v2; // rax
+    int64_t v3; // rax
+    int32_t v6; // rax
+
+    local_0x20 = *((uint8_t *)fs + 40);
+    v1 = func_0x910F( 64 );
+    local_0x38 = p2 / v1 + 1;
+    local_0x40 = p2 / v1 + 3;
+    local_0x48 = 8;
+    v2 = func_0xA9FB( &local_0x48, &local_0x40 );
+    *(p1 + 8) = *v2;
+    v3 = func_0xAA2A( p1, *(p1 + 8) );
+    *p1 = v3;
+    v4 = (*(p1 + 8) - local_0x38) / 2 * 8 + *p1;
+    func_0xAAE6( p1, v4, v4 + local_0x38 * 8 );
+    func_0xAB72( p1 + 16, v4 );
+    func_0xAB72( p1 + 48, v4 + local_0x38 * 8 - 8 );
+    *(p1 + 16) = *(p1 + 24);
+    v5 = *(p1 + 56);
+    v6 = func_0x910F( 64 );
+    *(p1 + 48) = p2 % v6 * 64 + v5;
+    if( *((uint8_t *)fs + 40) != local_0x20 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return local_0x20 - *((uint8_t *)fs + 40);
+}
+
+// VA=0x9d1c
+void __cdecl func_0x9D1C( int64_t p1, int64_t p2, int64_t p3 )
+{
+    while( p2 < p3 ) {
+        func_0xABC6( p1, *p2 );
+        p2 += 8;
+    }
+}
+
+// VA=0x9d68
+int64_t __cdecl func_0x9D68( int64_t p1, int64_t p2, int64_t p3 )
+{
+    uint8_t local_0x21; // [rsp-33]
+    uint64_t local_0x10; // [rsp-16]
+    void * fs; // fs
+
+    local_0x10 = *((uint8_t *)fs + 40);
+    local_0x10 = *((uint8_t *)fs + 40);
+    func_0xAC14( &local_0x21, p1 );
+    func_0xB276( &local_0x21, p2, p3 );
+    if( *((uint8_t *)fs + 40) != local_0x10 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return local_0x10 - *((uint8_t *)fs + 40);
+}
+
+// VA=0x9dee
+int64_t __cdecl func_0x9DEE( int64_t p1, int64_t p2 )
+{
+    *p1 = *(p2 + 16);
+    *(p1 + 8) = *(p2 + 24);
+    *(p1 + 16) = *(p2 + 32);
+    *(p1 + 24) = *(p2 + 40);
+    return p1;
+}
+
+// VA=0x9e1f
+int64_t __cdecl func_0x9E1F( int64_t p1, int64_t p2 )
+{
+    *p1 = *(p2 + 48);
+    *(p1 + 8) = *(p2 + 56);
+    *(p1 + 16) = *(p2 + 64);
+    *(p1 + 24) = *(p2 + 72);
+    return p1;
+}
+
+// VA=0x9e52
+inline int64_t __cdecl func_0x9E52( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0x9e64
+inline void __cdecl func_0x9E64( int64_t p1, int64_t p2 )
+{
+    *p1 = *p2;
+    *(p1 + 8) = *(p2 + 8);
+    *(p1 + 16) = *(p2 + 16);
+    *(p1 + 24) = *(p2 + 24);
+}
+
+// VA=0x9f36
+inline void __cdecl func_0x9F36( int64_t p1 )
+{
+    *p1 = 0;
+    *(p1 + 8) = 0;
+    *(p1 + 16) = 0;
+}
+
+// VA=0x9f68
+void __cdecl func_0x9F68( int64_t p1, int64_t p2, int64_t p3 )
+{
+    if( p2 != 0 ) {
+        func_0xB2B2( p1, p2, p3 );
+    }
+}
+
+// VA=0x9fba
+inline int64_t __cdecl func_0x9FBA( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0x9fcc
+void __cdecl func_0x9FCC( int64_t p1, int64_t p2 )
+{
+    if( p2 != *(p1 + 8) ) {
+        func_0xADE9( p2, *(p1 + 8) );
+        *(p1 + 8) = p2;
+    }
+}
+
+// VA=0xa9a2
+void __cdecl func_0xA9A2( int64_t p1 )
+{
+    *p1 = 0;
+    *(p1 + 8) = 0;
+    *(p1 + 16) = 0;
+    *(p1 + 24) = 0;
+    *(p1 + 32) = 0;
+    *(p1 + 40) = 0;
+    *(p1 + 48) = 0;
+    *(p1 + 56) = 0;
+    *(p1 + 64) = 0;
+    *(p1 + 72) = 0;
+}
+
+// VA=0xa9ec
+inline void __cdecl func_0xA9EC( int64_t p1 )
+{
+}
+
+// VA=0xa9fb
+int64_t __cdecl func_0xA9FB( int64_t p1, int64_t p2 )
+{
+    if( *p1 >= *p2 ) {
+        p2 = p1;
+    }
+    return p2;
+}
+
+// VA=0xaa2a
+int64_t __cdecl func_0xAA2A( int64_t p1, int64_t p2 )
+{
+    uint8_t local_0x29; // [rsp-41]
+    uint64_t local_0x20; // [rsp-32]
+    void * fs; // fs
+    int64_t v1; // rax
+
+    local_0x20 = *((uint8_t *)fs + 40);
+    local_0x20 = *((uint8_t *)fs + 40);
+    func_0xAC14( &local_0x29, p1 );
+    v1 = func_0xB7A2( &local_0x29, p2, 0 );
+    if( *((uint8_t *)fs + 40) != local_0x20 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return v1;
+}
+
+// VA=0xaae6
+void __cdecl func_0xAAE6( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1; // rax
+
+    while( p2 < p3 ) {
+        v1 = func_0xB1D4( p1 );
+        *p2 = v1;
+        p2 += 8;
+    }
+}
+
+// VA=0xab2d
+void __cdecl func_0xAB2D( void )
+{
+    int64_t rax; // rax
+    void * rbp; // rbp
+    int64_t v1; // rax
+
+    __cxa_begin_catch_2( rax );
+    func_0x9D1C( *((uint8_t *)rbp + (uint8_t)18446744073709551576), *((uint8_t *)rbp + (uint8_t)18446744073709551568), *((uint8_t *)rbp + (uint8_t)18446744073709551592) );
+    v1 = __cxa_rethrow_2();
+    __cxa_end_catch_2();
+    _Unwind_Resume_2( v1 );
+}
+
+// VA=0xab72
+void __cdecl func_0xAB72( int64_t p1, int64_t p2 )
+{
+    int64_t v1;
+    int64_t v2; // rax
+
+    *(p1 + 24) = p2;
+    *(p1 + 8) = *p2;
+    v1 = *(p1 + 8);
+    v2 = func_0xB0C7();
+    *(p1 + 16) = v2 * 64 + v1;
+}
+
+// VA=0xabc6
+void __cdecl func_0xABC6( int64_t p1, int64_t p2 )
+{
+    int64_t v1; // rax
+
+    v1 = func_0x910F( 64 );
+    func_0xB80C( p1, p2, v1 );
+}
+
+// VA=0xac14
+int64_t __cdecl func_0xAC14( int64_t p1, int64_t p2 )
+{
+    return p1;
+}
+
+// VA=0xac51
+void __cdecl func_0xAC51( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1;
+    uint64_t local_0x80; // [rsp-128]
+    int64_t v2; // rax
+
+    local_0x80 = *(p2 + 24) + 8;
+    while( local_0x80 < *(p3 + 24) ) {
+        v1 = *local_0x80;
+        v2 = func_0xB29D();
+        func_0xB833( *local_0x80, v2 * 64 + v1 );
+        local_0x80 += 8;
+    }
+    if( *(p3 + 24) != *(p2 + 24) ) {
+        func_0xB833( *p2, *(p2 + 16) );
+        func_0xB833( *(p3 + 8), *p3 );
+    } else {
+        func_0xB833( *p2, *p3 );
+    }
+}
+
+// VA=0xade9
+void __cdecl func_0xADE9( int64_t p1, int64_t p2 )
+{
+}
+
+// VA=0xae13
+inline int64_t __cdecl func_0xAE13( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xae25
+inline void __cdecl func_0xAE25( int64_t p1, int64_t p2 )
+{
+    *p1 = *p2;
+}
+
+// VA=0xb0c7
+int64_t __cdecl func_0xB0C7( void )
+{
+    int64_t v1; // rax
+
+    return func_0x910F( 64 );
+}
+
+// VA=0xb0db
+int64_t __cdecl func_0xB0DB( int64_t p1, int64_t p2, int64_t p3 )
+{
+    *p1 = *p2;
+    *(p1 + 8) = *(p2 + 8);
+    *(p1 + 16) = *(p2 + 16);
+    *(p1 + 24) = *(p2 + 24);
+    func_0xB3EC( p1, p3 );
+    return p1;
+}
+
+// VA=0xb120
+inline int64_t __cdecl func_0xB120( int64_t p1 )
+{
+    return *p1;
+}
+
+// VA=0xb135
+inline int64_t __cdecl func_0xB135( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xb147
+void __cdecl func_0xB147( int64_t p1 )
+{
+    func_0xB4FD( p1 );
+}
+
+// VA=0xb16e
+void __cdecl func_0xB16E( int64_t p1, int64_t p2 )
+{
+    uint64_t v1;
+
+    v1 = *(p1 + 8) - (*(p1 + 72) - *p1 >> 3);
+    if( v1 < p2 + 1 ) {
+        func_0xB57E( p1, p2, 0 );
+    }
+}
+
+// VA=0xb1d4
+int64_t __cdecl func_0xB1D4( int64_t p1 )
+{
+    int64_t v1; // rax
+    int64_t v2; // rax
+
+    v1 = func_0x910F( 64 );
+    func_0xBADC( p1, v1, 0 );
+    return v2;
+}
+
+// VA=0xb216
+inline void __cdecl func_0xB216( int64_t p1 )
+{
+    *p1 = 0;
+    *(p1 + 8) = 0;
+    *(p1 + 16) = 0;
+    *(p1 + 24) = 0;
+}
+
+// VA=0xb254
+inline int64_t __cdecl func_0xB254( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xb266
+inline void __cdecl func_0xB266( int64_t p1 )
+{
+}
+
+// VA=0xb276
+void __cdecl func_0xB276( int64_t p1, int64_t p2, int64_t p3 )
+{
+    delete_2( p2 );
+}
+
+// VA=0xb29d
+int64_t __cdecl func_0xB29D( void )
+{
+    int64_t v1; // rax
+
+    return func_0x910F( 64 );
+}
+
+// VA=0xb2b2
+void __cdecl func_0xB2B2( int64_t p1, int64_t p2, int64_t p3 )
+{
+    delete_2( p2 );
+}
+
+// VA=0xb2d9
+inline void __cdecl func_0xB2D9( int64_t p1, int64_t p2 )
+{
+}
+
+// VA=0xb2ec
+void __cdecl func_0xB2EC( int64_t p1 )
+{
+    func_0xB85D( p1 );
+}
+
+// VA=0xb312
+inline int64_t __cdecl func_0xB312( int64_t p1 )
+{
+    return *(p1 + 8) - *p1;
+}
+
+// VA=0xb335
+void __cdecl func_0xB335( int64_t p1, int64_t p2, int64_t p3, int64_t p4 )
+{
+    func_0xB941( p1, p2, p3, p4 );
+}
+
+// VA=0xb3ec
+int64_t __cdecl func_0xB3EC( int64_t p1, int64_t p2 )
+{
+    int64_t v1;
+    int64_t v7;
+    int64_t v3; // rax
+    int64_t v2; // rax
+    int64_t v6; // rax
+    int64_t v4; // rax
+    int64_t v5; // rax
+    int64_t v8; // rax
+
+    v1 = p2 + (*p1 - *(p1 + 8) >> 6);
+    if( v1 >= 0 ) {
+        v3 = func_0xB0C7();
+        if( v1 < v3 ) {
+            v2 = 1;
+        } else {
+            goto node_16;
+        }
+    } else {
+        node_16:
+        v2 = 0;
+    }
+    if( (uint8_t)v2 != 0 ) {
+        *p1 += p2 * 64;
+    } else {
+        if( v1 > 0 ) {
+            v6 = func_0xB0C7();
+            v5 = v1 / v6;
+        } else {
+            v4 = func_0xB0C7();
+            v5 = ~(~v1 / v4);
+        }
+        func_0xAB72( p1, v5 * 8 + *(p1 + 24) );
+        v7 = *(p1 + 8);
+        v8 = func_0xB0C7();
+        *p1 = (v1 - v5 * v8) * 64 + v7;
+    }
+    return p1;
+}
+
+// VA=0xb4fd
+int64_t __cdecl func_0xB4FD( int64_t p1 )
+{
+    uint64_t local_0x38; // [rsp-56]
+    uint64_t local_0x30; // [rsp-48]
+    uint64_t local_0x28; // [rsp-40]
+    uint64_t local_0x20; // [rsp-32]
+    uint64_t local_0x18; // [rsp-24]
+    uint64_t local_0x10; // [rsp-16]
+    void * fs; // fs
+    int64_t v1; // rax
+
+    local_0x10 = *((uint8_t *)fs + 40);
+    local_0x38 = 9223372036854775807;
+    local_0x28 = p1;
+    local_0x20 = p1;
+    local_0x18 = p1;
+    local_0x30 = 144115188075855871;
+    v1 = func_0xBA0E( &local_0x38, &local_0x30 );
+    if( *((uint8_t *)fs + 40) != local_0x10 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return *v1;
+}
+
+// VA=0xb57e
+void __cdecl func_0xB57E( int64_t p1, int64_t p2, int32_t p3 )
+{
+    int64_t v1;
+    int64_t v6;
+    uint64_t v2;
+    uint8_t local_0x5C; // [rsp-92]
+    uint64_t local_0x58; // [rsp-88]
+    int64_t local_0x50; // [rsp-80]
+    uint64_t local_0x38; // [rsp-56]
+    uint64_t local_0x30; // [rsp-48]
+    int64_t v7; // rax
+    int64_t v3; // rax
+    int64_t v4; // rax
+    int64_t v5; // rax
+
+    local_0x50 = p1;
+    local_0x58 = p2;
+    local_0x5C = (uint8_t)p3;
+    v1 = (*(p1 + 72) - *(p1 + 40) >> 3) + 1;
+    local_0x38 = v1;
+    local_0x30 = v1 + p2;
+    if( v1 + p2 + v1 + p2 >= *(p1 + 8) ) {
+        v2 = *(p1 + 8);
+        v3 = func_0xA9FB( p1 + 8, &local_0x58 );
+        v4 = func_0xAA2A( local_0x50, *v3 + v2 + 2 );
+        if( local_0x5C == 0 ) {
+            v5 = 0;
+        } else {
+            v5 = local_0x58 * 8;
+        }
+        v6 = v4 + (*v3 + v2 + 2 - local_0x30) / 2 * 8 + v5;
+        func_0xBA3D( *(p1 + 40), *(p1 + 72) + 8, v6 );
+        func_0x9D68( local_0x50, *p1, *(p1 + 8) );
+        *p1 = v4;
+        *(p1 + 8) = *v3 + v2 + 2;
+    } else {
+        if( (uint8_t)p3 == 0 ) {
+            v7 = 0;
+        } else {
+            v7 = p2 * 8;
+        }
+        v6 = v7 + (*(p1 + 8) - v1 + p2) / 2 * 8 + *p1;
+        if( v6 < *(p1 + 40) ) {
+            func_0xBA3D( *(p1 + 40), *(p1 + 72) + 8, v6 );
+        } else {
+            func_0xBA8C( *(p1 + 40), *(p1 + 72) + 8, v1 * 8 + v6 );
+        }
+    }
+    func_0xAB72( p1 + 16, v6 );
+    func_0xAB72( p1 + 48, v6 + local_0x38 * 8 + 18446744073709551608 );
+}
+
+// VA=0xb7a2
+int64_t __cdecl func_0xB7A2( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v2; // rax
+    int64_t v1;
+
+    v1 = (uint32_t)(uint8_t)(0xFFFFFFFFFFFFF00 | 1152921504606846975 - p2 + p2 < p2) & 0xFFFFFFFFFFFFFF00 | (uint32_t)(uint8_t)(0xFFFFFFFFFFFFF00 | 1152921504606846975 - p2 + p2 < p2) != 0;
+    if( (uint8_t)v1 != 0 ) {
+        if( 2305843009213693951 - p2 + p2 < p2 ) {
+            std::__throw_bad_array_new_length_2();
+        }
+        std::__throw_bad_alloc_2();
+    }
+    new_2( p2 * 8 );
+    return v2;
+}
+
+// VA=0xb80c
+void __cdecl func_0xB80C( int64_t p1, int64_t p2, int64_t p3 )
+{
+    delete_2( p2 );
+}
+
+// VA=0xb833
+void __cdecl func_0xB833( int64_t p1, int64_t p2 )
+{
+    func_0xBB46( p1, p2 );
+}
+
+// VA=0xb85d
+int64_t __cdecl func_0xB85D( int64_t p1 )
+{
+    uint64_t local_0x38; // [rsp-56]
+    uint64_t local_0x30; // [rsp-48]
+    uint64_t local_0x28; // [rsp-40]
+    uint64_t local_0x20; // [rsp-32]
+    uint64_t local_0x18; // [rsp-24]
+    uint64_t local_0x10; // [rsp-16]
+    void * fs; // fs
+    int64_t v1; // rax
+
+    local_0x10 = *((uint8_t *)fs + 40);
+    local_0x38 = 9223372036854775807;
+    local_0x28 = p1;
+    local_0x20 = p1;
+    local_0x18 = p1;
+    local_0x30 = 9223372036854775807;
+    v1 = func_0xBA0E( &local_0x38, &local_0x30 );
+    if( *((uint8_t *)fs + 40) != local_0x10 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return *v1;
+}
+
+// VA=0xb8de
+inline int64_t __cdecl func_0xB8DE( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xb8f0
+void __cdecl func_0xB8F0( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1;
+
+    v1 = (uint32_t)(uint8_t)(0x7FFFFFFFFFFFFF00 | 9223372036854775807 - p2 + p2 < p2) & 0xFFFFFFFFFFFFFF00 | (uint32_t)(uint8_t)(0x7FFFFFFFFFFFFF00 | 9223372036854775807 - p2 + p2 < p2) != 0;
+    if( (uint8_t)v1 != 0 ) {
+        std::__throw_bad_alloc_2();
+    }
+    new_2( p2 );
+}
+
+// VA=0xb941
+void __cdecl func_0xB941( int64_t p1, int64_t p2, int64_t p3, int64_t p4 )
+{
+    func_0xBB95( p1, p2, p3, p4 );
+}
+
+// VA=0xb9a8
+void __cdecl func_0xB9A8( int64_t p1, int64_t p2 )
+{
+    *p1 = p2;
+}
+
+// VA=0xb9d5
+void __cdecl func_0xB9D5( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBBFA( p1, p2, p3 );
+}
+
+// VA=0xba0e
+int64_t __cdecl func_0xBA0E( int64_t p1, int64_t p2 )
+{
+    if( *p2 >= *p1 ) {
+        p2 = p1;
+    }
+    return p2;
+}
+
+// VA=0xba3d
+void __cdecl func_0xBA3D( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBC3D( p1, p2, p3 );
+}
+
+// VA=0xba8c
+void __cdecl func_0xBA8C( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBCAB( p1, p2, p3 );
+}
+
+// VA=0xbadc
+void __cdecl func_0xBADC( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1;
+
+    v1 = (uint32_t)(uint8_t)(0x1FFFFFFFFFFFF00 | 144115188075855871 - p2 + p2 < p2) & 0xFFFFFFFFFFFFFF00 | (uint32_t)(uint8_t)(0x1FFFFFFFFFFFF00 | 144115188075855871 - p2 + p2 < p2) != 0;
+    if( (uint8_t)v1 != 0 ) {
+        if( 288230376151711743 - p2 + p2 < p2 ) {
+            std::__throw_bad_array_new_length_2();
+        }
+        std::__throw_bad_alloc_2();
+    }
+    new_2( p2 * 64 );
+}
+
+// VA=0xbb46
+void __cdecl func_0xBB46( int64_t p1, int64_t p2 )
+{
+    while( p2 != p1 ) {
+        func_0xBD2B( p1 );
+        p1 += 64;
+    }
+}
+
+// VA=0xbb83
+inline int64_t __cdecl func_0xBB83( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbb95
+int64_t __cdecl func_0xBB95( int64_t p1, int64_t p2, int64_t p3, int64_t p4 )
+{
+    if( p2 > p1 ) {
+        memmove_2( p3, p1, p2 - p1 );
+    }
+    return p3 + p2 - p1;
+}
+
+// VA=0xbbe8
+inline int64_t __cdecl func_0xBBE8( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbbfa
+void __cdecl func_0xBBFA( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBD4A( p1, p2, p3 );
+}
+
+// VA=0xbc2b
+inline int64_t __cdecl func_0xBC2B( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbc3d
+void __cdecl func_0xBC3D( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBDAB( p1, p2, p3 );
+}
+
+// VA=0xbcab
+void __cdecl func_0xBCAB( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBDF2( p1, p2, p3 );
+}
+
+// VA=0xbd19
+inline int64_t __cdecl func_0xBD19( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbd2b
+void __cdecl func_0xBD2B( int64_t p1 )
+{
+    func_0x943C( p1 );
+}
+
+// VA=0xbd4a
+void __cdecl func_0xBD4A( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1; // rax
+    int64_t v2; // rax
+
+    v1 = func_0xBE23( p2 );
+    v2 = func_0xBE23( p1 );
+    func_0xBE49( v2, v1, p3 );
+}
+
+// VA=0xbd99
+inline int64_t __cdecl func_0xBD99( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbdab
+int64_t __cdecl func_0xBDAB( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1; // rax
+
+    func_0xBEB7( p1, p2, p3 );
+    return v1;
+}
+
+// VA=0xbddc
+inline int64_t __cdecl func_0xBDDC( int64_t p1, int64_t p2 )
+{
+    return p2;
+}
+
+// VA=0xbdf2
+int64_t __cdecl func_0xBDF2( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1; // rax
+
+    func_0xBEE8( p1, p2, p3 );
+    return v1;
+}
+
+// VA=0xbe23
+int64_t __cdecl func_0xBE23( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbe49
+void __cdecl func_0xBE49( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBF41( p1, p2, p3 );
+}
+
+// VA=0xbeb7
+void __cdecl func_0xBEB7( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xBF88( p1, p2, p3 );
+}
+
+// VA=0xbee8
+void __cdecl func_0xBEE8( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xC010( p1, p2, p3 );
+}
+
+// VA=0xbf1a
+inline int64_t __cdecl func_0xBF1A( int64_t p1 )
+{
+    return *p1;
+}
+
+// VA=0xbf2f
+inline int64_t __cdecl func_0xBF2F( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xbf41
+int64_t __cdecl func_0xBF41( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int64_t v1; // rax
+
+    func_0xC0AF( p1, p2, p3 );
+    return v1;
+}
+
+// VA=0xbf72
+inline int64_t __cdecl func_0xBF72( int64_t p1, int64_t p2 )
+{
+    return p2;
+}
+
+// VA=0xbf88
+int64_t __cdecl func_0xBF88( int64_t p1, int64_t p2, int64_t p3 )
+{
+    uint32_t v1; // rax
+
+    v1 = (uint32_t)(uint8_t)p2 - p1 >> 3 & 0xFFFFFFFFFFFFFF00 | p2 - p1 >> 3 > 1;
+    if( v1 != 0 ) {
+        memmove_2( p3, p1, (p2 - p1 >> 3) * 8 );
+    } else if( p2 - p1 >> 3 == 1 ) {
+        *p3 = *p1;
+    }
+    return p3 + (p2 - p1 >> 3) * 8;
+}
+
+// VA=0xc010
+int64_t __cdecl func_0xC010( int64_t p1, int64_t p2, int64_t p3 )
+{
+    uint32_t v1; // rax
+
+    v1 = (uint32_t)(uint8_t)p2 - p1 >> 3 & 0xFFFFFFFFFFFFFF00 | p2 - p1 >> 3 > 1;
+    if( v1 != 0 ) {
+        memmove_2( p3 - (p2 - p1 >> 3) * 8, p1, (p2 - p1 >> 3) * 8 );
+    } else if( p2 - p1 >> 3 == 1 ) {
+        *(p3 + -8) = *p1;
+    }
+    return p3 - (p2 - p1 >> 3) * 8;
+}
+
+// VA=0xc0af
+void __cdecl func_0xC0AF( int64_t p1, int64_t p2, int64_t p3 )
+{
+    func_0xC101( p1, p2, p3 );
+}
+
+// VA=0xc0e0
+inline void __cdecl func_0xC0E0( int64_t p1, int64_t p2 )
+{
+    *p1 = *p2;
+}
+
+// VA=0xc101
+int64_t __cdecl func_0xC101( int64_t p1, int64_t p2, int64_t p3 )
+{
+    if( (uint32_t)(uint8_t)(p2 - p1 & 0xFFFFFFFFFFFFFF00 | p2 - p1 > 1) != 0 ) {
+        memmove_2( p3, p1, p2 - p1 );
+    } else if( p2 - p1 == 1 ) {
+        func_0xC175( p3, p1 );
+    }
+    return p3 + p2 - p1;
+}
+
+// VA=0xc175
+void __cdecl func_0xC175( int64_t p1, int64_t p2 )
+{
+    *p1 = (uint32_t)*p2;
+}
+
+// VA=0xc1a1
+inline int64_t __cdecl func_0xC1A1( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0xc1b3
+void __cdecl func_0xC1B3( int64_t p1 )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_6( &data_0x163E0 );
+}
+
+// VA=0xc1dc
+void __cdecl func_0xC1DC( int64_t p1 )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_8( &data_0x163E0 );
+}
+
+// VA=0xc205
+void __cdecl func_0xC205( void )
+{
+    system_2( "clear" );
+}
+
+// VA=0xc21f
+void __cdecl func_0xC21F( void )
+{
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x11480 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x114F8 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x11480 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||                                                                                                                  ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||     _____    __          __  _       ____            _    _____ _                     ____        _   _          ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||    |  __ \\   \\ \\        / / | |     |  _ \\          | |  / ____| |                   |  _ \\      | | | |         ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||    | |  | |_ _\\ \\  /\\  / /__| |__   | |_) | __ _  __| | | |    | |__   ___  ___ ___  | |_) | ___ | |_| |         ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||    | |  | | '__\\ \\/  \\/ / _ \\ '_ \\  |  _ < / _` |/ _` | | |    | '_ \\ / _ \\/ __/ __| |  _ < / _ \\| __| |         ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||    | |__| | |   \\  /\\  /  __/ |_) | | |_) | (_| | (_| | | |____| | | |  __/\\__ \\__ \\ | |_) | (_) | |_|_|         ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||    |_____/|_|    \\/  \\/ \\___|_.__/  |____/ \\__,_|\\__,_|  \\_____|_| |_|\\___||___/___/ |____/ \\___/ \\__(_)         ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "||                                                                                                                  ||\n" );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x11480 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x114F8 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x11480 );
+    std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x118B8 );
+}
+
+// VA=0xc3a1
+void __cdecl func_0xC3A1( int32_t p1 )
+{
+    if( (uint32_t)(int8_t)p1 < 115 ) {
+        goto (int32_t)*(&data_0x1194C + ((uint32_t)(int8_t)p1 - 66) * 4) + &data_0x1194C;
+    } else {
+        return;
+    }
+}
+
+// VA=0xc3e5
+void __cdecl func_0xC3E5( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118BA );
+}
+
+// VA=0xc408
+void __cdecl func_0xC408( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118C6 );
+}
+
+// VA=0xc42b
+void __cdecl func_0xC42B( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118D2 );
+}
+
+// VA=0xc44e
+void __cdecl func_0xC44E( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118DE );
+}
+
+// VA=0xc471
+void __cdecl func_0xC471( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118EA );
+}
+
+// VA=0xc494
+void __cdecl func_0xC494( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x118F6 );
+}
+
+// VA=0xc4b7
+void __cdecl func_0xC4B7( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x11902 );
+}
+
+// VA=0xc4da
+void __cdecl func_0xC4DA( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x1190E );
+}
+
+// VA=0xc4fa
+void __cdecl func_0xC4FA( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x1191A );
+}
+
+// VA=0xc51a
+void __cdecl func_0xC51A( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x11926 );
+}
+
+// VA=0xc53a
+void __cdecl func_0xC53A( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x11932 );
+}
+
+// VA=0xc55a
+void __cdecl func_0xC55A( void )
+{
+    fflush_2( stdout );
+    system_2( &data_0x1193E );
+}
+
+// VA=0xc57c
+void __cdecl func_0xC57C( void )
+{
+    std::operator<<<std::char_traits<char> >_5( &std::cout, "Commands: (N)ew game\t(M)ove \t(Q)uit \n" );
+}
+
+// VA=0xc5a0
+void __cdecl func_0xC5A0( void )
+{
+    std::ostream & (__cdecl * v1)( std::ostream & p1 ); // rax
+
+    v1 = std::operator<<<char, std::char_traits<char>, std::allocator<char> >_2( &std::cout, &data_0x163E0 );
+    std::ostream::operator<<_8( v1 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_8( &data_0x163E0 );
+}
+
+// VA=0xc5ef
+void __cdecl func_0xC5EF( int32_t p1, int64_t p2, int64_t p3, int64_t p4 )
+{
+    uint8_t v2;
+    uint8_t v1;
+    uint8_t local_0x1D; // [rsp-29]
+    uint32_t local_0x1C; // [rsp-28]
+    uint32_t local_0x18; // [rsp-24]
+    uint32_t local_0x14; // [rsp-20]
+    uint32_t local_0x10; // [rsp-16]
+    int v3; // rax
+
+    local_0x1C = 0;
+    while( (int32_t)local_0x1C <= 2 ) {
+        local_0x18 = 0;
+        while( (int32_t)local_0x18 <= 3 ) {
+            local_0x14 = 0;
+            local_0x1D = local_0x14;
+            while( (int32_t)local_0x14 <= 5 ) {
+                if( (int32_t)local_0x1C == 1 && (int32_t)local_0x14 == 2 ) {
+                    v1 = *((int32_t)local_0x18 + (int32_t)local_0x18 + p4 + p1 * 8 + 4032);
+                    if( (uint8_t)((uint32_t)v1 & 0xFFFFFFFFFFFFFF00 | v1 != 32) == 0 ) {
+                        std::operator<<<std::char_traits<char> >_5( &std::cout, p2 );
+                    } else {
+                        func_0xC3A1( (uint32_t)(int8_t)*((int32_t)local_0x18 + (int32_t)local_0x18 + p4 + p1 * 8 + 4032) );
+                        local_0x1D = 1;
+                    }
+                } else if( (int32_t)local_0x1C == 1 && (int32_t)local_0x14 == 3 && local_0x1D != 0 && &data_0x11A37 == p2 ) {
+                    std::operator<<<std::char_traits<char> >_5( &std::cout, p3 );
+                } else {
+                    std::operator<<<std::char_traits<char> >_5( &std::cout, p2 );
+                }
+                local_0x14 = (int32_t)local_0x14 + 1;
+            }
+            local_0x10 = 0;
+            local_0x1D = local_0x10;
+            while( (int32_t)local_0x10 <= 5 ) {
+                if( (int32_t)local_0x1C == 1 && (int32_t)local_0x10 == 2 ) {
+                    v2 = *((int32_t)local_0x18 + (int32_t)local_0x18 + 1 + p4 + p1 * 8 + 4032);
+                    if( (uint8_t)((uint32_t)v2 & 0xFFFFFFFFFFFFFF00 | v2 != 32) == 0 ) {
+                        std::operator<<<std::char_traits<char> >_5( &std::cout, p3 );
+                    } else {
+                        func_0xC3A1( (uint32_t)(int8_t)*((int32_t)local_0x18 + (int32_t)local_0x18 + 1 + p4 + p1 * 8 + 4032) );
+                        local_0x1D = 1;
+                    }
+                } else if( (int32_t)local_0x1C == 1 && (int32_t)local_0x10 == 3 && local_0x1D != 0 && &data_0x11A37 == p3 ) {
+                    std::operator<<<std::char_traits<char> >_5( &std::cout, p2 );
+                } else {
+                    std::operator<<<std::char_traits<char> >_5( &std::cout, p3 );
+                }
+                local_0x10 = (int32_t)local_0x10 + 1;
+            }
+            local_0x18 = (int32_t)local_0x18 + 1;
+        }
+        if( (int32_t)local_0x1C == 1 ) {
+            v3 = std::operator<<<std::char_traits<char> >_5( &std::cout, "   " );
+            std::ostream::operator<<_6( v3 );
+        }
+        std::operator<<<std::char_traits<char> >_5( &std::cout, &data_0x118B8 );
+        local_0x1C = (int32_t)local_0x1C + 1;
+    }
+}
+
+// VA=0xcd70
+void __cdecl func_0xCD70( void )
+{
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_14( &data_0x163E0 );
+    __cxa_atexit_2( std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string, &data_0x163E0, &data_0x16008 );
+}
+
+// VA=0xcdad
+void __cdecl func_0xCDAD( void )
+{
+    func_0xCD70();
+}
+
+// VA=0xcdbc
+inline int64_t __cdecl func_0xCDBC( int64_t p1, int64_t p2 )
+{
+    return p2 + *p1;
+}
+
+// VA=0x10a8f
+int32_t __cdecl func_0x10A8F( int64_t p1, int64_t p2, int64_t p3 )
+{
+    int v1; // rax
+
+    if( p3 == 0 ) {
+        v1 = 0;
+    } else {
+        v1 = memcmp_2( p1, p2, p3 );
+    }
+    return v1;
+}
+
+// VA=0x10acf
+int64_t __cdecl func_0x10ACF( int64_t p1 )
+{
+    int64_t v1; // rax
+
+    return strlen_2( p1 );
+}
+
+// VA=0x10aed
+inline int64_t __cdecl func_0x10AED( int64_t p1 )
+{
+    return *p1;
+}
+
+// VA=0x10ca2
+void __cdecl std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >( char * p1, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > & p2 )
+{
+    uint8_t local_0x21; // [rsp-33]
+    uint8_t local_0x20[7]; // [rsp-32]
+    int64_t rdx; // rdx
+    void * fs; // fs
+    int64_t v1; // rax
+    int64_t v2; // rax
+    int64_t v3; // rax
+
+    local_0x20[0] = *((uint8_t *)fs + 40);
+    local_0x20[0] = *((uint8_t *)fs + 40);
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::get_allocator_2( &local_0x21, rdx );
+    v1 = std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_2( rdx );
+    v2 = std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str_2( rdx );
+    v3 = func_0x10ACF( p2 );
+    func_0x10DB9( p1, p2, v3, v2, v1, &local_0x21 );
+    if( *((uint8_t *)fs + 40) != local_0x20[0] ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+}
+
+// VA=0x10d8d
+int32_t __cdecl func_0x10D8D( int64_t p1, int64_t p2 )
+{
+    int32_t v1; // rax
+
+    v1 = func_0x10F6D( p1, p2 );
+    return v1 ^ 0x1;
+}
+
+// VA=0x10db9
+int64_t __cdecl func_0x10DB9( int64_t p1, int64_t p2, int64_t p3, int64_t p4, int64_t p5, int64_t p6 )
+{
+    uint64_t v1;
+    void * fs; // fs
+
+    v1 = *((uint8_t *)fs + 40);
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_12( p1 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve_2( p1 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_4( p1, p2 );
+    std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_4( p1, p4 );
+    if( *((uint8_t *)fs + 40) != v1 ) {
+        __stack_chk_fail_2();
+        // Note: Program behavior is undefined if control flow reaches this location.
+        return;
+    }
+    return p1;
+}
+
+// VA=0x10edb
+inline int64_t __cdecl func_0x10EDB( int64_t p1 )
+{
+    return p1;
+}
+
+// VA=0x10f6d
+int32_t __cdecl func_0x10F6D( int64_t p1, int64_t p2 )
+{
+    int64_t v1; // rax
+    int64_t v2; // rax
+    int64_t v4; // rax
+    int64_t v5; // rax
+    int32_t v6; // rax
+    int32_t v3; // rax
+
+    v1 = std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_2( p1 );
+    v2 = func_0x10ACF( p2 );
+    if( v2 == v1 ) {
+        v4 = std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_2( p1 );
+        v5 = std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data_2( p1 );
+        v6 = func_0x10A8F( v5, p2, v4 );
+        if( (uint32_t)v6 == 0 ) {
+            v3 = 1;
+        } else {
+            return 0;
+        }
+    } else {
+        v3 = 0;
+    }
+    return v3;
+}
+
+// VA=0x16440
+void __unknown __cxa_finalize_1( void )
+{
+    goto &__cxa_finalize_1;
+}
+
+// VA=0x16448
+void __unknown std::endl<char, std::char_traits<char> >_1( void )
+{
+    goto &std::endl<char, std::char_traits<char> >_1;
+}
+
+// VA=0x16450
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string_1;
+}
+
+// VA=0x16458
+void __unknown __libc_start_main_1( void )
+{
+    goto &__libc_start_main_1;
+}
+
+// VA=0x16460
+void __unknown _ITM_deregisterTMCloneTable_1( void )
+{
+    goto &_ITM_deregisterTMCloneTable_1;
+}
+
+// VA=0x16468
+void __unknown __gmon_start___1( void )
+{
+    goto &__gmon_start___1;
+}
+
+// VA=0x16470
+void __unknown _ITM_registerTMCloneTable_1( void )
+{
+    goto &_ITM_registerTMCloneTable_1;
+}
+
+// VA=0x16478
+void __unknown __gxx_personality_v0( void )
+{
+    goto &__gxx_personality_v0;
+}
+
+// VA=0x16480
+void __unknown std::out_of_range( void )
+{
+    goto &std::out_of_range;
+}
+
+// VA=0x16488
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_3( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_3;
+}
+
+// VA=0x16490
+void __unknown std::chrono::_V2::system_clock::now_1( void )
+{
+    goto &std::chrono::_V2::system_clock::now_1;
+}
+
+// VA=0x16498
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_2( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_2;
+}
+
+// VA=0x164a0
+void __unknown std::getline<char, std::char_traits<char>, std::allocator<char> >_1( void )
+{
+    goto &std::getline<char, std::char_traits<char>, std::allocator<char> >_1;
+}
+
+// VA=0x164a8
+void __unknown std::ostream::operator<<_3( void )
+{
+    goto &std::ostream::operator<<_3;
+}
+
+// VA=0x164b0
+void __unknown std::basic_ifstream<char, std::char_traits<char> >::~basic_ifstream_1( void )
+{
+    goto &std::basic_ifstream<char, std::char_traits<char> >::~basic_ifstream_1;
+}
+
+// VA=0x164b8
+void __unknown std::__throw_bad_alloc_1( void )
+{
+    goto &std::__throw_bad_alloc_1;
+}
+
+// VA=0x164c0
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::get_allocator_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::get_allocator_1;
+}
+
+// VA=0x164c8
+char * __cdecl ctime( long * __timer )
+{
+    goto &ctime;
+}
+
+// VA=0x164d0
+void __unknown __cxa_begin_catch_1( void )
+{
+    goto &__cxa_begin_catch_1;
+}
+
+// VA=0x164d8
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str_1;
+}
+
+// VA=0x164e0
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_5( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_5;
+}
+
+// VA=0x164e8
+unsigned long __cdecl strlen( char * __s )
+{
+    goto &strlen;
+}
+
+// VA=0x164f0
+int __cdecl memcmp( void * __s1, void * __s2, unsigned long __n )
+{
+    goto &memcmp;
+}
+
+// VA=0x164f8
+void __unknown __cxa_allocate_exception_1( void )
+{
+    goto &__cxa_allocate_exception_1;
+}
+
+// VA=0x16500
+void __unknown std::__throw_length_error_1( void )
+{
+    goto &std::__throw_length_error_1;
+}
+
+// VA=0x16508
+void * __cdecl memset( void * __s, int __c, unsigned long __n )
+{
+    goto &memset;
+}
+
+// VA=0x16510
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_6( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_6;
+}
+
+// VA=0x16518
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_4( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_4;
+}
+
+// VA=0x16520
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size_1;
+}
+
+// VA=0x16528
+int __cdecl isupper( int p0 )
+{
+    goto &isupper;
+}
+
+// VA=0x16530
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::is_open_1( void )
+{
+    goto &std::basic_ofstream<char, std::char_traits<char> >::is_open_1;
+}
+
+// VA=0x16538
+void __unknown std::__throw_bad_array_new_length_1( void )
+{
+    goto &std::__throw_bad_array_new_length_1;
+}
+
+// VA=0x16540
+void * __cdecl memcpy( void * __dest, void * __src, unsigned long __n )
+{
+    goto &memcpy;
+}
+
+// VA=0x16548
+int __cdecl system( char * __command )
+{
+    goto &system;
+}
+
+// VA=0x16550
+void __unknown __cxa_atexit_1( void )
+{
+    goto &__cxa_atexit_1;
+}
+
+// VA=0x16558
+void __unknown std::operator<<<char, std::char_traits<char>, std::allocator<char> >_1( void )
+{
+    goto &std::operator<<<char, std::char_traits<char>, std::allocator<char> >_1;
+}
+
+// VA=0x16560
+void __unknown delete_1( void )
+{
+    goto &delete_1;
+}
+
+// VA=0x16568
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_5( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_5;
+}
+
+// VA=0x16570
+void __unknown std::operator<<<std::char_traits<char> >_3( void )
+{
+    goto &std::operator<<<std::char_traits<char> >_3;
+}
+
+// VA=0x16578
+void __unknown new_1( void )
+{
+    goto &new_1;
+}
+
+// VA=0x16580
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::substr_1;
+}
+
+// VA=0x16588
+void __unknown std::ostream::operator<<_4( void )
+{
+    goto &std::ostream::operator<<_4;
+}
+
+// VA=0x16590
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_2( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_2;
+}
+
+// VA=0x16598
+noreturn void __cdecl __stack_chk_fail( void )
+{
+    goto &__stack_chk_fail;
+}
+
+// VA=0x165a0
+void __unknown std::operator<<<std::char_traits<char> >_2( void )
+{
+    goto &std::operator<<<std::char_traits<char> >_2;
+}
+
+// VA=0x165a8
+int __cdecl fflush( struct _IO_FILE * __stream )
+{
+    goto &fflush;
+}
+
+// VA=0x165b0
+noreturn void __cdecl exit( int __status )
+{
+    goto &exit;
+}
+
+// VA=0x165b8
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_5( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_5;
+}
+
+// VA=0x165c0
+void __unknown std::basic_ios<char, std::char_traits<char> >::operator bool() const_1( void )
+{
+    goto &std::basic_ios<char, std::char_traits<char> >::operator bool() const_1;
+}
+
+// VA=0x165c8
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_3( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator+=_3;
+}
+
+// VA=0x165d0
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data_1;
+}
+
+// VA=0x165d8
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare_1;
+}
+
+// VA=0x165e0
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_4( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator=_4;
+}
+
+// VA=0x165e8
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_7( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_7;
+}
+
+// VA=0x165f0
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_8( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_8;
+}
+
+// VA=0x165f8
+void __unknown usleep_1( void )
+{
+    goto &usleep_1;
+}
+
+// VA=0x16600
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::close_1( void )
+{
+    goto &std::basic_ofstream<char, std::char_traits<char> >::close_1;
+}
+
+// VA=0x16608
+int __cdecl tolower( int __c )
+{
+    goto &tolower;
+}
+
+// VA=0x16610
+void __unknown __cxa_rethrow_1( void )
+{
+    goto &__cxa_rethrow_1;
+}
+
+// VA=0x16618
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::~basic_ofstream_1( void )
+{
+    goto &std::basic_ofstream<char, std::char_traits<char> >::~basic_ofstream_1;
+}
+
+// VA=0x16620
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length_1;
+}
+
+// VA=0x16628
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve_1( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve_1;
+}
+
+// VA=0x16630
+void __unknown std::basic_ifstream<char, std::char_traits<char> >::basic_ifstream_1( void )
+{
+    goto &std::basic_ifstream<char, std::char_traits<char> >::basic_ifstream_1;
+}
+
+// VA=0x16638
+void * __cdecl memmove( void * __dest, void * __src, unsigned long __n )
+{
+    goto &memmove;
+}
+
+// VA=0x16640
+void __unknown __cxa_end_catch_1( void )
+{
+    goto &__cxa_end_catch_1;
+}
+
+// VA=0x16648
+void __unknown __cxa_throw_1( void )
+{
+    goto &__cxa_throw_1;
+}
+
+// VA=0x16650
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_9( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string_9;
+}
+
+// VA=0x16658
+void __unknown std::ostream::operator<<_5( void )
+{
+    goto &std::ostream::operator<<_5;
+}
+
+// VA=0x16660
+void __unknown _Unwind_Resume_1( void )
+{
+    goto &_Unwind_Resume_1;
+}
+
+// VA=0x16668
+int __cdecl toupper( int __c )
+{
+    goto &toupper;
+}
+
+// VA=0x16670
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_3( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append_3;
+}
+
+// VA=0x16678
+void __unknown std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream_1( void )
+{
+    goto &std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream_1;
+}
+
+// VA=0x16680
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_2( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_2;
+}
+
+// VA=0x16688
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_3( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[]_3;
+}
+
+// VA=0x16690
+void __unknown std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_3( void )
+{
+    goto &std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::find_3;
+}
+
+

@@ -1,0 +1,6 @@
+Flag: DrWeb2024{Why_Pr0_m4x_wh3n_CX?}
+Offset: 0x7C472C (8144684) in BadWebble.enc
+Block: 199 (zero-based index 198)
+Frame within block: 8
+Literal record: 0x7C4728 (10 words)
+Re-encoding: 31 source bytes matched exactly

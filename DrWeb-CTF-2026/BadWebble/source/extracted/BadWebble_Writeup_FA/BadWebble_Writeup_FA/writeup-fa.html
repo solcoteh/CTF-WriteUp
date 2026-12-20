@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رایتاپ فارسی BadWebble</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff;
+      --ink: #172a2a;
+      --muted: #465858;
+      --accent: #006451;
+      --line: #d3e1dd;
+      --wash: #eff7f4;
+      --code: #142a29;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      background: #edf2ef;
+      color: var(--ink);
+      font: 16px/1.95 Vazirmatn, "Noto Sans Arabic", Tahoma, sans-serif;
+    }
+    main {
+      max-width: 57rem;
+      margin: clamp(0rem, 3vw, 2rem) auto;
+      padding: clamp(1.15rem, 5vw, 3.5rem);
+      background: var(--paper);
+      border-block-start: 5px solid var(--accent);
+    }
+    h1, h2, h3 { line-height: 1.55; margin: 0; }
+    h1 { font-size: clamp(1.85rem, 5vw, 3rem); }
+    h2 { font-size: 1.4rem; margin-block-end: 0.6rem; }
+    h3 { font-size: 1.06rem; margin-block-start: 1.25rem; }
+    p { margin: 0.6rem 0 0.9rem; }
+    header p { color: var(--muted); }
+    section { margin-block-start: 2rem; padding-block-start: 1.35rem; border-block-start: 1px solid var(--line); }
+    .contents, .callout { padding: .8rem 1rem; background: var(--wash); border-inline-start: 3px solid var(--accent); }
+    .contents { margin-block-start: 1.5rem; }
+    .contents ol { margin: .25rem 0; }
+    .contents a, a { color: var(--accent); text-underline-offset: .18em; }
+    ul, ol { padding-inline-start: 1.5rem; }
+    code { direction: ltr; unicode-bidi: isolate; font-family: "Cascadia Mono", "DejaVu Sans Mono", Consolas, monospace; font-size: .88em; }
+    :not(pre) > code { display: inline-block; max-width: 100%; padding: 0 .25em; background: var(--wash); color: #134a3c; overflow-wrap: anywhere; }
+    pre { direction: ltr; text-align: left; overflow-x: auto; margin: .75rem 0 1.05rem; padding: .8rem 1rem; background: var(--code); color: #f0fff9; line-height: 1.65; border-radius: .35rem; }
+    pre code { unicode-bidi: normal; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { padding: .45rem .6rem; text-align: start; border-block-end: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--wash); }
+    @media print {
+      body, main { background: #fff; }
+      main { margin: 0; padding: 0; border: 0; }
+      h2, h3 { break-after: avoid; }
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; color: #111; background: #f1f5f3; break-inside: avoid; }
+      tr { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>رایتاپ <bdi>BadWebble</bdi></h1>
+    <p>باز کردن آرشیو، خواندن اسمبلی <bdi>ARM</bdi> و بیرون کشیدن فلگ از دادهٔ فریم ویدیو</p>
+    <p class="callout"><strong>دستهٔ چالش</strong> مهندسی معکوس و تحلیل فایل، همراه با بازسازی یک تبدیل بایتی ساده</p>
+  </header>
+
+  <nav class="contents" aria-label="فهرست رایتاپ">
+    <strong>فهرست مراحل</strong>
+    <ol>
+      <li><a href="#unpack">باز کردن آرشیو</a></li>
+      <li><a href="#triage">شناخت فایل‌ها و پلتفرم</a></li>
+      <li><a href="#elf">پیدا کردن ثابت‌ها و عملیات در ELF</a></li>
+      <li><a href="#decode">ساخت رمزگشای بایتی</a></li>
+      <li><a href="#flag">استخراج و راستی‌آزمایی فلگ</a></li>
+      <li><a href="#package">فایل‌های همراه و منابع</a></li>
+    </ol>
+  </nav>
+
+  <section id="unpack" aria-labelledby="unpack-title">
+    <h2 id="unpack-title">۱. آرشیو رو باز کنیم</h2>
+    <p>صورت چالش می‌پرسه آیا دستگاه جدیدمون می‌تونه ویدیوی جدید رو اجرا کنه. فایل ورودی <code>BadWebble.tar.gz</code> اسم یک آرشیو عادی رو داره، ولی محتوای لایهٔ بیرونی با <bdi>OpenPGP</bdi> و گذرواژهٔ <code>drweb</code> رمز شده. خروجیِ رمزگشایی رو با یک اسم جدا ذخیره می‌کنیم تا نسخهٔ ورودی برای مقایسه در دسترس بمونه.</p>
+    <p>بعد از باز کردن ZIP، ترمینال رو در همین پوشه باز کن. برای مسیر اصلی به <bdi>GnuPG</bdi>، ابزار <code>tar</code> و <bdi>Python 3</bdi> نیاز داری. در ویندوز، اگر <code>gpg</code> در مسیر فرمان‌ها باشه، همین چند دستور در <bdi>PowerShell</bdi> هم کار می‌کنن.</p>
+    <pre><code>gpg --output BadWebble.decrypted.tar.gz --decrypt BadWebble.tar.gz
+tar -tzf BadWebble.decrypted.tar.gz
+mkdir extracted
+tar -xzf BadWebble.decrypted.tar.gz -C extracted</code></pre>
+    <p>وقتی <bdi>GPG</bdi> گذرواژه خواست، <code>drweb</code> رو وارد کن. دستور دوم فهرست آرشیو رو نشان می‌ده و دستور آخر هر سه فایل رو در پوشهٔ <code>extracted</code> قرار می‌ده.</p>
+    <p>برای مقایسهٔ ورودی با نسخه‌ای که در این تحلیل استفاده شد، می‌تونی قبل از استخراج هش رو چک کنی. مقدار مورد انتظار در <code>SHA256SUMS.txt</code> هم هست.</p>
+    <pre><code>sha256sum BadWebble.tar.gz</code></pre>
+    <p>معادل این دستور در <bdi>PowerShell</bdi>، دستور <code>Get-FileHash BadWebble.tar.gz -Algorithm SHA256</code> است.</p>
+  </section>
+
+  <section id="triage" aria-labelledby="triage-title">
+    <h2 id="triage-title">۲. هر فایل چه نقشی داره؟</h2>
+    <div class="table-wrap" role="region" aria-label="محتویات آرشیو">
+      <table>
+        <thead><tr><th scope="col">فایل</th><th scope="col">حجم به بایت</th><th scope="col">نتیجهٔ بررسی</th></tr></thead>
+        <tbody>
+          <tr><td><code>BadWebble.elf</code></td><td><bdi>10,180</bdi></td><td>برنامهٔ <bdi>ARM32 little-endian</bdi>، لینک ایستا و بدون نمادهای عادیِ دیباگ. مسیر خواندن داده و ثابت‌های تبدیل داخل همین برنامه است.</td></tr>
+          <tr><td><code>BadWebble.enc</code></td><td><bdi>8,192,000</bdi></td><td>دادهٔ باینریِ تبدیل‌شده. بخش حاوی فلگ بعد از بازسازی تبدیل، ساختار فریم پیدا می‌کنه.</td></tr>
+          <tr><td><code>BadWebble.mp3</code></td><td><bdi>4,958,366</bdi></td><td>متادیتا نام <bdi>Rick Astley</bdi> و آهنگ <bdi>Never Gonna Give You Up</bdi> رو نشان می‌ده. فایل صوتی جداگانه در رشته‌های خود برنامه هم دیده می‌شه.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>برای تکرار شناسایی در لینوکس یا <bdi>WSL</bdi> از دستورهای زیر استفاده کن. برای اجرای اسکریپت آخر، نصب این ابزارهای بررسی اختیاریه.</p>
+    <pre><code>file extracted/BadWebble.*
+readelf -hW -lW -AW extracted/BadWebble.elf
+strings -a -t x extracted/BadWebble.elf
+ffprobe -v error -show_entries format_tags=artist,title extracted/BadWebble.mp3
+od -Ax -tx1 -N 96 extracted/BadWebble.enc</code></pre>
+    <p><code>readelf</code> معماری <bdi>ARMv4T</bdi> و نقطهٔ ورود <code>0x9484</code> رو نشون می‌ده. در خروجی <code>strings</code> هم مسیر <code>4:\BadWebble\BadWebble.enc</code>، نام <code>BadWebble.mp3</code> و پیام <code>playfile report</code> دیده می‌شن. مسیر فایل و شکل فراخوانی‌ها با محیط برنامه‌های گوشی‌های زیمنس سازگاره. مستندات <bdi>SWILIB</bdi> کمک می‌کنه بفهمیم چرا فراخوانی‌های فایل و رسانه از جدول توابع می‌گذرن. <a href="https://github.com/siemens-mobile-hacks/sdk/blob/master/swilib/README.md" rel="noreferrer">مستندات SWILIB</a></p>
+    <p>در ابتدای <code>.enc</code> بایت‌هایی مثل <code>DE AD</code>، <code>BE EF</code> و <code>A1 A2</code> بارها دیده می‌شن. تکرار در فاصله‌های ۱۶تایی یک سرنخ برای تبدیل دوره‌ایه. حالا می‌شه این حدس رو کنار ثابت‌های خود برنامه گذاشت و بررسی کرد.</p>
+  </section>
+
+  <section id="elf" aria-labelledby="elf-title">
+    <h2 id="elf-title">۳. از ELF چی درمیاریم؟</h2>
+    <p>برای دنبال کردن اسمبلی می‌تونی فایل رو در <bdi>Ghidra</bdi> باز کنی یا از <code>objdump</code> با پشتیبانی ARM استفاده کنی. آدرس‌های این بخش آدرس مجازی داخل ELF هستن. گزیدهٔ دستورهایی که در تحلیل استفاده کردم در <a href="arm-evidence.txt">arm-evidence.txt</a> آمده.</p>
+    <pre><code>arm-linux-gnueabi-objdump -D -j .text extracted/BadWebble.elf
+readelf -x .data -x .rodata extracted/BadWebble.elf</code></pre>
+    <h3>اندازهٔ بلوک</h3>
+    <p>دستور آدرس <code>0x8D54</code> مقدار <code>40960</code> رو برای بافر داده تنظیم می‌کنه. طول <code>.enc</code> دقیقاً ۲۰۰ برابر این مقداره. در نتیجه می‌تونیم آفست هر بخش از خروجی رو هم نسبت به کل فایل و هم نسبت به بلوکش حساب کنیم. یک بلوک می‌تونه چند فریم داشته باشه.</p>
+    <h3>جدول ۱۶تایی و نوع عمل</h3>
+    <p>در روال نزدیک <code>0x840C</code> شانزده مقدار کوچک پشت سر هم در جدول ذخیره می‌شن. مثلاً <code>mov r6, #227</code> و <code>str r6, [r3, #80]</code> اولین مقدار، یعنی <code>E3</code>، رو می‌سازن. عمل <code>and r2, r3, #15</code> در <code>0x852C</code> هم معادل گرفتن باقیمانده بر ۱۶ برای اندیس نامنفیه و انتخاب شاخهٔ جدول رو توضیح می‌ده.</p>
+    <pre><code>slot:  00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15
+key:   E3 E4 DE AD BE EF DE AD BE EF DE AD BE EF A1 A2
+op:    ^  ^  ^  ^  ^  ^  +  +  +  +  -  -  -  -  ^  ^</code></pre>
+    <p><code>EOR</code> همان <bdi>XOR</bdi> است. شاخه‌های دیگر با <code>ADD</code> یا <code>SUB</code> مقدار جدول رو اضافه یا کم می‌کنن. ترتیب خانه‌ها رو می‌شه از جدول پرشِ بعد از <code>0x852C</code> دنبال کرد.</p>
+    <h3>عدد چرخش از کجا میاد؟</h3>
+    <p>مقدار اولیه در بخش <code>.data</code> برابر <code>255</code> است. روال‌های کوتاهِ قبل از مرحلهٔ اصلی، مقدار رو با تفریق و XOR عوض می‌کنن. اگر اثرشون رو به ترتیب فراخوانی دنبال کنیم، به <code>3</code> می‌رسیم.</p>
+    <pre><code>255 - 10       = 245
+245 - 30       = 215
+215 XOR 188    = 107
+107 - 7        = 100
+100 XOR 129    = 229
+229 - 227      =   2
+  2 XOR 26     =  24
+ 24 - 10       =  14
+ 14 XOR 9      =   7
+  7 - 4        =   3</code></pre>
+    <p>در <code>0x85B8</code> و <code>0x85BC</code> دو شیفت با <code>ORR</code> به هم می‌رسن. برای مدل بایتی، نتیجه چرخش راست به اندازهٔ سه بیته. سرنخِ دورهٔ ۱۶بایتی در هگزدامپ و شکل دستورهای فریم، دو راه برای بررسی نتیجهٔ این مدل هستن.</p>
+  </section>
+
+  <section id="decode" aria-labelledby="decode-title">
+    <h2 id="decode-title">۴. تبدیل رو روی بایت‌های فایل بازسازی کنیم</h2>
+    <p>برای هر بایت، <code>i % 16</code> رو حساب می‌کنیم. طبق جدول، مقدار رو با XOR، جمع یا تفریق تغییر می‌دیم. در جمع و تفریق فقط هشت بیت پایین رو نگه می‌داریم. در آخر با <code>ROR8</code> سه بیت پایین رو به ابتدای بایت می‌بریم.</p>
+    <pre><code>slot = i % 16
+k = key[slot]
+
+if 6 &lt;= slot &lt;= 9:
+    x = (encoded_byte + k) &amp; 0xff
+elif 10 &lt;= slot &lt;= 13:
+    x = (encoded_byte - k) &amp; 0xff
+else:
+    x = encoded_byte ^ k
+
+decoded_byte = ((x &gt;&gt; 3) | (x &lt;&lt; 5)) &amp; 0xff</code></pre>
+    <p>مثلاً اولین بایت ورودی <code>A5</code> است. با <code>E3</code> که XOR بشه، می‌رسیم به <code>46</code>. چرخش سه‌بیتی <code>46</code> رو به <code>C8</code> تبدیل می‌کنه. چهار بایت اول خروجی <code>C8 0D 00 00</code> می‌شن که در قالب <bdi>little-endian</bdi> مقدار <code>0x00000DC8</code> یا ۳۵۲۸ رو می‌دن. بعد از این اندازه، بسته‌های فریم با سرآیندهای معنادار دیده می‌شن.</p>
+    <p class="callout"><strong>نکتهٔ تحلیلی</strong> تبدیل بایتی روی فایل تحویلی آزموده شده. هدف، بازسازی بخش داده‌ای حاوی فلگ بود. اعتبارش رو با ساختار واقعی فریم‌ها و تطابق بایت‌های ورودی بررسی می‌کنیم.</p>
+  </section>
+
+  <section id="flag" aria-labelledby="flag-title">
+    <h2 id="flag-title">۵. فلگ رو در فریم پیدا و چک کنیم</h2>
+    <p>اسکریپت <a href="solve.py">solve.py</a> فایل <code>.enc</code> رو می‌خونه، تبدیل رو اعمال می‌کنه و دنبال یک رشته با شکل فلگ‌های <bdi>Dr.Web</bdi> می‌گرده. نشانی فلگ و متن کاملش از روی خروجی به دست میان. اسکریپت با کتابخانه‌های استاندارد <bdi>Python</bdi> اجرا می‌شه.</p>
+    <pre><code>python3 solve.py extracted/BadWebble.enc</code></pre>
+    <p>اگر در ویندوز از <bdi>Python Launcher</bdi> استفاده می‌کنی، دستور معادل <code>py -3 solve.py extracted/BadWebble.enc</code> است.</p>
+    <pre><code>Flag: DrWeb2024{Why_Pr0_m4x_wh3n_CX?}
+Offset: 0x7C472C (8144684) in BadWebble.enc
+Block: 199 (zero-based index 198)
+Frame within block: 8
+Literal record: 0x7C4728 (10 words)
+Re-encoding: 31 source bytes matched exactly</code></pre>
+    <p>برای فهمیدن جای دقیق رشته، سرآیند فریم‌ها رو از ابتدای بلوک ۱۹۹ می‌خونیم. هر سرآیند طول دادهٔ فریم رو مشخص می‌کنه. داخل فریم، در هر دستور ۳۲بیتی، بایت بالایی نوع دستور و ۲۴ بیت پایین تعداد رو می‌دن. درست قبل از فلگ مقدار <code>0x0100000A</code> قرار گرفته. نوع <code>01</code> یعنی برنامه ده کلمهٔ ۳۲بیتیِ بعدی رو مستقیم به بافر فریم کپی می‌کنه. فلگ در ۳۱ بایت اول همین قطعهٔ ۴۰‌بایتی قرار داره.</p>
+    <p>برای بررسی دوم، اسکریپت روی همان ۳۱ بایت، اول چرخش چپ سه‌بیتی و بعد معکوس عملیات جدول رو اعمال می‌کنه. XOR دوباره با همان مقدار انجام می‌شه و جمع و تفریق جاشون عوض می‌شه. نتیجه باید بایت‌به‌بایت با همان بازه از <code>BadWebble.enc</code> یکی باشه. این مرحله کنار بررسی ساختار فریم، محل رشته رو قابل بازتولید می‌کنه.</p>
+    <p class="callout"><strong>فلگ استخراج‌شده</strong> <code>DrWeb2024{Why_Pr0_m4x_wh3n_CX?}</code><br>پیشوند <code>DrWeb2024</code>، بزرگی و کوچکی حروف و علامت <code>?</code> عیناً در فایل دیده می‌شن. راستی‌آزمایی این رایتاپ محلیه و نتیجهٔ ثبت در سامانه بررسی نشده.</p>
+  </section>
+
+  <section id="package" aria-labelledby="package-title">
+    <h2 id="package-title">۶. فایل‌های همراه و منابع</h2>
+    <div class="table-wrap" role="region" aria-label="فایل‌های بستهٔ رایتاپ">
+      <table>
+        <thead><tr><th scope="col">فایل</th><th scope="col">کاربرد</th></tr></thead>
+        <tbody>
+          <tr><td><a href="BadWebble.tar.gz"><code>BadWebble.tar.gz</code></a></td><td>آرشیو رمزدارِ ورودی شامل ELF، فایل داده و MP3</td></tr>
+          <tr><td><a href="solve.py"><code>solve.py</code></a></td><td>استخراج فلگ، بررسی جای آن در فریم و تطابق بازرمزگذاری</td></tr>
+          <tr><td><a href="arm-evidence.txt"><code>arm-evidence.txt</code></a></td><td>گزیدهٔ اسمبلی و آدرس‌های مراحل اصلی برای مرور کنار رایتاپ</td></tr>
+          <tr><td><a href="verified-output.txt"><code>verified-output.txt</code></a></td><td>خروجی اجرای اسکریپت روی فایل اصلی</td></tr>
+          <tr><td><a href="SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a></td><td>هش آرشیو ورودی و سه فایل استخراج‌شده</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>برای شناخت پلتفرم و رابط فایل و رسانه، <a href="https://github.com/siemens-mobile-hacks/sdk" rel="noreferrer">SDK برنامه‌های ELF زیمنس</a>.</li>
+      <li>برای دیدن یک نمونهٔ مشابه از جدا کردن مسیر صوت و مسیر استخراج فلگ، بخش <bdi>Ancient Signals</bdi> در <a href="https://cybersecurityelite.com/ctf-writeups/themectf-2026-writeup/" rel="noreferrer">رایتاپ THEM?! CTF 2026</a>.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+Archive: SmallMac.zip
+Archive size: 409158 bytes
+
+Entries:
+  DIR  CTF.app/
+  DIR  CTF.app/Contents/
+  FILE CTF.app/Contents/Info.plist | unpacked=1361 | packed=486 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  DIR  CTF.app/Contents/MacOS/
+  FILE CTF.app/Contents/MacOS/CTF | unpacked=107536 | packed=31058 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  FILE CTF.app/Contents/PkgInfo | unpacked=8 | packed=36 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=0 | CRC=0x00000000
+  DIR  CTF.app/Contents/Resources/
+  FILE CTF.app/Contents/Resources/AppIcon.icns | unpacked=154636 | packed=154646 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  FILE CTF.app/Contents/Resources/Assets.car | unpacked=231720 | packed=217397 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  DIR  CTF.app/Contents/Resources/CTF.momd/
+  FILE CTF.app/Contents/Resources/CTF.momd/CTF.mom | unpacked=1312 | packed=941 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  FILE CTF.app/Contents/Resources/CTF.momd/CTF.omo | unpacked=1944 | packed=561 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  FILE CTF.app/Contents/Resources/CTF.momd/VersionInfo.plist | unpacked=287 | packed=245 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+  DIR  CTF.app/Contents/_CodeSignature/
+  FILE CTF.app/Contents/_CodeSignature/CodeResources | unpacked=3406 | packed=928 | ZIP method=99 | flags=0x0001 | AES version=2 vendor=AE strength=3 actual compression=8 | CRC=0x00000000
+
+Total uncompressed size: 502210 bytes

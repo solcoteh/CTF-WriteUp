@@ -1,0 +1,283 @@
+File: /mnt/data/not_a_stealer.exe
+Size: 2,558,976 bytes
+MD5:    524d1c5785751093e1eb58063b9a2fc5
+SHA1:   1fd4fabfac19a837317f7eb7b29d3a47d788c7ea
+SHA256: d73a95a6836ef2530eea751f0beababdbd05bce5ae9fa8711e4a26b55b4c3632
+Machine: 0x8664 (0x8664 = AMD64)
+PE sections: 5
+Timestamp (UTC): 2024-10-24T12:49:23+00:00
+ImageBase: 0x0000000140000000
+EntryPoint RVA: 0x00178acc
+EntryPoint VA:  0x0000000140178acc
+SectionAlignment: 0x1000
+FileAlignment: 0x200
+SizeOfImage: 0x275000
+SizeOfHeaders: 0x400
+Subsystem: 3 (3 = Windows CUI)
+DLL characteristics: 0x8160
+
+Sections:
+  .text    RVA=0x00001000 VirtualSize=0x17f11e RawOffset=0x00000400 RawSize=0x17f200 Flags=0x60000020
+  .rdata   RVA=0x00181000 VirtualSize=0xda46e RawOffset=0x0017f600 RawSize=0xda600 Flags=0x40000040
+  .data    RVA=0x0025c000 VirtualSize=0x1548 RawOffset=0x00259c00 RawSize=0xe00 Flags=0xc0000040
+  .pdata   RVA=0x0025e000 VirtualSize=0x14130 RawOffset=0x0025aa00 RawSize=0x14200 Flags=0x40000040
+  .reloc   RVA=0x00273000 VirtualSize=0x1fd4 RawOffset=0x0026ec00 RawSize=0x2000 Flags=0x42000040
+
+Imported DLLs: 24
+
+[bcryptprimitives.dll] (1 imports)
+  ProcessPrng
+
+[api-ms-win-core-synch-l1-2-0.dll] (3 imports)
+  WaitOnAddress
+  WakeByAddressSingle
+  WakeByAddressAll
+
+[kernel32.dll] (81 imports)
+  GetSystemInfo
+  lstrlenW
+  GetEnvironmentVariableW
+  GetTempPathW
+  CreateFileW
+  SetFileInformationByHandle
+  GetConsoleMode
+  GetFullPathNameW
+  SetFilePointerEx
+  FindNextFileW
+  CreateDirectoryW
+  FindFirstFileW
+  FindClose
+  GetStdHandle
+  SetHandleInformation
+  GetModuleHandleW
+  GetFileInformationByHandle
+  CreateThread
+  QueryPerformanceCounter
+  GetSystemTimePreciseAsFileTime
+  HeapAlloc
+  GetProcessHeap
+  GetCurrentDirectoryW
+  RtlCaptureContext
+  RtlLookupFunctionEntry
+  WaitForSingleObjectEx
+  LoadLibraryA
+  GetCurrentProcess
+  GetCurrentProcessId
+  CreateMutexA
+  ReleaseMutex
+  RtlVirtualUnwind
+  WideCharToMultiByte
+  DuplicateHandle
+  GetProcessTimes
+  FormatMessageW
+  GetProcessIoCounters
+  GetProcAddress
+  LocalFree
+  GetModuleHandleA
+  ReadProcessMemory
+  VirtualQueryEx
+  Sleep
+  OpenProcess
+  SetFileCompletionNotificationModes
+  CreateIoCompletionPort
+  GetQueuedCompletionStatusEx
+  GetFinalPathNameByHandleW
+  GetDriveTypeW
+  GetVolumeInformationW
+  GetDiskFreeSpaceExW
+  DeviceIoControl
+  SetLastError
+  GlobalMemoryStatusEx
+  UnhandledExceptionFilter
+  SetUnhandledExceptionFilter
+  SwitchToThread
+  QueryPerformanceFrequency
+  HeapReAlloc
+  HeapFree
+  GetCurrentThread
+  SetThreadStackGuarantee
+  AddVectoredExceptionHandler
+  CopyFileExW
+  GetComputerNameExW
+  TerminateProcess
+  IsProcessorFeaturePresent
+  WaitForSingleObject
+  GetCurrentThreadId
+  GetSystemTimeAsFileTime
+  InitializeSListHead
+  PostQueuedCompletionStatus
+  IsDebuggerPresent
+  GetLogicalDrives
+  GetSystemTimes
+  GetTickCount64
+  MultiByteToWideChar
+  CloseHandle
+  GetLastError
+  GetFileInformationByHandleEx
+  WriteConsoleW
+
+[iphlpapi.dll] (3 imports)
+  FreeMibTable
+  GetIfEntry2
+  GetIfTable2
+
+[netapi32.dll] (3 imports)
+  NetApiBufferFree
+  NetUserEnum
+  NetUserGetLocalGroups
+
+[secur32.dll] (13 imports)
+  InitializeSecurityContextW
+  DecryptMessage
+  LsaGetLogonSessionData
+  LsaEnumerateLogonSessions
+  QueryContextAttributesW
+  AcquireCredentialsHandleA
+  ApplyControlToken
+  LsaFreeReturnBuffer
+  DeleteSecurityContext
+  FreeCredentialsHandle
+  FreeContextBuffer
+  EncryptMessage
+  AcceptSecurityContext
+
+[advapi32.dll] (6 imports)
+  RegOpenKeyExW
+  RegQueryValueExW
+  OpenProcessToken
+  GetTokenInformation
+  RegCloseKey
+  LookupAccountSidW
+
+[ws2_32.dll] (19 imports)
+  shutdown
+  WSASend
+  closesocket
+  WSASocketW
+  ioctlsocket
+  WSAIoctl
+  connect
+  bind
+  setsockopt
+  send
+  getsockname
+  WSAGetLastError
+  getpeername
+  recv
+  freeaddrinfo
+  WSAStartup
+  WSACleanup
+  getsockopt
+  getaddrinfo
+
+[ntdll.dll] (9 imports)
+  NtCreateFile
+  NtWriteFile
+  NtDeviceIoControlFile
+  NtCancelIoFileEx
+  RtlNtStatusToDosError
+  NtReadFile
+  RtlGetVersion
+  NtQueryInformationProcess
+  NtQuerySystemInformation
+
+[crypt32.dll] (11 imports)
+  CertAddCertificateContextToStore
+  CertEnumCertificatesInStore
+  CertOpenStore
+  CertCloseStore
+  CertVerifyCertificateChainPolicy
+  CertFreeCertificateChain
+  CertGetCertificateChain
+  CertFreeCertificateContext
+  CertDuplicateStore
+  CertDuplicateCertificateContext
+  CertDuplicateCertificateChain
+
+[shell32.dll] (1 imports)
+  CommandLineToArgvW
+
+[psapi.dll] (2 imports)
+  GetPerformanceInfo
+  GetModuleFileNameExW
+
+[ole32.dll] (5 imports)
+  CoInitializeEx
+  CoUninitialize
+  CoSetProxyBlanket
+  CoInitializeSecurity
+  CoCreateInstance
+
+[pdh.dll] (6 imports)
+  PdhCollectQueryData
+  PdhCloseQuery
+  PdhGetFormattedCounterValue
+  PdhOpenQueryA
+  PdhRemoveCounter
+  PdhAddEnglishCounterW
+
+[powrprof.dll] (1 imports)
+  CallNtPowerInformation
+
+[oleaut32.dll] (3 imports)
+  VariantClear
+  SysFreeString
+  SysAllocString
+
+[VCRUNTIME140.dll] (9 imports)
+  __current_exception_context
+  __C_specific_handler
+  _CxxThrowException
+  memcmp
+  memmove
+  memcpy
+  __CxxFrameHandler3
+  memset
+  __current_exception
+
+[api-ms-win-crt-math-l1-1-0.dll] (6 imports)
+  log10
+  floor
+  exp2
+  __setusermatherr
+  round
+  pow
+
+[api-ms-win-crt-string-l1-1-0.dll] (2 imports)
+  strlen
+  wcslen
+
+[api-ms-win-crt-heap-l1-1-0.dll] (3 imports)
+  _set_new_mode
+  malloc
+  free
+
+[api-ms-win-crt-utility-l1-1-0.dll] (1 imports)
+  _rotl64
+
+[api-ms-win-crt-runtime-l1-1-0.dll] (18 imports)
+  _initterm_e
+  _get_initial_narrow_environment
+  __p___argv
+  _configure_narrow_argv
+  _c_exit
+  _register_thread_local_exe_atexit_callback
+  _initterm
+  _seh_filter_exe
+  _set_app_type
+  _cexit
+  terminate
+  _crt_atexit
+  exit
+  _exit
+  _initialize_narrow_environment
+  __p___argc
+  _register_onexit_function
+  _initialize_onexit_table
+
+[api-ms-win-crt-stdio-l1-1-0.dll] (2 imports)
+  _set_fmode
+  __p__commode
+
+[api-ms-win-crt-locale-l1-1-0.dll] (1 imports)
+  _configthreadlocale

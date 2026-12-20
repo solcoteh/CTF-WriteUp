@@ -1,0 +1,3 @@
+[gpg -o file.tar.gz -d file.tar.gz]
+
+Archive password:drweb

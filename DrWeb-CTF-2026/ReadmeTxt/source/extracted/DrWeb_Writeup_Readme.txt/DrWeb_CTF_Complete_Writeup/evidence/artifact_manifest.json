@@ -1,0 +1,50 @@
+[
+  {
+    "path": "artifacts/Readme.txt.rar",
+    "size_bytes": 821376,
+    "sha256": "299f58b7dee92e9537b6b64145a3dbee6c2637076a174e07510f0bfef9d2f2b6",
+    "crc32": "80b760d1"
+  },
+  {
+    "path": "artifacts/derived/DrWeb_recovered.pdf",
+    "size_bytes": 733191,
+    "sha256": "32c8b41bb5a9623152d31967847679425833f5524fe9d7f5c8e017c9003156a5",
+    "crc32": "2b4cf22a"
+  },
+  {
+    "path": "artifacts/derived/DrWeb_recovered_normalized.pdf",
+    "size_bytes": 664545,
+    "sha256": "85c54ac8b8e470add00c87b8c47c91183812e0f895f3229720cd50b1d3804c73",
+    "crc32": "a019b578"
+  },
+  {
+    "path": "artifacts/derived/recovered_page.png",
+    "size_bytes": 602355,
+    "sha256": "67f65eea47457f37b36154acea297e4b7aa7391015ab1fd7d1eff0c66a991006",
+    "crc32": "a390e9e7"
+  },
+  {
+    "path": "artifacts/encrypted/Crypt.exe",
+    "size_bytes": 218112,
+    "sha256": "a8bbe99e3300ac1a7b16bdc812b76d0ed563704b7027c933f9f5f855feb0834c",
+    "crc32": "18c70d02"
+  },
+  {
+    "path": "artifacts/encrypted/pQo1eyYCrZfv0ndQhPPDSBqLStF39GKaO2RzHPVa-QWkW0==.encrypted",
+    "size_bytes": 719270,
+    "sha256": "8f38adec3bdbf0047453c2f8f940f7326bfb8acf0c56c47ab0ecf445ca473183",
+    "crc32": "0502bd36"
+  },
+  {
+    "path": "artifacts/intermediate/rar_with_decrypted_compressed_streams.rar",
+    "size_bytes": 821352,
+    "sha256": "64eff50803c194597e0edcd8fcda89dccfd04694644e826b4c2e0892d9ef8d74",
+    "crc32": "9b92e40e"
+  },
+  {
+    "path": "artifacts/readme.txt",
+    "size_bytes": 69,
+    "sha256": "fc9e5239e05f2d8babe020f4d11658a632245d54fad95d948d0da0584b02af96",
+    "crc32": "a74adc1f"
+  }
+]

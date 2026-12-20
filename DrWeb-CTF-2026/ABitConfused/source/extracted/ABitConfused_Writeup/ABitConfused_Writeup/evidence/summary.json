@@ -1,0 +1,89 @@
+{
+  "input_file": "DearApplicants_10.exe",
+  "file_size": 2047488,
+  "sha256": "ff595e370f44e5ec832a5e5348a37a6c7f60061b4a270c2c4199c9af213ad037",
+  "machine": "0x14c",
+  "image_base": "0x400000",
+  "sections": [
+    {
+      "name": ".text",
+      "virtual_address": "0x2000",
+      "virtual_size": 2044548,
+      "raw_pointer": "0x200",
+      "raw_size": 2044928
+    },
+    {
+      "name": ".rsrc",
+      "virtual_address": "0x1f6000",
+      "virtual_size": 1262,
+      "raw_pointer": "0x1f3600",
+      "raw_size": 1536
+    },
+    {
+      "name": ".reloc",
+      "virtual_address": "0x1f8000",
+      "virtual_size": 12,
+      "raw_pointer": "0x1f3c00",
+      "raw_size": 512
+    }
+  ],
+  "clr_header": {
+    "cb": 72,
+    "major": 2,
+    "minor": 5,
+    "metadata_rva": 1605228,
+    "metadata_size": 447416,
+    "flags": 1,
+    "entrypoint_token": 100663304
+  },
+  "metadata_version": "v4.0.30319",
+  "metadata_streams": {
+    "#~": {
+      "file_offset": "0x1860d8",
+      "size": 101828
+    },
+    "#Strings": {
+      "file_offset": "0x19ee9c",
+      "size": 343648
+    },
+    "#US": {
+      "file_offset": "0x1f2cfc",
+      "size": 180
+    },
+    "#GUID": {
+      "file_offset": "0x1f2db0",
+      "size": 16
+    },
+    "#Blob": {
+      "file_offset": "0x1f2dc0",
+      "size": 1636
+    }
+  },
+  "table_counts": {
+    "0": 1,
+    "1": 36,
+    "2": 63,
+    "4": 9907,
+    "6": 1254,
+    "8": 7,
+    "10": 66,
+    "11": 1,
+    "12": 11,
+    "13": 3,
+    "17": 24,
+    "26": 1,
+    "27": 8,
+    "28": 2,
+    "32": 1,
+    "35": 4,
+    "43": 2
+  },
+  "module_field_count": 9838,
+  "static_field_constants_recovered": 9837,
+  "compressed_blob_length": 1120,
+  "decompressed_blob_length": 2298,
+  "random_next_calls": 138,
+  "random_pairs": 69,
+  "flag_length": 69,
+  "flag": "DrWeb{1_h34Rd_y0u_kN0w_d07net_bUT_wH47_4b0u7_51735_1n_D07ru_s36mEn7?}"
+}
