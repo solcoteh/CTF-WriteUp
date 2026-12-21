@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **52** have a write-up so far.
+All **75** General Skills challenges were reviewed. **54** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -77,8 +77,8 @@ All **75** General Skills challenges were reviewed. **52** have a write-up so fa
 | 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
 | 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
 | 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
-| 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | pending |
-| 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | pending |
+| 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-3](bytemancy-3/README.md) |
+| 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-2](bytemancy-2/README.md) |
 | 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | pending |
 | 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | pending |
 | 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | pending |
