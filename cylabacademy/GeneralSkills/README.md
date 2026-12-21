@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **46** have a write-up so far.
+All **75** General Skills challenges were reviewed. **48** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -94,8 +94,8 @@ All **75** General Skills challenges were reviewed. **46** have a write-up so fa
 | 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | [Python-Wrangling](Python-Wrangling/README.md) |
 | 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | open | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
 | 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | pending |
-| 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | pending |
-| 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | pending |
+| 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | [flag-shop](flag-shop/README.md) |
+| 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | [plumbing](plumbing/README.md) |
 | 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | [Based](Based/README.md) |
 | 73 | mus1c | Danny | Medium | picoCTF 2019 | open | pending |
 | 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | pending |
