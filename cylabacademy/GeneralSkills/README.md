@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **51** have a write-up so far.
+All **75** General Skills challenges were reviewed. **52** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ All **75** General Skills challenges were reviewed. **51** have a write-up so fa
 | 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
-| 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | pending |
+| 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | [Binary-Search](Binary-Search/README.md) |
 | 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | [Time-Machine](Time-Machine/README.md) |
 | 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | [Super-SSH](Super-SSH/README.md) |
 | 19 | endianness | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | [endianness](endianness/README.md) |
