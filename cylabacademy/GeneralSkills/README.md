@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **48** have a write-up so far.
+All **75** General Skills challenges were reviewed. **50** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ All **75** General Skills challenges were reviewed. **48** have a write-up so fa
 | 45 | Bases | Sanjay C/Danny T | Easy | picoCTF 2019 | solved | pending |
 | 46 | Warmed Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
 | 47 | strings it | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [strings-it](strings-it/README.md) |
-| 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
+| 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [whats-a-net-cat](whats-a-net-cat/README.md) |
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
 | 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
 | 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
@@ -82,7 +82,7 @@ All **75** General Skills challenges were reviewed. **48** have a write-up so fa
 | 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | pending |
 | 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | pending |
 | 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | pending |
-| 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | pending |
+| 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | [useless](useless/README.md) |
 | 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | pending |
 | 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | pending |
 | 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
