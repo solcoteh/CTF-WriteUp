@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **43** have a write-up so far.
+All **75** General Skills challenges were reviewed. **45** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ All **75** General Skills challenges were reviewed. **43** have a write-up so fa
 | 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | pending |
 | 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | [Time-Machine](Time-Machine/README.md) |
-| 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | pending |
+| 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | [Super-SSH](Super-SSH/README.md) |
 | 19 | endianness | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | [endianness](endianness/README.md) |
 | 20 | Commitment Issues | Jeffery John | Easy | picoCTF 2024 | solved | [Commitment-Issues](Commitment-Issues/README.md) |
 | 21 | Collaborative Development | Jeffery John | Easy | picoCTF 2024 | solved | [Collaborative-Development](Collaborative-Development/README.md) |
@@ -85,7 +85,7 @@ All **75** General Skills challenges were reviewed. **43** have a write-up so fa
 | 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | pending |
 | 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | pending |
 | 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | pending |
-| 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | pending |
+| 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
 | 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | pending |
 | 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
 | 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-5](PW-Crack-5/README.md) |
