@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **50** have a write-up so far.
+All **75** General Skills challenges were reviewed. **51** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ All **75** General Skills challenges were reviewed. **50** have a write-up so fa
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
 | 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
 | 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
-| 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
+| 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
 | 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | pending |
 | 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | pending |
 | 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | pending |
