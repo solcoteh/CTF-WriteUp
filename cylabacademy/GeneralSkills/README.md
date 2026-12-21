@@ -21,12 +21,12 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **35** have a write-up so far.
+All **75** General Skills challenges were reviewed. **37** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | Undo | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Undo](Undo/README.md) |
-| 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | open | pending |
+| 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | open | [MY-GIT](MY-GIT/README.md) |
 | 3 | bytemancy 1 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-1](bytemancy-1/README.md) |
 | 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | open | pending |
 | 5 | ping-cmd | Yahaya Meddy | Easy | picoCTF 2026 | open | [ping-cmd](ping-cmd/README.md) |
@@ -36,7 +36,7 @@ All **75** General Skills challenges were reviewed. **35** have a write-up so fa
 | 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
 | 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
 | 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | [Log-Hunt](Log-Hunt/README.md) |
-| 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | pending |
+| 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | [FANTASY-CTF](FANTASY-CTF/README.md) |
 | 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
 | 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
