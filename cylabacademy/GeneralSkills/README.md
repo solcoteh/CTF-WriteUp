@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **54** have a write-up so far.
+All **75** General Skills challenges were reviewed. **57** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -37,9 +37,9 @@ All **75** General Skills challenges were reviewed. **54** have a write-up so fa
 | 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
 | 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | [Log-Hunt](Log-Hunt/README.md) |
 | 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | [FANTASY-CTF](FANTASY-CTF/README.md) |
-| 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
-| 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
-| 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | pending |
+| 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-3](Rust-fixme-3/README.md) |
+| 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-2](Rust-fixme-2/README.md) |
+| 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-1](Rust-fixme-1/README.md) |
 | 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | [Binary-Search](Binary-Search/README.md) |
 | 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | [Time-Machine](Time-Machine/README.md) |
 | 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | [Super-SSH](Super-SSH/README.md) |
