@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **64** are solved and documented. **11** have a status write-up (`(open)`) because they could not be fully solved yet.
+All **75** General Skills challenges were reviewed. **66** are solved and documented. **9** have a status write-up (`(open)`) because they could not be fully solved yet.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -75,12 +75,12 @@ All **75** General Skills challenges were reviewed. **64** are solved and docume
 | 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [whats-a-net-cat](whats-a-net-cat/README.md) |
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [Lets-Warm-Up](Lets-Warm-Up/README.md) |
 | 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | [Failure-Failure](Failure-Failure/README.md) |
-| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | [ABSOLUTE-NANO](ABSOLUTE-NANO/README.md) (open) |
+| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | [ABSOLUTE-NANO](ABSOLUTE-NANO/README.md) |
 | 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
 | 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-3](bytemancy-3/README.md) |
 | 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-2](bytemancy-2/README.md) |
 | 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | [YaraRules0x100](YaraRules0x100/README.md) (open) |
-| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | [dont-you-love-banners](dont-you-love-banners/README.md) (open) |
+| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | [dont-you-love-banners](dont-you-love-banners/README.md) |
 | 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | [SansAlpha](SansAlpha/README.md) (open) |
 | 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | [useless](useless/README.md) |
 | 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | [Specialer](Specialer/README.md) (open) |
