@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **57** have a write-up so far.
+All **75** General Skills challenges were reviewed. **58** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ All **75** General Skills challenges were reviewed. **57** have a write-up so fa
 | 47 | strings it | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [strings-it](strings-it/README.md) |
 | 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [whats-a-net-cat](whats-a-net-cat/README.md) |
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
-| 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
+| 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | [Failure-Failure](Failure-Failure/README.md) |
 | 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
 | 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
 | 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-3](bytemancy-3/README.md) |
