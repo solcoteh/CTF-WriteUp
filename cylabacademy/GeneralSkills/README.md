@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **38** have a write-up so far.
+All **75** General Skills challenges were reviewed. **41** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -56,16 +56,16 @@ All **75** General Skills challenges were reviewed. **38** have a write-up so fa
 | 29 | PW Crack 2 | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [PW-Crack-2](PW-Crack-2/README.md) |
 | 30 | PW Crack 1 | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [PW-Crack-1](PW-Crack-1/README.md) |
 | 31 | HashingJobApp | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | pending |
-| 32 | Glitch Cat | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | pending |
+| 32 | Glitch Cat | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [Glitch-Cat](Glitch-Cat/README.md) |
 | 33 | fixme2.py | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [fixme2.py](fixme2.py/README.md) |
 | 34 | fixme1.py | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [fixme1.py](fixme1.py/README.md) |
 | 35 | convertme.py | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [convertme.py](convertme.py/README.md) |
 | 36 | Codebook | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [Codebook](Codebook/README.md) |
-| 37 | Magikarp Ground Mission | syreal | Easy | picoCTF 2021 | solved | pending |
+| 37 | Magikarp Ground Mission | syreal | Easy | picoCTF 2021 | solved | [Magikarp-Ground-Mission](Magikarp-Ground-Mission/README.md) |
 | 38 | Tab, Tab, Attack | syreal | Easy | picoCTF 2021 | solved | [Tab-Tab-Attack](Tab-Tab-Attack/README.md) |
 | 39 | Wave a flag | syreal | Easy | picoCTF 2021 | solved | [Wave-a-flag](Wave-a-flag/README.md) |
 | 40 | Static ain't always noise | syreal | Easy | picoCTF 2021 | solved | [Static-aint-always-noise](Static-aint-always-noise/README.md) |
-| 41 | Nice netcat... | syreal | Easy | picoCTF 2021 | solved | pending |
+| 41 | Nice netcat... | syreal | Easy | picoCTF 2021 | solved | [Nice-netcat](Nice-netcat/README.md) |
 | 42 | Obedient Cat | syreal | Easy | picoCTF 2021 | solved | [Obedient-Cat](Obedient-Cat/README.md) |
 | 43 | 2warm | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | pending |
 | 44 | First Grep | Alex Fulton/Danny Tunitis | Easy | picoCTF 2019 | solved | [First-Grep](First-Grep/README.md) |
