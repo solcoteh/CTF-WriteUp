@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **63** have a write-up so far.
+All **75** General Skills challenges were reviewed. **64** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ All **75** General Skills challenges were reviewed. **63** have a write-up so fa
 | 6 | bytemancy 0 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-0](bytemancy-0/README.md) |
 | 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | [Piece-by-Piece](Piece-by-Piece/README.md) |
 | 8 | SUDO MAKE ME A SANDWICH | Darkraicg492 | Easy | picoCTF 2026 | open | [SUDO-MAKE-ME-A-SANDWICH](SUDO-MAKE-ME-A-SANDWICH/README.md) |
-| 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | pending |
+| 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | [Password-Profiler](Password-Profiler/README.md) |
 | 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
 | 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | [Log-Hunt](Log-Hunt/README.md) |
 | 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | [FANTASY-CTF](FANTASY-CTF/README.md) |
