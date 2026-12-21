@@ -21,14 +21,14 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **64** have a write-up so far.
+All **75** General Skills challenges were reviewed. **64** are solved and documented. **11** have a status write-up (`(open)`) because they could not be fully solved yet.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | Undo | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Undo](Undo/README.md) |
 | 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | open | [MY-GIT](MY-GIT/README.md) |
 | 3 | bytemancy 1 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-1](bytemancy-1/README.md) |
-| 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | open | pending |
+| 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | open | [Printer-Shares](Printer-Shares/README.md) (open) |
 | 5 | ping-cmd | Yahaya Meddy | Easy | picoCTF 2026 | open | [ping-cmd](ping-cmd/README.md) |
 | 6 | bytemancy 0 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-0](bytemancy-0/README.md) |
 | 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | [Piece-by-Piece](Piece-by-Piece/README.md) |
@@ -75,16 +75,16 @@ All **75** General Skills challenges were reviewed. **64** have a write-up so fa
 | 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [whats-a-net-cat](whats-a-net-cat/README.md) |
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [Lets-Warm-Up](Lets-Warm-Up/README.md) |
 | 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | [Failure-Failure](Failure-Failure/README.md) |
-| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | pending |
+| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | [ABSOLUTE-NANO](ABSOLUTE-NANO/README.md) (open) |
 | 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
 | 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-3](bytemancy-3/README.md) |
 | 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-2](bytemancy-2/README.md) |
-| 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | pending |
-| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | pending |
-| 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | pending |
+| 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | [YaraRules0x100](YaraRules0x100/README.md) (open) |
+| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | [dont-you-love-banners](dont-you-love-banners/README.md) (open) |
+| 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | [SansAlpha](SansAlpha/README.md) (open) |
 | 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | [useless](useless/README.md) |
-| 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | pending |
-| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | pending |
+| 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | [Specialer](Specialer/README.md) (open) |
+| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | [Special](Special/README.md) (open) |
 | 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
 | 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | [chrono](chrono/README.md) |
 | 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
@@ -93,19 +93,19 @@ All **75** General Skills challenges were reviewed. **64** have a write-up so fa
 | 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-3](PW-Crack-3/README.md) |
 | 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | [Python-Wrangling](Python-Wrangling/README.md) |
 | 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | open | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
-| 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | pending |
+| 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | [1-wanna-b3-a-r0ck5tar](1-wanna-b3-a-r0ck5tar/README.md) (open) |
 | 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | [flag-shop](flag-shop/README.md) |
 | 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | [plumbing](plumbing/README.md) |
 | 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | [Based](Based/README.md) |
-| 73 | mus1c | Danny | Medium | picoCTF 2019 | open | pending |
-| 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | pending |
-| 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | open | pending |
+| 73 | mus1c | Danny | Medium | picoCTF 2019 | open | [mus1c](mus1c/README.md) (open) |
+| 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-3](Printer-Shares-3/README.md) (open) |
+| 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-2](Printer-Shares-2/README.md) (open) |
 
 **Columns:**
 
 - **Level** and **Event** come from the CyLab Academy challenge page.
 - **Platform status** is `solved` or `open` for the account used during this review.
-- **Write-up** links to the local write-up, or says `pending`.
+- **Write-up** links to the local write-up. `(open)` means the challenge is documented but not fully solved.
 
 ## Notes
 
