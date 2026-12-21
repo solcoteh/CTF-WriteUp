@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **62** have a write-up so far.
+All **75** General Skills challenges were reviewed. **63** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ All **75** General Skills challenges were reviewed. **62** have a write-up so fa
 | 20 | Commitment Issues | Jeffery John | Easy | picoCTF 2024 | solved | [Commitment-Issues](Commitment-Issues/README.md) |
 | 21 | Collaborative Development | Jeffery John | Easy | picoCTF 2024 | solved | [Collaborative-Development](Collaborative-Development/README.md) |
 | 22 | Blame Game | Jeffery John | Easy | picoCTF 2024 | solved | [Blame-Game](Blame-Game/README.md) |
-| 23 | binhexa | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | pending |
+| 23 | binhexa | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | [binhexa](binhexa/README.md) |
 | 24 | ASCII Numbers | LT 'syreal' Jones | Easy | - | solved | [ASCII-Numbers](ASCII-Numbers/README.md) |
 | 25 | repetitions | Theoneste Byagutangaza | Easy | picoCTF 2023 | solved | [repetitions](repetitions/README.md) |
 | 26 | Big Zip | LT 'syreal' Jones | Easy | - | solved | [Big-Zip](Big-Zip/README.md) |
