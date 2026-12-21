@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **45** have a write-up so far.
+All **75** General Skills challenges were reviewed. **46** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ All **75** General Skills challenges were reviewed. **45** have a write-up so fa
 | 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | pending |
 | 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | pending |
 | 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
-| 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | pending |
+| 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | [chrono](chrono/README.md) |
 | 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
 | 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-5](PW-Crack-5/README.md) |
 | 65 | PW Crack 4 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-4](PW-Crack-4/README.md) |
