@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **41** have a write-up so far.
+All **75** General Skills challenges were reviewed. **43** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ All **75** General Skills challenges were reviewed. **41** have a write-up so fa
 | 28 | runme.py | Sujeet Kumar | Easy | Beginner picoMini 2022 | solved | [runme.py](runme.py/README.md) |
 | 29 | PW Crack 2 | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [PW-Crack-2](PW-Crack-2/README.md) |
 | 30 | PW Crack 1 | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [PW-Crack-1](PW-Crack-1/README.md) |
-| 31 | HashingJobApp | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | pending |
+| 31 | HashingJobApp | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [HashingJobApp](HashingJobApp/README.md) |
 | 32 | Glitch Cat | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [Glitch-Cat](Glitch-Cat/README.md) |
 | 33 | fixme2.py | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [fixme2.py](fixme2.py/README.md) |
 | 34 | fixme1.py | LT 'syreal' Jones | Easy | Beginner picoMini 2022 | solved | [fixme1.py](fixme1.py/README.md) |
@@ -96,7 +96,7 @@ All **75** General Skills challenges were reviewed. **41** have a write-up so fa
 | 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | pending |
 | 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | pending |
 | 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | pending |
-| 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | pending |
+| 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | [Based](Based/README.md) |
 | 73 | mus1c | Danny | Medium | picoCTF 2019 | open | pending |
 | 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | pending |
 | 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | open | pending |
