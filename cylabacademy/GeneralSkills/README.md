@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **37** have a write-up so far.
+All **75** General Skills challenges were reviewed. **38** have a write-up so far.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ All **75** General Skills challenges were reviewed. **37** have a write-up so fa
 | 16 | Binary Search | Jeffery John | Easy | picoCTF 2024 | solved | pending |
 | 17 | Time Machine | Jeffery John | Easy | picoCTF 2024 | solved | [Time-Machine](Time-Machine/README.md) |
 | 18 | Super SSH | Jeffery John | Easy | picoCTF 2024 | solved | pending |
-| 19 | endianness | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | pending |
+| 19 | endianness | Nana Ama Atombo-Sackey | Easy | picoCTF 2024 | solved | [endianness](endianness/README.md) |
 | 20 | Commitment Issues | Jeffery John | Easy | picoCTF 2024 | solved | [Commitment-Issues](Commitment-Issues/README.md) |
 | 21 | Collaborative Development | Jeffery John | Easy | picoCTF 2024 | solved | [Collaborative-Development](Collaborative-Development/README.md) |
 | 22 | Blame Game | Jeffery John | Easy | picoCTF 2024 | solved | [Blame-Game](Blame-Game/README.md) |
