@@ -4,49 +4,101 @@
 
 This is a **Medium General Skills** challenge from **picoCTF 2023**, made by *LT 'syreal' Jones, et al.*.
 
-It is the "exclusive version" of Special: a shell with fewer features and its own restrictions. The description jokes that the spell checker was removed because people complained.
+You log in to a shell where almost no commands exist. `ls` and `cat` say "command not found". But the shell itself is still `bash`, and bash has many **built-ins** that do not need any external program.
 
 ## Goal
 
-Find a way to run commands and read the flag in a restricted shell.
+Read the flag using only shell built-ins.
 
 ## Tools Used
 
 | Tool | What it does |
 | --- | --- |
 | `ssh` | Connects to the challenge. |
-| Shell built-ins and expansion | The only allowed tools. |
+| `echo` | Bash built-in: prints text and expands patterns. |
+| `$(<file)` | Bash command substitution with input redirection: reads a file. |
 
 ## Important Concepts
 
-- **Restricted shell:** a shell that blocks some commands or characters.
-- **Built-ins:** commands inside the shell itself, such as `echo`, `cd`, `read` and `exec`.
-- **Escaping a restriction:** using features that the filter did not consider.
+- **PATH:** the list of folders where the shell looks for commands. If it is empty or restricted, external commands disappear.
+- **Built-in:** a command implemented inside bash itself, such as `echo`, `cd`, `printf`, `read`, `mapfile`.
+- **Globbing:** `*` expands to matching file names before the command runs.
+- **`$(<file)`:** a bash shortcut for `$(cat file)` that uses only the shell.
 
 ## Step-by-Step Explanation
 
 ![The Specialer challenge page](images/challenge-overview.png)
 
-The instance was not launched for this write-up, so there is no captured terminal output.
+### Step 1: Log in and test
 
-The expected approach:
+```bash
+ssh -p <port> ctf-player@<host>
+```
 
-1. Log in and see what is blocked.
-2. Test built-ins one by one.
-3. Look for a file reader or a way to start another shell.
-4. Read the flag file.
+```text
+$ ls
+-bash: ls: command not found
+$ cat flag.txt
+-bash: cat: command not found
+$ echo hello
+hello
+```
 
-## Status
+`echo` works because it is a built-in.
 
-**Not solved.** No flag was recovered. The instance was not launched in this session.
+### Step 2: List files with globbing
+
+```bash
+echo *
+```
+
+```text
+abra ala sim
+```
+
+`*` expands to the three folders.
+
+### Step 3: Explore deeper
+
+```bash
+echo abra/*
+echo ala/*
+echo sim/*
+```
+
+```text
+abra/cadabra.txt abra/cadaniel.txt
+ala/kazam.txt ala/mode.txt
+sim/city.txt sim/salabim.txt
+```
+
+### Step 4: Read files without `cat`
+
+```bash
+echo "$(<ala/kazam.txt)"
+```
+
+```text
+return 0 academy{y0u_d0n7_4ppr3c1473_wh47_w3r3_d01ng_h3r3_f7316569}
+```
+
+`<ala/kazam.txt` redirects the file into the substitution, and `echo` prints the contents.
+
+Other files contain jokes and wizard lines, not the flag.
+
+## Result
+
+```text
+academy{y0u_d0n7_4ppr3c1473_wh47_w3r3_d01ng_h3r3_f7316569}
+```
 
 ## What We Learned
 
-- Restricting a shell is difficult, because shells have many features.
-- Built-ins are often overlooked by filters.
-- Documenting exactly what a filter blocks is the first step.
+- A restricted `PATH` is not a restricted shell. Bash built-ins remain.
+- Globbing and command substitution are powerful on their own.
+- `$(<file)` reads a file without any external program.
+- Real sandboxes must restrict the shell features, not only the commands.
 
-## Notes for the Next Attempt
+## Defensive Note
 
-- Try `exec`, `read`, `.` (source), `printf`, and globbing.
-- Check if another binary can be reached through a variable or a glob.
+For a real restricted shell, use `rbash`, disable globbing and command substitution, and run the user in a container with a minimal filesystem.
