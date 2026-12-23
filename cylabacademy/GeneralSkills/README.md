@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **66** are solved and documented. **9** have a status write-up (`(open)`) because they could not be fully solved yet.
+All **75** General Skills challenges were reviewed. **67** are solved and documented. **8** have a status write-up (`(open)`) because they could not be fully solved yet.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ All **75** General Skills challenges were reviewed. **66** are solved and docume
 | 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | [SansAlpha](SansAlpha/README.md) (open) |
 | 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | [useless](useless/README.md) |
 | 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | [Specialer](Specialer/README.md) (open) |
-| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | [Special](Special/README.md) (open) |
+| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | [Special](Special/README.md) |
 | 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
 | 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | [chrono](chrono/README.md) |
 | 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
