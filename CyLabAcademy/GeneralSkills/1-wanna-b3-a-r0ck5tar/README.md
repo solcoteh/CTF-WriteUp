@@ -2,54 +2,74 @@
 
 ## Overview
 
-This is a **Medium General Skills** challenge from **picoCTF 2019**, made by *Alex Bushkin*.
+- **Category:** General Skills
+- **Difficulty:** Medium
+- **Event:** picoCTF 2019
+- **Author:** Alex Bushkin
 
-Like `mus1c`, the handout is a Rockstar program written as song lyrics. This one also **listens** for input (`Listen to the music`) and uses `If` blocks, so it needs an interpreter that supports input.
+## Description
 
-## Goal
+> I wrote you another song. Put the flag in the academy{} flag format.
 
-Run the Rockstar program with the right input and read the flag.
+File: [attachments/lyrics.txt](attachments/lyrics.txt)
 
-## Tools Used
+## Solution
 
-| Tool | What it does |
-| --- | --- |
-| A Rockstar interpreter | Executes the lyrics. |
-| `python` | Converts numbers to text if needed. |
+The file is a Rockstar program with input (`Listen to ...`) and conditions (`If ...`).
 
-## Important Concepts
-
-- **Rockstar input:** `Listen to X` reads a value from the user.
-- **Conditionals:** `If X is Y` runs a block.
-- **Poetic strings and numbers:** words are values and numbers at the same time.
-
-## Step-by-Step Explanation
-
-![The 1_wanna_b3_a_r0ck5tar challenge page](images/challenge-overview.png)
-
-### What was tried
-
-The same interpreters as for `mus1c` were tested. Most Rockstar implementations either crash on this code or do not support `Listen` at all (the Python interpreter says so in its own limitations list).
-
-The lyrics include:
+Reading the important lines:
 
 ```text
+A guitar is a six-string
+Tommy's been down
+Music is a billboard-burning razzmatazz!
 Listen to the music
 If the music is a guitar
 Say "Keep on rocking!"
+Listen to the rhythm
+If the rhythm without Music is nothing
+Tommy is rockin guitar        -> 66  (B)
+Shout Tommy!
+Music is amazing sensation    -> 79  (O)
+Jamming is awesome presence   -> 78  (N)
+Scream Music!
+Scream Jamming!
+Tommy is playing rock         -> 74  (J)
+Scream Tommy!
+They are dazzled audiences    -> 79  (O)
+Shout it!
+Rock is electric heaven       -> 86  (V)
+Scream it!
+Tommy is jukebox god          -> 73  (I)
+Say it!
 ```
 
-## Status
+The printed values are:
 
-**Not solved.** No flag was recovered. A working Rockstar interpreter with input support was not available in this environment.
+```text
+66 79 78 74 79 86 73
+```
+
+Convert to ASCII:
+
+```python
+print(''.join(chr(n) for n in [66,79,78,74,79,86,73]))
+```
+
+Output:
+
+```text
+BONJOVI
+```
+
+## Flag
+
+```text
+academy{BONJOVI}
+```
 
 ## What We Learned
 
-- The same language can be "easy" to read and hard to execute.
-- Input and conditionals make an interpreter much more complex.
-- Tooling availability is a real part of a challenge.
-
-## Notes for the Next Attempt
-
-- Use satriani (the reference Go implementation) or Starship (.NET).
-- Try inputs like `guitar` at the `Listen` prompt.
+- Rockstar uses poetic numbers (word lengths) and lyric-style control flow.
+- You don't always need to fully execute the program; reading the key `Shout/Scream/Say` outputs can be enough.
+- Input checks can be ignored when the goal is just to recover the printed flag.

@@ -21,7 +21,7 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **68** are solved and documented. **7** have a status write-up (`(open)`) because they could not be fully solved yet.
+All **75** General Skills challenges were reviewed. **70** are solved and documented. **5** have a status write-up (`(open)`) because they could not be fully solved yet.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
@@ -93,11 +93,11 @@ All **75** General Skills challenges were reviewed. **68** are solved and docume
 | 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-3](PW-Crack-3/README.md) |
 | 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | [Python-Wrangling](Python-Wrangling/README.md) |
 | 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | open | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
-| 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | open | [1-wanna-b3-a-r0ck5tar](1-wanna-b3-a-r0ck5tar/README.md) (open) |
+| 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | solved | [1-wanna-b3-a-r0ck5tar](1-wanna-b3-a-r0ck5tar/README.md) |
 | 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | [flag-shop](flag-shop/README.md) |
 | 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | [plumbing](plumbing/README.md) |
 | 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | [Based](Based/README.md) |
-| 73 | mus1c | Danny | Medium | picoCTF 2019 | open | [mus1c](mus1c/README.md) (open) |
+| 73 | mus1c | Danny | Medium | picoCTF 2019 | solved | [mus1c](mus1c/README.md) |
 | 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-3](Printer-Shares-3/README.md) (open) |
 | 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-2](Printer-Shares-2/README.md) (open) |
 

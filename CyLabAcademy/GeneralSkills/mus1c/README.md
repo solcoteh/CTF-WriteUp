@@ -2,54 +2,68 @@
 
 ## Overview
 
-This is a **Medium General Skills** challenge from **picoCTF 2019**, made by *Danny*.
+- **Category:** General Skills
+- **Difficulty:** Medium
+- **Event:** picoCTF 2019
+- **Author:** Danny
 
-The handout is a text file that looks like song lyrics. It is really a program in **Rockstar**, an esoteric programming language where programs look like rock lyrics.
+## Description
 
-Rockstar uses poetic numbers: the number of letters in words becomes digits. `shout X` prints X. The program prints a list of numbers, and those numbers are ASCII codes for the flag text.
+> I wrote you a song. Put it in the academy{} flag format.
 
-## Goal
+File: [attachments/lyrics.txt](attachments/lyrics.txt)
 
-Run or interpret the Rockstar program and convert its output to text.
+## Solution
 
-## Tools Used
+The lyrics are a program in the **Rockstar** esoteric programming language.
 
-| Tool | What it does |
-| --- | --- |
-| A Rockstar interpreter | Executes the lyrics as a program. |
-| `python` | Converts the numbers with `chr()`. |
+Key Rockstar rules used here:
+- `X is ...` sets a variable to a poetic number (word lengths become digits).
+- `Put X into Y` assigns a value.
+- `Knock X down` subtracts 1 (repeated `down` subtracts more).
+- `Build X up` adds 1.
+- `Shout X` prints the numeric value.
 
-## Important Concepts
+Interpreting the program (or running it in a Rockstar interpreter) gives this output:
 
-- **Esoteric language:** a programming language made for fun or art.
-- **Poetic literal:** a number written as words, for example "a CTFFFFFFF" (1 followed by 9).
-- **ASCII:** each printed number is a character code.
+```text
+114
+114
+114
+111
+99
+107
+110
+114
+110
+48
+49
+49
+51
+114
+```
 
-## Step-by-Step Explanation
+Convert the numbers to ASCII characters:
 
-![The mus1c challenge page](images/challenge-overview.png)
+```python
+nums = [114,114,114,111,99,107,110,114,110,48,49,49,51,114]
+print(''.join(chr(n) for n in nums))
+```
 
-### What was tried
+Output:
 
-1. The `rockstar` package on PyPI: it is a joke package, not an interpreter.
-2. `rockstar-py` (a transpiler): it generated Python with untranslated lines such as `put This into my_flag`, so it could not run.
-3. `oleobal/rockstar-interpreter` (Python): it crashed with an `IndexError` on this program.
-4. `wolfgang42/rockstar-js` (JavaScript): its parser rejected a line with an apostrophe.
-5. `chirp` (C): it needs `flex` and `bison`, which are not installed here.
+```text
+rrrocknrn0113r
+```
 
-The lyrics were read by hand. They use `Pico`, `This`, `my song`, `my lyric`, `shout`, `knock down` (subtract) and `build up` (add).
+## Flag
 
-## Status
-
-**Not solved.** No flag was recovered. No working Rockstar interpreter was available in this environment.
+```text
+academy{rrrocknrn0113r}
+```
 
 ## What We Learned
 
-- Esoteric languages are real languages with a grammar.
-- A "lyrics" file can be executable logic.
-- Always read the code before running it, even when it looks like a poem.
-
-## Notes for the Next Attempt
-
-- Build an interpreter (chirp) where `flex` and `bison` are installed.
-- Or write a small interpreter for the subset of Rockstar used here.
+- Rockstar programs look like song lyrics but execute as code.
+- "Poetic literals" encode numbers using word lengths.
+- Converting decimal output to ASCII is a common final step.
