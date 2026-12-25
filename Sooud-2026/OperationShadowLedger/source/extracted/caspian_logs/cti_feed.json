@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "feed_name": "Caspian Logistics Synthetic CTI Ledger",
+  "note": "All actors, hashes, and campaigns in this offline bundle are synthetic for deterministic CTF evaluation.",
+  "entries": [
+    {
+      "id": "CTI-2026-0101",
+      "indicator_sha256": "bd9e84bf7acb250043b047f9edfcbf542ba6d39e76d342b9cac71b5060b67308",
+      "threat_actor": "SAND-HERON",
+      "aliases": [
+        "HERON-OPS"
+      ],
+      "campaign": "Harbor Mist",
+      "tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "confidence": "medium",
+      "source": "Caspian CTI Ledger (Synthetic)"
+    },
+    {
+      "id": "CTI-2026-0102",
+      "indicator_sha256": "6efa8d38f706273566b47174de1f19da345d3f52254089971e34a0b15cb46d1e",
+      "threat_actor": "IRON-COMPASS",
+      "aliases": [
+        "COMPASS-RELAY"
+      ],
+      "campaign": "Quiet Buoy",
+      "tactics": [
+        "Initial Access",
+        "Command and Control"
+      ],
+      "confidence": "low",
+      "source": "Caspian CTI Ledger (Synthetic)"
+    },
+    {
+      "id": "CTI-2026-0103",
+      "indicator_sha256": "8e50165aa5ce0442e9ea7a6bb4a16c15127b4e985200857ba2f520bee6dc1f0d",
+      "threat_actor": "SHADOW-SIMURGH",
+      "aliases": [
+        "SIMURGH-DRIFT"
+      ],
+      "campaign": "Shadow Ledger",
+      "tactics": [
+        "Initial Access",
+        "Execution",
+        "Command and Control"
+      ],
+      "confidence": "high",
+      "source": "Caspian CTI Ledger (Synthetic)"
+    },
+    {
+      "id": "CTI-2026-0104",
+      "indicator_sha256": "089969871bdfe5c1ec87531d19e3b476ba1146de9283bc2d1af2dfb3cf46c98a",
+      "threat_actor": "GLASS-BEACON",
+      "aliases": [
+        "BEACON-NORTH"
+      ],
+      "campaign": "Amber Tide",
+      "tactics": [
+        "Execution",
+        "Command and Control"
+      ],
+      "confidence": "medium",
+      "source": "Caspian CTI Ledger (Synthetic)"
+    },
+    {
+      "id": "CTI-2026-0105",
+      "indicator_sha256": "9987d5b41ad8a8d14ffb6883f4b8f3878dc67cab8cec7106d178b5fe4176995b",
+      "threat_actor": "CEDAR-QUILL",
+      "aliases": [
+        "QUILL-ARCHIVE"
+      ],
+      "campaign": "Paper Mast",
+      "tactics": [
+        "Initial Access"
+      ],
+      "confidence": "low",
+      "source": "Caspian CTI Ledger (Synthetic)"
+    }
+  ]
+}

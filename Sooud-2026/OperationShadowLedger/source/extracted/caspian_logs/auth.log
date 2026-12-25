@@ -1,0 +1,126 @@
+Oct 14 08:00:03 caspian-gw-01 portal-auth[2537]: Accepted password for s.karimi from 192.0.2.21 port 46975
+Oct 14 08:01:12 caspian-gw-01 portal-auth[7053]: Accepted password for a.hosseini from 192.0.2.34 port 57680
+Oct 14 08:02:16 caspian-gw-01 portal-auth[4648]: Session closed for user s.karimi from 192.0.2.21
+Oct 14 08:02:46 caspian-gw-01 portal-auth[6376]: Accepted password for s.karimi from 192.0.2.21 port 52446
+Oct 14 08:03:08 caspian-gw-01 portal-auth[1263]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:03:17 caspian-gw-01 portal-auth[5615]: Accepted password for m.rahimi from 192.0.2.15 port 46421
+Oct 14 08:05:39 caspian-gw-01 portal-auth[9091]: Accepted password for m.rahimi from 192.0.2.15 port 56323
+Oct 14 08:05:58 caspian-gw-01 portal-auth[8546]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:06:11 caspian-gw-01 portal-auth[5456]: Accepted password for n.moradi from 192.0.2.48 port 52037
+Oct 14 08:06:32 caspian-gw-01 portal-auth[9039]: Accepted password for s.karimi from 192.0.2.21 port 43497
+Oct 14 08:07:01 caspian-gw-01 portal-auth[5939]: Accepted password for m.rahimi from 192.0.2.15 port 47268
+Oct 14 08:07:17 caspian-gw-01 portal-auth[6661]: Session closed for user r.tehrani from 192.0.2.62
+Oct 14 08:07:30 caspian-gw-01 portal-auth[1218]: Accepted password for a.hosseini from 192.0.2.34 port 59172
+Oct 14 08:09:37 caspian-gw-01 portal-auth[7830]: Session closed for user s.karimi from 192.0.2.21
+Oct 14 08:10:04 caspian-gw-01 portal-auth[4192]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:12:10 caspian-gw-01 portal-auth[9417]: Accepted password for a.hosseini from 192.0.2.34 port 43049
+Oct 14 08:13:11 caspian-gw-01 portal-auth[8767]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 08:13:30 caspian-gw-01 portal-auth[6559]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:13:41 caspian-gw-01 portal-auth[7414]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 08:14:38 caspian-gw-01 portal-auth[5568]: Accepted password for r.tehrani from 192.0.2.62 port 54893
+Oct 14 08:15:20 caspian-gw-01 portal-auth[9441]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 08:17:52 caspian-gw-01 portal-auth[9020]: Accepted password for s.karimi from 192.0.2.21 port 49429
+Oct 14 08:19:31 caspian-gw-01 portal-auth[3193]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:19:42 caspian-gw-01 portal-auth[7290]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:20:19 caspian-gw-01 portal-auth[3981]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 08:21:41 caspian-gw-01 portal-auth[3523]: Accepted password for a.hosseini from 192.0.2.34 port 49036
+Oct 14 08:23:18 caspian-gw-01 portal-auth[2961]: Accepted password for a.hosseini from 192.0.2.34 port 52798
+Oct 14 08:25:14 caspian-gw-01 portal-auth[1269]: Accepted password for r.tehrani from 192.0.2.62 port 50678
+Oct 14 08:25:31 caspian-gw-01 portal-auth[4592]: Accepted password for n.moradi from 192.0.2.48 port 46886
+Oct 14 08:26:54 caspian-gw-01 portal-auth[4675]: Accepted password for n.moradi from 192.0.2.48 port 40038
+Oct 14 08:26:59 caspian-gw-01 portal-auth[4306]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:27:07 caspian-gw-01 portal-auth[3982]: Accepted password for a.hosseini from 192.0.2.34 port 47485
+Oct 14 08:27:13 caspian-gw-01 portal-auth[9346]: Accepted password for a.hosseini from 192.0.2.34 port 47569
+Oct 14 08:28:45 caspian-gw-01 portal-auth[4541]: Accepted password for m.rahimi from 192.0.2.15 port 46606
+Oct 14 08:29:38 caspian-gw-01 portal-auth[4401]: Accepted password for r.tehrani from 192.0.2.62 port 51575
+Oct 14 08:30:00 caspian-gw-01 portal-auth[5445]: Accepted password for n.moradi from 192.0.2.48 port 49411
+Oct 14 08:31:30 caspian-gw-01 portal-auth[8403]: Accepted password for r.tehrani from 192.0.2.62 port 52554
+Oct 14 08:32:10 caspian-gw-01 portal-auth[2936]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 08:32:17 caspian-gw-01 portal-auth[7601]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 08:33:19 caspian-gw-01 portal-auth[7277]: Accepted password for s.karimi from 192.0.2.21 port 53164
+Oct 14 08:34:28 caspian-gw-01 portal-auth[5873]: Accepted password for n.moradi from 192.0.2.48 port 56046
+Oct 14 08:35:00 caspian-gw-01 portal-auth[8801]: Failed password for ops.ledger from 203.0.113.42 port 51000
+Oct 14 08:35:12 caspian-gw-01 portal-auth[2927]: Accepted password for m.rahimi from 192.0.2.15 port 42288
+Oct 14 08:35:12 caspian-gw-01 portal-auth[8801]: Failed password for ops.ledger from 203.0.113.42 port 51001
+Oct 14 08:35:24 caspian-gw-01 portal-auth[8801]: Failed password for ops.ledger from 203.0.113.42 port 51002
+Oct 14 08:35:36 caspian-gw-01 portal-auth[8801]: Failed password for ops.ledger from 203.0.113.42 port 51003
+Oct 14 08:36:12 caspian-gw-01 portal-auth[8802]: Accepted password for ops.ledger from 203.0.113.42 port 51010 phase=initial_access
+Oct 14 08:37:01 caspian-gw-01 portal-auth[3808]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:37:27 caspian-gw-01 portal-auth[4062]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 08:38:22 caspian-gw-01 portal-auth[3136]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 08:39:10 caspian-gw-01 portal-auth[8078]: Accepted password for s.karimi from 192.0.2.21 port 52008
+Oct 14 08:39:57 caspian-gw-01 portal-auth[8087]: Accepted password for n.moradi from 192.0.2.48 port 40829
+Oct 14 08:40:27 caspian-gw-01 audit-stub[8810]: Process notice user=ops.ledger artifact=ledger_sync_helper.bin sha256=8e50165aa5ce0442e9ea7a6bb4a16c15127b4e985200857ba2f520bee6dc1f0d phase=execution
+Oct 14 08:40:41 caspian-gw-01 portal-auth[3948]: Session closed for user r.tehrani from 192.0.2.62
+Oct 14 08:40:45 caspian-gw-01 portal-auth[2368]: Accepted password for n.moradi from 192.0.2.48 port 43965
+Oct 14 08:41:00 caspian-gw-01 portal-auth[7459]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:42:51 caspian-gw-01 portal-auth[6085]: Accepted password for m.rahimi from 192.0.2.15 port 44763
+Oct 14 08:44:15 caspian-gw-01 portal-auth[7466]: Accepted password for m.rahimi from 192.0.2.15 port 51640
+Oct 14 08:44:16 caspian-gw-01 portal-auth[8375]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 08:44:32 caspian-gw-01 portal-auth[7224]: Accepted password for r.tehrani from 192.0.2.62 port 44538
+Oct 14 08:45:05 caspian-gw-01 portal-auth[6037]: Accepted password for s.karimi from 192.0.2.21 port 48753
+Oct 14 08:45:22 caspian-gw-01 portal-auth[7671]: Accepted password for s.karimi from 192.0.2.21 port 41537
+Oct 14 08:47:30 caspian-gw-01 portal-auth[3545]: Accepted password for r.tehrani from 192.0.2.62 port 42511
+Oct 14 08:48:52 caspian-gw-01 portal-auth[6087]: Accepted password for a.hosseini from 192.0.2.34 port 54512
+Oct 14 08:49:12 caspian-gw-01 portal-auth[3212]: Session closed for user r.tehrani from 192.0.2.62
+Oct 14 08:49:26 caspian-gw-01 portal-auth[1992]: Accepted password for m.rahimi from 192.0.2.15 port 51585
+Oct 14 08:51:21 caspian-gw-01 portal-auth[7035]: Accepted password for n.moradi from 192.0.2.48 port 45438
+Oct 14 08:51:31 caspian-gw-01 portal-auth[7039]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 08:54:54 caspian-gw-01 portal-auth[1063]: Accepted password for a.hosseini from 192.0.2.34 port 46867
+Oct 14 08:56:27 caspian-gw-01 portal-auth[8156]: Accepted password for s.karimi from 192.0.2.21 port 50478
+Oct 14 08:57:34 caspian-gw-01 portal-auth[8302]: Accepted password for s.karimi from 192.0.2.21 port 40470
+Oct 14 08:58:35 caspian-gw-01 portal-auth[7610]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 09:00:11 caspian-gw-01 portal-auth[9312]: Accepted password for r.tehrani from 192.0.2.62 port 59456
+Oct 14 09:01:23 caspian-gw-01 portal-auth[6063]: Accepted password for r.tehrani from 192.0.2.62 port 57486
+Oct 14 09:01:51 caspian-gw-01 portal-auth[3235]: Accepted password for a.hosseini from 192.0.2.34 port 53911
+Oct 14 09:04:46 caspian-gw-01 portal-auth[2481]: Accepted password for s.karimi from 192.0.2.21 port 49766
+Oct 14 09:05:33 caspian-gw-01 portal-auth[5761]: Accepted password for a.hosseini from 192.0.2.34 port 53150
+Oct 14 09:07:47 caspian-gw-01 portal-auth[1131]: Accepted password for a.hosseini from 192.0.2.34 port 46993
+Oct 14 09:08:47 caspian-gw-01 portal-auth[8634]: Accepted password for s.karimi from 192.0.2.21 port 48751
+Oct 14 09:09:54 caspian-gw-01 portal-auth[8230]: Accepted password for a.hosseini from 192.0.2.34 port 56621
+Oct 14 09:10:02 caspian-gw-01 portal-auth[4837]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 09:10:47 caspian-gw-01 portal-auth[1131]: Session closed for user n.moradi from 192.0.2.48
+Oct 14 09:13:40 caspian-gw-01 portal-auth[7837]: Accepted password for s.karimi from 192.0.2.21 port 40081
+Oct 14 09:14:09 caspian-gw-01 portal-auth[7622]: Accepted password for m.rahimi from 192.0.2.15 port 46243
+Oct 14 09:14:12 caspian-gw-01 portal-auth[4572]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 09:19:31 caspian-gw-01 portal-auth[6774]: Accepted password for s.karimi from 192.0.2.21 port 50546
+Oct 14 09:19:49 caspian-gw-01 portal-auth[2403]: Accepted password for n.moradi from 192.0.2.48 port 57264
+Oct 14 09:21:04 caspian-gw-01 portal-auth[3842]: Accepted password for m.rahimi from 192.0.2.15 port 50548
+Oct 14 09:21:26 caspian-gw-01 portal-auth[7053]: Accepted password for s.karimi from 192.0.2.21 port 44010
+Oct 14 09:23:29 caspian-gw-01 portal-auth[7410]: Accepted password for s.karimi from 192.0.2.21 port 43476
+Oct 14 09:24:01 caspian-gw-01 portal-auth[1112]: Accepted password for m.rahimi from 192.0.2.15 port 56129
+Oct 14 09:24:09 caspian-gw-01 portal-auth[3824]: Accepted password for a.hosseini from 192.0.2.34 port 45629
+Oct 14 09:28:34 caspian-gw-01 portal-auth[5262]: Accepted password for s.karimi from 192.0.2.21 port 57071
+Oct 14 09:30:52 caspian-gw-01 portal-auth[3813]: Accepted password for a.hosseini from 192.0.2.34 port 47988
+Oct 14 09:31:21 caspian-gw-01 portal-auth[2628]: Accepted password for s.karimi from 192.0.2.21 port 47391
+Oct 14 09:32:46 caspian-gw-01 portal-auth[4964]: Accepted password for r.tehrani from 192.0.2.62 port 45938
+Oct 14 09:34:38 caspian-gw-01 portal-auth[4052]: Accepted password for s.karimi from 192.0.2.21 port 42596
+Oct 14 09:34:52 caspian-gw-01 portal-auth[8953]: Session closed for user s.karimi from 192.0.2.21
+Oct 14 09:37:24 caspian-gw-01 portal-auth[6485]: Accepted password for a.hosseini from 192.0.2.34 port 43632
+Oct 14 09:37:29 caspian-gw-01 portal-auth[4482]: Accepted password for m.rahimi from 192.0.2.15 port 53873
+Oct 14 09:38:11 caspian-gw-01 portal-auth[1080]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 09:38:46 caspian-gw-01 portal-auth[1974]: Accepted password for a.hosseini from 192.0.2.34 port 43550
+Oct 14 09:38:59 caspian-gw-01 portal-auth[2461]: Session closed for user a.hosseini from 192.0.2.34
+Oct 14 09:39:19 caspian-gw-01 portal-auth[9321]: Session closed for user r.tehrani from 192.0.2.62
+Oct 14 09:39:31 caspian-gw-01 portal-auth[4248]: Accepted password for m.rahimi from 192.0.2.15 port 40590
+Oct 14 09:42:41 caspian-gw-01 portal-auth[1644]: Accepted password for a.hosseini from 192.0.2.34 port 58021
+Oct 14 09:42:44 caspian-gw-01 portal-auth[5304]: Accepted password for r.tehrani from 192.0.2.62 port 40000
+Oct 14 09:43:14 caspian-gw-01 portal-auth[2817]: Accepted password for n.moradi from 192.0.2.48 port 52511
+Oct 14 09:43:35 caspian-gw-01 portal-auth[7566]: Accepted password for r.tehrani from 192.0.2.62 port 45147
+Oct 14 09:45:31 caspian-gw-01 portal-auth[6056]: Accepted password for s.karimi from 192.0.2.21 port 48735
+Oct 14 09:46:14 caspian-gw-01 portal-auth[6218]: Accepted password for m.rahimi from 192.0.2.15 port 43955
+Oct 14 09:46:56 caspian-gw-01 portal-auth[4786]: Accepted password for r.tehrani from 192.0.2.62 port 47825
+Oct 14 09:47:22 caspian-gw-01 portal-auth[2394]: Accepted password for n.moradi from 192.0.2.48 port 46998
+Oct 14 09:48:03 caspian-gw-01 portal-auth[7504]: Accepted password for a.hosseini from 192.0.2.34 port 56126
+Oct 14 09:48:41 caspian-gw-01 portal-auth[5678]: Accepted password for r.tehrani from 192.0.2.62 port 56093
+Oct 14 09:49:05 caspian-gw-01 portal-auth[8855]: Accepted password for a.hosseini from 192.0.2.34 port 40570
+Oct 14 09:49:34 caspian-gw-01 portal-auth[3018]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 09:49:35 caspian-gw-01 portal-auth[7021]: Accepted password for r.tehrani from 192.0.2.62 port 54522
+Oct 14 09:50:03 caspian-gw-01 portal-auth[6770]: Session closed for user m.rahimi from 192.0.2.15
+Oct 14 09:52:31 caspian-gw-01 portal-auth[1984]: Session closed for user r.tehrani from 192.0.2.62
+Oct 14 09:53:08 caspian-gw-01 portal-auth[1521]: Session closed for user s.karimi from 192.0.2.21
+Oct 14 09:53:51 caspian-gw-01 portal-auth[4715]: Session closed for user s.karimi from 192.0.2.21
+Oct 14 09:54:27 caspian-gw-01 portal-auth[5633]: Accepted password for a.hosseini from 192.0.2.34 port 40401
+Oct 14 09:55:49 caspian-gw-01 portal-auth[4062]: Accepted password for m.rahimi from 192.0.2.15 port 42402
+Oct 14 09:56:32 caspian-gw-01 portal-auth[8118]: Accepted password for m.rahimi from 192.0.2.15 port 52489
+Oct 14 09:58:09 caspian-gw-01 portal-auth[1377]: Accepted password for a.hosseini from 192.0.2.34 port 40732

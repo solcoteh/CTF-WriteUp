@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Northstar</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="brand">Northstar Portal</p>
+    <h1>Welcome back</h1>
+    <p class="sub">Sign in to continue to your account.</p>
+    <form id="login-form">
+      <label for="username">Username</label><input id="username" name="username" autocomplete="username" required>
+      <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button type="submit">Sign in</button>
+    </form>
+    <p id="status" class="status" role="status"></p>
+    <p class="linkline">New here? <a href="/register.html">Create an account</a></p>
+  </main>
+  <script src="/login.js"></script>
+</body>
+</html>

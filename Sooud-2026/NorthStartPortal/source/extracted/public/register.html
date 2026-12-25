@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account · Northstar</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="brand">Northstar Portal</p>
+    <h1>Create your account</h1>
+    <p class="sub">Register with a username and password to access your portal.</p>
+    <form id="register-form">
+      <label for="username">Username</label><input id="username" name="username" autocomplete="username" minlength="3" maxlength="32" required>
+      <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+      <button type="submit">Create account</button>
+    </form>
+    <p id="status" class="status" role="status"></p>
+    <p class="linkline">Already registered? <a href="/login.html">Sign in</a></p>
+  </main>
+  <script src="/register.js"></script>
+</body>
+</html>

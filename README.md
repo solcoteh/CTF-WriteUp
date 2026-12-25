@@ -26,7 +26,7 @@ There are three levels of documentation. They are independent:
 
 The current events are in the [CTF Events Index](#ctf-events-index). Details about an event live in that event's README. I do not copy them here.
 
-The `cylabacademy/` folder holds write-ups for CyLab Academy General Skills challenges. Its index is [cylabacademy/GeneralSkills/README.md](cylabacademy/GeneralSkills/README.md).
+The `CyLabAcademy/` folder holds write-ups for CyLab Academy challenges, organized by category. The current General Skills index is [CyLabAcademy/GeneralSkills/README.md](CyLabAcademy/GeneralSkills/README.md).
 
 ## Repository Structure
 
@@ -45,13 +45,15 @@ CTF-WriteUp/
 │           ├── original/               # Delivered package, untouched
 │           ├── extracted/              # Complete outer extraction
 │           └── unpacked/               # Recursively unpacked nested archives
-└── cylabacademy/
-    └── GeneralSkills/                  # CyLab Academy General Skills write-ups
-        ├── README.md                   # Challenge inventory and index
-        └── Challenge-Name/
-            ├── README.md               # Challenge-level write-up
-            ├── attachments/            # Original challenge files (when any)
-            └── images/                 # Real screenshots
+├── CyLabAcademy/
+│   └── GeneralSkills/                  # CyLab Academy challenges by category
+│       ├── README.md                   # Challenge inventory and index
+│       └── Challenge-Name/
+│           ├── README.md               # Challenge-level write-up
+│           ├── attachments/            # Original challenge files (when any)
+│           └── images/                 # Real screenshots
+└── Sooud-2026/
+    └── ...                             # Event-level README, challenge write-ups, source/
 ```
 
 | Level | Location | Responsibility |
@@ -69,6 +71,7 @@ Every event folder uses the same layout. Challenge lists, categories, statistics
 | CTF Event | Year | Write-Ups | Documentation |
 | --- | ---: | ---: | --- |
 | Dr.Web CTF | 2026 | 16 | [Event README](DrWeb-CTF-2026/README.md) |
+| Sooud (رویداد صعود) | 2026 | 9 | [Event README](Sooud-2026/README.md) |
 
 Each **Documentation** link opens the event README. That README lists every challenge in the event and links to each write-up. When a new event is published, add one row to this table.
 
