@@ -26,7 +26,7 @@ There are three levels of documentation. They are independent:
 
 The current events are in the [CTF Events Index](#ctf-events-index). Details about an event live in that event's README. I do not copy them here.
 
-The `CyLabAcademy/` folder holds write-ups for CyLab Academy challenges, organized by category. The current General Skills index is [CyLabAcademy/GeneralSkills/README.md](CyLabAcademy/GeneralSkills/README.md).
+The `CyLabAcademy/` folder holds write-ups for CyLab Academy challenges, organized by category. Start at [CyLabAcademy/README.md](CyLabAcademy/README.md) for the category index.
 
 ## Repository Structure
 
@@ -46,12 +46,15 @@ CTF-WriteUp/
 │           ├── extracted/              # Complete outer extraction
 │           └── unpacked/               # Recursively unpacked nested archives
 ├── CyLabAcademy/
-│   └── GeneralSkills/                  # CyLab Academy challenges by category
-│       ├── README.md                   # Challenge inventory and index
-│       └── Challenge-Name/
-│           ├── README.md               # Challenge-level write-up
-│           ├── attachments/            # Original challenge files (when any)
-│           └── images/                 # Real screenshots
+│   ├── README.md                       # Category index
+│   ├── GeneralSkills/                  # CyLab Academy General Skills write-ups
+│   ├── Cryptography/
+│   ├── WebExploitation/
+│   ├── ReverseEngineering/
+│   ├── Forensics/
+│   ├── BinaryExploitation/
+│   ├── Blockchain/
+│   └── ArtificialIntelligence/
 └── Sooud-2026/
     └── ...                             # Event-level README, challenge write-ups, source/
 ```
