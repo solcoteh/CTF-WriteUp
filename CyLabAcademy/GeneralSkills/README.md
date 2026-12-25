@@ -21,22 +21,22 @@ Challenge files are downloaded only from the official challenge file server.
 
 ## Challenge Inventory
 
-All **75** General Skills challenges were reviewed. **70** are solved and documented. **5** have a status write-up (`(open)`) because they could not be fully solved yet.
+All **75** General Skills challenges were reviewed. **75** are solved and documented. **0** remain open.
 
 | # | Challenge | Author | Level | Event | Platform status | Write-up |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | Undo | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Undo](Undo/README.md) |
-| 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | open | [MY-GIT](MY-GIT/README.md) |
-| 3 | bytemancy 1 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-1](bytemancy-1/README.md) |
-| 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | open | [Printer-Shares](Printer-Shares/README.md) (open) |
-| 5 | ping-cmd | Yahaya Meddy | Easy | picoCTF 2026 | open | [ping-cmd](ping-cmd/README.md) |
-| 6 | bytemancy 0 | LT 'syreal' Jones | Easy | picoCTF 2026 | open | [bytemancy-0](bytemancy-0/README.md) |
-| 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | open | [Piece-by-Piece](Piece-by-Piece/README.md) |
-| 8 | SUDO MAKE ME A SANDWICH | Darkraicg492 | Easy | picoCTF 2026 | open | [SUDO-MAKE-ME-A-SANDWICH](SUDO-MAKE-ME-A-SANDWICH/README.md) |
-| 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | open | [Password-Profiler](Password-Profiler/README.md) |
-| 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | open | [MultiCode](MultiCode/README.md) |
-| 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | open | [Log-Hunt](Log-Hunt/README.md) |
-| 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | open | [FANTASY-CTF](FANTASY-CTF/README.md) |
+| 2 | MY GIT | Darkraicg492 | Easy | picoCTF 2026 | solved | [MY-GIT](MY-GIT/README.md) |
+| 3 | bytemancy 1 | LT 'syreal' Jones | Easy | picoCTF 2026 | solved | [bytemancy-1](bytemancy-1/README.md) |
+| 4 | Printer Shares | Janice He | Easy | picoCTF 2026 | solved | [Printer-Shares](Printer-Shares/README.md) |
+| 5 | ping-cmd | Yahaya Meddy | Easy | picoCTF 2026 | solved | [ping-cmd](ping-cmd/README.md) |
+| 6 | bytemancy 0 | LT 'syreal' Jones | Easy | picoCTF 2026 | solved | [bytemancy-0](bytemancy-0/README.md) |
+| 7 | Piece by Piece | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Piece-by-Piece](Piece-by-Piece/README.md) |
+| 8 | SUDO MAKE ME A SANDWICH | Darkraicg492 | Easy | picoCTF 2026 | solved | [SUDO-MAKE-ME-A-SANDWICH](SUDO-MAKE-ME-A-SANDWICH/README.md) |
+| 9 | Password Profiler | Yahaya Meddy | Easy | picoCTF 2026 | solved | [Password-Profiler](Password-Profiler/README.md) |
+| 10 | MultiCode | Yahaya Meddy | Easy | picoCTF 2026 | solved | [MultiCode](MultiCode/README.md) |
+| 11 | Log Hunt | Yahaya Meddy | Easy | picoMini by CMU-Africa | solved | [Log-Hunt](Log-Hunt/README.md) |
+| 12 | FANTASY CTF | syreal | Easy | picoCTF 2025 | solved | [FANTASY-CTF](FANTASY-CTF/README.md) |
 | 13 | Rust fixme 3 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-3](Rust-fixme-3/README.md) |
 | 14 | Rust fixme 2 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-2](Rust-fixme-2/README.md) |
 | 15 | Rust fixme 1 | Taylor McCampbell | Easy | picoCTF 2025 | solved | [Rust-fixme-1](Rust-fixme-1/README.md) |
@@ -74,38 +74,38 @@ All **75** General Skills challenges were reviewed. **70** are solved and docume
 | 47 | strings it | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [strings-it](strings-it/README.md) |
 | 48 | what's a net cat? | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [whats-a-net-cat](whats-a-net-cat/README.md) |
 | 49 | Lets Warm Up | Sanjay C/Danny Tunitis | Easy | picoCTF 2019 | solved | [Lets-Warm-Up](Lets-Warm-Up/README.md) |
-| 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | open | [Failure-Failure](Failure-Failure/README.md) |
-| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | open | [ABSOLUTE-NANO](ABSOLUTE-NANO/README.md) |
-| 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | open | [KSECRETS](KSECRETS/README.md) |
-| 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-3](bytemancy-3/README.md) |
-| 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | open | [bytemancy-2](bytemancy-2/README.md) |
-| 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | open | [YaraRules0x100](YaraRules0x100/README.md) (open) |
-| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | open | [dont-you-love-banners](dont-you-love-banners/README.md) |
-| 57 | SansAlpha | syreal | Medium | picoCTF 2024 | open | [SansAlpha](SansAlpha/README.md) (open) |
-| 58 | useless | Loic Shema | Medium | picoCTF 2023 | open | [useless](useless/README.md) |
-| 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | open | [Specialer](Specialer/README.md) |
-| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | open | [Special](Special/README.md) |
-| 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | open | [Permissions](Permissions/README.md) |
-| 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | open | [chrono](chrono/README.md) |
-| 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [Serpentine](Serpentine/README.md) |
-| 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-5](PW-Crack-5/README.md) |
-| 65 | PW Crack 4 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-4](PW-Crack-4/README.md) |
-| 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | open | [PW-Crack-3](PW-Crack-3/README.md) |
-| 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | open | [Python-Wrangling](Python-Wrangling/README.md) |
-| 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | open | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
+| 50 | Failure Failure | Darkraicg492 | Medium | picoCTF 2026 | solved | [Failure-Failure](Failure-Failure/README.md) |
+| 51 | ABSOLUTE NANO | Darkraicg492 | Medium | picoCTF 2026 | solved | [ABSOLUTE-NANO](ABSOLUTE-NANO/README.md) |
+| 52 | KSECRETS | Darkraicg492 | Medium | picoCTF 2026 | solved | [KSECRETS](KSECRETS/README.md) |
+| 53 | bytemancy 3 | LT 'syreal' Jones | Medium | picoCTF 2026 | solved | [bytemancy-3](bytemancy-3/README.md) |
+| 54 | bytemancy 2 | LT 'syreal' Jones | Medium | picoCTF 2026 | solved | [bytemancy-2](bytemancy-2/README.md) |
+| 55 | YaraRules0x100 | Nandan Desai / syreal | Medium | picoCTF 2025 | solved | [YaraRules0x100](YaraRules0x100/README.md) |
+| 56 | dont-you-love-banners | Loic Shema / syreal | Medium | picoCTF 2024 | solved | [dont-you-love-banners](dont-you-love-banners/README.md) |
+| 57 | SansAlpha | syreal | Medium | picoCTF 2024 | solved | [SansAlpha](SansAlpha/README.md) |
+| 58 | useless | Loic Shema | Medium | picoCTF 2023 | solved | [useless](useless/README.md) |
+| 59 | Specialer | LT 'syreal' Jones, et al. | Medium | picoCTF 2023 | solved | [Specialer](Specialer/README.md) |
+| 60 | Special | LT 'syreal' Jones | Medium | picoCTF 2023 | solved | [Special](Special/README.md) |
+| 61 | Permissions | Geoffrey Njogu | Medium | picoCTF 2023 | solved | [Permissions](Permissions/README.md) |
+| 62 | chrono | Mubarak Mikail | Medium | picoCTF 2023 | solved | [chrono](chrono/README.md) |
+| 63 | Serpentine | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | solved | [Serpentine](Serpentine/README.md) |
+| 64 | PW Crack 5 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | solved | [PW-Crack-5](PW-Crack-5/README.md) |
+| 65 | PW Crack 4 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | solved | [PW-Crack-4](PW-Crack-4/README.md) |
+| 66 | PW Crack 3 | LT 'syreal' Jones | Medium | Beginner picoMini 2022 | solved | [PW-Crack-3](PW-Crack-3/README.md) |
+| 67 | Python Wrangling | syreal | Medium | picoCTF 2021 | solved | [Python-Wrangling](Python-Wrangling/README.md) |
+| 68 | Nothing Up My Sleeve | Q0h313th | Medium | picoCTF 2020 Mini-Competition | solved | [Nothing-Up-My-Sleeve](Nothing-Up-My-Sleeve/README.md) |
 | 69 | 1_wanna_b3_a_r0ck5tar | Alex Bushkin | Medium | picoCTF 2019 | solved | [1-wanna-b3-a-r0ck5tar](1-wanna-b3-a-r0ck5tar/README.md) |
-| 70 | flag_shop | Danny | Medium | picoCTF 2019 | open | [flag-shop](flag-shop/README.md) |
-| 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | open | [plumbing](plumbing/README.md) |
-| 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | open | [Based](Based/README.md) |
+| 70 | flag_shop | Danny | Medium | picoCTF 2019 | solved | [flag-shop](flag-shop/README.md) |
+| 71 | plumbing | Alex Fulton/Danny Tunitis | Medium | picoCTF 2019 | solved | [plumbing](plumbing/README.md) |
+| 72 | Based | Alex Fulton/Daniel Tunitis | Medium | picoCTF 2019 | solved | [Based](Based/README.md) |
 | 73 | mus1c | Danny | Medium | picoCTF 2019 | solved | [mus1c](mus1c/README.md) |
-| 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-3](Printer-Shares-3/README.md) (open) |
-| 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | open | [Printer-Shares-2](Printer-Shares-2/README.md) (open) |
+| 74 | Printer Shares 3 | Janice He | Hard | picoCTF 2026 | solved | [Printer-Shares-3](Printer-Shares-3/README.md) |
+| 75 | Printer Shares 2 | Janice He | Hard | picoCTF 2026 | solved | [Printer-Shares-2](Printer-Shares-2/README.md) |
 
 **Columns:**
 
 - **Level** and **Event** come from the CyLab Academy challenge page.
 - **Platform status** is `solved` or `open` for the account used during this review.
-- **Write-up** links to the local write-up. `(open)` means the challenge is documented but not fully solved.
+- **Write-up** links to the local write-up. All 75 challenges in this inventory are solved.
 
 ## Notes
 
